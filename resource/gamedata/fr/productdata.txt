@@ -77504,6 +77504,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_birdfeeder">
+        <name>
+            Mangeoire à oiseaux métallique
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_charcuterie">
         <name>
             Plateau de charcuterie
@@ -77534,9 +77540,27 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_plantpot">
+        <name>
+            Pot de fleurs enneigé
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_pumpkinspice">
         <name>
             Boisson épicée citrouille
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_tinygreenhouse">
+        <name>
+            Petite serre d'hiver
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_wateringcan">
+        <name>
+            Arrosoir gelé
         </name>
         <description></description>
     </product>
@@ -80944,7 +80968,7 @@
     </product>
     <product code="ducket_c26_birdfeeder">
         <name>
-            ducket_c26_birdfeeder name
+            Mangeoire à oiseaux métallique
         </name>
         <description>
             ducket_c26_birdfeeder desc
@@ -81128,7 +81152,7 @@
     </product>
     <product code="ducket_c26_plantpot">
         <name>
-            ducket_c26_plantpot name
+            Pot de fleurs enneigé
         </name>
         <description>
             ducket_c26_plantpot desc
@@ -81198,6 +81222,18 @@
             ducket_c26_sweetflowers desc
         </description>
     </product>
+    <product code="ducket_c26_tinygreenhouse">
+        <name>
+            Petite serre d'hiver
+        </name>
+        <description></description>
+    </product>
+    <product code="ducket_c26_wateringcan">
+        <name>
+            Arrosoir gelé
+        </name>
+        <description></description>
+    </product>
     <product code="ducket_c27_gardenstake">
         <name>
             ducket_c27_gardenstake name
@@ -81240,7 +81276,7 @@
     </product>
     <product code="ducket_c27_tinygreenhouse">
         <name>
-            $product_ducket_c26_tinygreenhouse_name$
+            Petite serre d'hiver
         </name>
         <description>
             ducket_c27_tinygreenhouse desc
@@ -81248,7 +81284,7 @@
     </product>
     <product code="ducket_c27_wateringcan">
         <name>
-            $product_ducket_c26_wateringcan_name$
+            Arrosoir gelé
         </name>
         <description>
             ducket_c27_wateringcan desc
@@ -133706,7 +133742,7 @@
     </product>
     <product code="nft_sc26_festivepopcorncart">
         <name>
-            nft_sc26_festivepopcorncart name
+            Chariot pop-corn festif
         </name>
         <description>
             nft_sc26_festivepopcorncart desc
@@ -133722,7 +133758,7 @@
     </product>
     <product code="nft_sc26_popcornbucket">
         <name>
-            nft_sc26_popcornbucket name
+            Seau pop-corn Noël
         </name>
         <description>
             nft_sc26_popcornbucket desc
@@ -133746,7 +133782,7 @@
     </product>
     <product code="nft_sc26_xmasmerch">
         <name>
-            nft_sc26_xmasmerch name
+            Produits Noël
         </name>
         <description>
             nft_sc26_xmasmerch desc
@@ -133754,7 +133790,7 @@
     </product>
     <product code="nft_sc26_xmasshopstand">
         <name>
-            nft_sc26_xmasshopstand name
+            Stand de vente festif
         </name>
         <description>
             nft_sc26_xmasshopstand desc
@@ -133762,7 +133798,7 @@
     </product>
     <product code="nft_sc26_xmaswalldisplay">
         <name>
-            nft_sc26_xmaswalldisplay name
+            Présentoir mural festif magasin
         </name>
         <description>
             nft_sc26_xmaswalldisplay desc
@@ -168955,7 +168991,7 @@ Badge exclusif inclus
     </product>
     <product code="sc26_popcornbucket">
         <name>
-            sc26_popcornbucket name
+            Seau pop-corn Noël
         </name>
         <description>
             sc26_popcornbucket desc
@@ -168979,7 +169015,7 @@ Badge exclusif inclus
     </product>
     <product code="sc26_xmasmerch">
         <name>
-            sc26_xmasmerch name
+            Produits Noël
         </name>
         <description>
             sc26_xmasmerch desc
@@ -168987,7 +169023,7 @@ Badge exclusif inclus
     </product>
     <product code="sc26_xmasshopstand">
         <name>
-            sc26_xmasshopstand name
+            Stand de vente festif
         </name>
         <description>
             sc26_xmasshopstand desc
@@ -168995,7 +169031,7 @@ Badge exclusif inclus
     </product>
     <product code="sc26_xmaswalldisplay">
         <name>
-            sc26_xmaswalldisplay name
+            Présentoir mural festif magasin
         </name>
         <description>
             sc26_xmaswalldisplay desc
@@ -195845,7 +195881,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_bluewhitecandle">
         <name>
-            xmas_c26_bluewhitecandle name
+            Bougie bleue et blanche
         </name>
         <description>
             xmas_c26_bluewhitecandle desc
@@ -195853,7 +195889,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_candycanebumpercar">
         <name>
-            xmas_c26_candycanebumpercar name
+            Auto-tamponneuse Sucre d'orge
         </name>
         <description>
             xmas_c26_candycanebumpercar desc
@@ -195861,7 +195897,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_candycanelamppost">
         <name>
-            xmas_c26_candycanelamppost name
+            Lampadaire canne à sucre
         </name>
         <description>
             xmas_c26_candycanelamppost desc
@@ -195869,7 +195905,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_candycanelane">
         <name>
-            xmas_c26_candycanelane name
+            Allée sucres d'orge
         </name>
         <description>
             xmas_c26_candycanelane desc
@@ -195877,7 +195913,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_candycanelanecurve">
         <name>
-            xmas_c26_candycanelanecurve name
+            Allée sucres d'orge courbée
         </name>
         <description>
             xmas_c26_candycanelanecurve desc
@@ -195885,7 +195921,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_cupsnowman">
         <name>
-            xmas_c26_cupsnowman name
+            Tasse Bonhomme de neige
         </name>
         <description>
             xmas_c26_cupsnowman desc
@@ -195893,7 +195929,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_decorhouse">
         <name>
-            xmas_c26_decorhouse name
+            Décoration village de Noël
         </name>
         <description>
             xmas_c26_decorhouse desc
@@ -195901,7 +195937,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_desksnowman">
         <name>
-            xmas_c26_desksnowman name
+            Bonhomme de neige bureau
         </name>
         <description>
             xmas_c26_desksnowman desc
@@ -195909,7 +195945,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_ferriswheel">
         <name>
-            xmas_c26_ferriswheel name
+            Mini-grande roue
         </name>
         <description>
             xmas_c26_ferriswheel desc
@@ -195917,7 +195953,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_giantgingerbreadhouse">
         <name>
-            xmas_c26_giantgingerbreadhouse name
+            Maison géante pain d'épices
         </name>
         <description>
             xmas_c26_giantgingerbreadhouse desc
@@ -195925,7 +195961,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_giftduck">
         <name>
-            xmas_c26_giftduck name
+            Canard emballé
         </name>
         <description>
             xmas_c26_giftduck desc
@@ -195933,7 +195969,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_gingerbreadcutout">
         <name>
-            xmas_c26_gingerbreadcutout name
+            Pain d'épice découpé
         </name>
         <description>
             xmas_c26_gingerbreadcutout desc
@@ -195941,7 +195977,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_gingerbreadcutoutthin">
         <name>
-            xmas_c26_gingerbreadcutoutthin name
+            Pain d'épice fin découpé
         </name>
         <description>
             xmas_c26_gingerbreadcutoutthin desc
@@ -195949,7 +195985,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_gingerbreadplate">
         <name>
-            xmas_c26_gingerbreadplate name
+            Assiette de pain d'épices
         </name>
         <description>
             xmas_c26_gingerbreadplate desc
@@ -195957,7 +195993,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_holidaymocktail">
         <name>
-            xmas_c26_holidaymocktail name
+            Mocktail des fêtes
         </name>
         <description>
             xmas_c26_holidaymocktail desc
@@ -195965,7 +196001,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_monorail">
         <name>
-            xmas_c26_monorail name
+            Monorail bonbons
         </name>
         <description>
             xmas_c26_monorail desc
@@ -195973,7 +196009,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_monorailcorner">
         <name>
-            xmas_c26_monorailcorner name
+            Coin Monorail bonbons
         </name>
         <description>
             xmas_c26_monorailcorner desc
@@ -195981,7 +196017,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_parkcottage">
         <name>
-            xmas_c26_parkcottage name
+            Cottage Parc thématique
         </name>
         <description>
             xmas_c26_parkcottage desc
@@ -195989,7 +196025,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_parkentrance">
         <name>
-            xmas_c26_parkentrance name
+            Porte d'entrée Parc thématique
         </name>
         <description>
             xmas_c26_parkentrance desc
@@ -195997,7 +196033,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            xmas_c26_parktoteb name
+            Sac fourre-tout Parc thématique
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -196005,7 +196041,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_parktrashcan">
         <name>
-            xmas_c26_parktrashcan name
+            Poubelle Parc thématique
         </name>
         <description>
             xmas_c26_parktrashcan desc
@@ -196013,7 +196049,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_reindeerplush">
         <name>
-            xmas_c26_reindeerplush name
+            Peluche Renne
         </name>
         <description>
             xmas_c26_reindeerplush desc
@@ -196021,7 +196057,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_reindeerringtoss">
         <name>
-            xmas_c26_reindeerringtoss name
+            Lancer d'anneaux rennes
         </name>
         <description>
             xmas_c26_reindeerringtoss desc
@@ -196029,7 +196065,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_santaplush">
         <name>
-            xmas_c26_santaplush name
+            Peluche Père Noël
         </name>
         <description>
             xmas_c26_santaplush desc
@@ -196037,7 +196073,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_snowduck">
         <name>
-            xmas_c26_snowduck name
+            Canard des neiges
         </name>
         <description>
             xmas_c26_snowduck desc
@@ -196045,7 +196081,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_snowglobe">
         <name>
-            xmas_c26_snowglobe name
+            Boule à neige des fêtes
         </name>
         <description>
             xmas_c26_snowglobe desc
@@ -196053,7 +196089,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_stuffedstocking">
         <name>
-            xmas_c26_stuffedstocking name
+            Chaussette de Noël remplie
         </name>
         <description>
             xmas_c26_stuffedstocking desc
@@ -196061,7 +196097,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_teacup">
         <name>
-            xmas_c26_teacup name
+            Tasse de thé joyeuse
         </name>
         <description>
             xmas_c26_teacup desc
@@ -196069,7 +196105,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_themeparkbackground">
         <name>
-            xmas_c26_themeparkbackground name
+            Arrière-plan Parc thématique
         </name>
         <description>
             xmas_c26_themeparkbackground desc
@@ -196077,7 +196113,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_ticketbooth">
         <name>
-            xmas_c26_ticketbooth name
+            Billetterie Parc thématique
         </name>
         <description>
             xmas_c26_ticketbooth desc
@@ -196085,7 +196121,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_xmasmonorailsleigh">
         <name>
-            xmas_c26_xmasmonorailsleigh name
+            Luge Monorail bonbons
         </name>
         <description>
             xmas_c26_xmasmonorailsleigh desc
@@ -196093,7 +196129,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_xmaspopcorn">
         <name>
-            xmas_c26_xmaspopcorn name
+            Pop-corn festif
         </name>
         <description>
             xmas_c26_xmaspopcorn desc
@@ -196101,7 +196137,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_c26_xmastreeballtoss">
         <name>
-            xmas_c26_xmastreeballtoss name
+            Lancer de balle sapin de Noël
         </name>
         <description>
             xmas_c26_xmastreeballtoss desc
@@ -196109,7 +196145,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
-            xmas_cloth_c26_friendlygingerbread name
+            Compagnon Pain d'épices
         </name>
         <description>
             xmas_cloth_c26_friendlygingerbread desc
@@ -196117,7 +196153,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_gigagiftbow">
         <name>
-            xmas_cloth_c26_gigagiftbow name
+            Gigantesque nœud de cadeau
         </name>
         <description>
             xmas_cloth_c26_gigagiftbow desc
@@ -196125,7 +196161,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_gingerbreadbackpack">
         <name>
-            xmas_cloth_c26_gingerbreadbackpack name
+            Sac à dos Pain d'épices
         </name>
         <description>
             xmas_cloth_c26_gingerbreadbackpack desc
@@ -196133,7 +196169,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_gingerbreaddress">
         <name>
-            xmas_cloth_c26_gingerbreaddress name
+            Robe pain d'épices
         </name>
         <description>
             xmas_cloth_c26_gingerbreaddress desc
@@ -196141,7 +196177,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_santakeyring">
         <name>
-            xmas_cloth_c26_santakeyring name
+            Porte-clés Père Noël
         </name>
         <description>
             xmas_cloth_c26_santakeyring desc
@@ -196149,7 +196185,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_santamask">
         <name>
-            xmas_cloth_c26_santamask name
+            Masque Père Noël DIY
         </name>
         <description>
             xmas_cloth_c26_santamask desc
@@ -196157,7 +196193,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_shortshag">
         <name>
-            xmas_cloth_c26_shortshag name
+            Chevelure courte ébouriffée
         </name>
         <description>
             xmas_cloth_c26_shortshag desc
@@ -196165,7 +196201,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_themeparkheadband">
         <name>
-            xmas_cloth_c26_themeparkheadband name
+            Bandeau Parc thématique
         </name>
         <description>
             xmas_cloth_c26_themeparkheadband desc
@@ -196181,7 +196217,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_xmastophat">
         <name>
-            xmas_cloth_c26_xmastophat name
+            Chapeau haut-de-forme fête
         </name>
         <description>
             xmas_cloth_c26_xmastophat desc
@@ -197109,7 +197145,7 @@ Badge exclusif inclus
     </product>
     <product code="year2027">
         <name>
-            year2027 name
+            Compte à rebours 2027
         </name>
         <description>
             year2027 desc

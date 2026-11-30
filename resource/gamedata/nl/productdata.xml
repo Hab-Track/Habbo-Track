@@ -79716,6 +79716,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_birdfeeder">
+        <name>
+            Metalen Vogelvoederbak
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_charcuterie">
         <name>
             Vlees- en Kaasplankje
@@ -79746,9 +79752,27 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_plantpot">
+        <name>
+            Besneeuwde Bloempot
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_pumpkinspice">
         <name>
             Kruidig Pompoendrankje
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_tinygreenhouse">
+        <name>
+            Kleine Winterkas
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_wateringcan">
+        <name>
+            Bevroren Gieter
         </name>
         <description></description>
     </product>
@@ -83152,7 +83176,7 @@
     </product>
     <product code="ducket_c26_birdfeeder">
         <name>
-            ducket_c26_birdfeeder name
+            Metalen Vogelvoederbak
         </name>
         <description>
             ducket_c26_birdfeeder desc
@@ -83336,7 +83360,7 @@
     </product>
     <product code="ducket_c26_plantpot">
         <name>
-            ducket_c26_plantpot name
+            Besneeuwde Bloempot
         </name>
         <description>
             ducket_c26_plantpot desc
@@ -83406,6 +83430,18 @@
             ducket_c26_sweetflowers desc
         </description>
     </product>
+    <product code="ducket_c26_tinygreenhouse">
+        <name>
+            Kleine Winterkas
+        </name>
+        <description></description>
+    </product>
+    <product code="ducket_c26_wateringcan">
+        <name>
+            Bevroren Gieter
+        </name>
+        <description></description>
+    </product>
     <product code="ducket_c27_gardenstake">
         <name>
             ducket_c27_gardenstake name
@@ -83448,7 +83484,7 @@
     </product>
     <product code="ducket_c27_tinygreenhouse">
         <name>
-            $product_ducket_c26_tinygreenhouse_name$
+            Kleine Winterkas
         </name>
         <description>
             ducket_c27_tinygreenhouse desc
@@ -83456,7 +83492,7 @@
     </product>
     <product code="ducket_c27_wateringcan">
         <name>
-            $product_ducket_c26_wateringcan_name$
+            Bevroren Gieter
         </name>
         <description>
             ducket_c27_wateringcan desc
@@ -136068,7 +136104,7 @@
     </product>
     <product code="nft_sc26_festivepopcorncart">
         <name>
-            nft_sc26_festivepopcorncart name
+            Gemoedelijke Popcornkar
         </name>
         <description>
             nft_sc26_festivepopcorncart desc
@@ -136084,7 +136120,7 @@
     </product>
     <product code="nft_sc26_popcornbucket">
         <name>
-            nft_sc26_popcornbucket name
+            Vrolijke Popcorn Emmer
         </name>
         <description>
             nft_sc26_popcornbucket desc
@@ -136108,7 +136144,7 @@
     </product>
     <product code="nft_sc26_xmasmerch">
         <name>
-            nft_sc26_xmasmerch name
+            Kerst Koopwaar
         </name>
         <description>
             nft_sc26_xmasmerch desc
@@ -136116,7 +136152,7 @@
     </product>
     <product code="nft_sc26_xmasshopstand">
         <name>
-            nft_sc26_xmasshopstand name
+            Gemoedelijke Winkelkraam
         </name>
         <description>
             nft_sc26_xmasshopstand desc
@@ -136124,7 +136160,7 @@
     </product>
     <product code="nft_sc26_xmaswalldisplay">
         <name>
-            nft_sc26_xmaswalldisplay name
+            Gemoedelijke Winkelmuur Display
         </name>
         <description>
             nft_sc26_xmaswalldisplay desc
@@ -171486,7 +171522,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="sc26_popcornbucket">
         <name>
-            sc26_popcornbucket name
+            Vrolijke Popcorn Emmer
         </name>
         <description>
             sc26_popcornbucket desc
@@ -171510,7 +171546,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="sc26_xmasmerch">
         <name>
-            sc26_xmasmerch name
+            Kerst Koopwaar
         </name>
         <description>
             sc26_xmasmerch desc
@@ -171518,7 +171554,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="sc26_xmasshopstand">
         <name>
-            sc26_xmasshopstand name
+            Gemoedelijke Winkelkraam
         </name>
         <description>
             sc26_xmasshopstand desc
@@ -171526,7 +171562,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="sc26_xmaswalldisplay">
         <name>
-            sc26_xmaswalldisplay name
+            Gemoedelijke Winkelmuur Display
         </name>
         <description>
             sc26_xmaswalldisplay desc
@@ -198586,7 +198622,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_bluewhitecandle">
         <name>
-            xmas_c26_bluewhitecandle name
+            Blauw/witte Kaars
         </name>
         <description>
             xmas_c26_bluewhitecandle desc
@@ -198594,7 +198630,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_candycanebumpercar">
         <name>
-            xmas_c26_candycanebumpercar name
+            Zuurstok Botsauto
         </name>
         <description>
             xmas_c26_candycanebumpercar desc
@@ -198602,7 +198638,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_candycanelamppost">
         <name>
-            xmas_c26_candycanelamppost name
+            Zuurstok Lantaarn
         </name>
         <description>
             xmas_c26_candycanelamppost desc
@@ -198610,7 +198646,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_candycanelane">
         <name>
-            xmas_c26_candycanelane name
+            Snoepstoep
         </name>
         <description>
             xmas_c26_candycanelane desc
@@ -198618,7 +198654,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_candycanelanecurve">
         <name>
-            xmas_c26_candycanelanecurve name
+            Bochtige Snoepstoep
         </name>
         <description>
             xmas_c26_candycanelanecurve desc
@@ -198626,7 +198662,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_cupsnowman">
         <name>
-            xmas_c26_cupsnowman name
+            Sneeuwpop Beker
         </name>
         <description>
             xmas_c26_cupsnowman desc
@@ -198634,7 +198670,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_decorhouse">
         <name>
-            xmas_c26_decorhouse name
+            Winterdorp Decor
         </name>
         <description>
             xmas_c26_decorhouse desc
@@ -198642,7 +198678,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_desksnowman">
         <name>
-            xmas_c26_desksnowman name
+            Sneeuwpop Tafel
         </name>
         <description>
             xmas_c26_desksnowman desc
@@ -198650,7 +198686,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_ferriswheel">
         <name>
-            xmas_c26_ferriswheel name
+            Mini Reuzenrad
         </name>
         <description>
             xmas_c26_ferriswheel desc
@@ -198658,7 +198694,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_giantgingerbreadhouse">
         <name>
-            xmas_c26_giantgingerbreadhouse name
+            Groot Peperkoekhuis
         </name>
         <description>
             xmas_c26_giantgingerbreadhouse desc
@@ -198666,7 +198702,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_giftduck">
         <name>
-            xmas_c26_giftduck name
+            Ingepakte Eend
         </name>
         <description>
             xmas_c26_giftduck desc
@@ -198674,7 +198710,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_gingerbreadcutout">
         <name>
-            xmas_c26_gingerbreadcutout name
+            Breed Peperkoek Muurtje
         </name>
         <description>
             xmas_c26_gingerbreadcutout desc
@@ -198682,7 +198718,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_gingerbreadcutoutthin">
         <name>
-            xmas_c26_gingerbreadcutoutthin name
+            Smal Peperkoek Muurtje
         </name>
         <description>
             xmas_c26_gingerbreadcutoutthin desc
@@ -198690,7 +198726,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_gingerbreadplate">
         <name>
-            xmas_c26_gingerbreadplate name
+            Bordje Peperkoekies
         </name>
         <description>
             xmas_c26_gingerbreadplate desc
@@ -198698,7 +198734,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_holidaymocktail">
         <name>
-            xmas_c26_holidaymocktail name
+            Feestdagen Mocktail
         </name>
         <description>
             xmas_c26_holidaymocktail desc
@@ -198706,7 +198742,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_monorail">
         <name>
-            xmas_c26_monorail name
+            Snoep Achtbaan
         </name>
         <description>
             xmas_c26_monorail desc
@@ -198714,7 +198750,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_monorailcorner">
         <name>
-            xmas_c26_monorailcorner name
+            Snoep Achtbaan Bocht
         </name>
         <description>
             xmas_c26_monorailcorner desc
@@ -198722,7 +198758,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_parkcottage">
         <name>
-            xmas_c26_parkcottage name
+            Attractiepark Huisje
         </name>
         <description>
             xmas_c26_parkcottage desc
@@ -198730,7 +198766,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_parkentrance">
         <name>
-            xmas_c26_parkentrance name
+            Attractiepark Toegangspoort
         </name>
         <description>
             xmas_c26_parkentrance desc
@@ -198738,7 +198774,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            xmas_c26_parktoteb name
+            Attractiepark Draagtas
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -198746,7 +198782,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_parktrashcan">
         <name>
-            xmas_c26_parktrashcan name
+            Attractiepark Prullenbak
         </name>
         <description>
             xmas_c26_parktrashcan desc
@@ -198754,7 +198790,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_reindeerplush">
         <name>
-            xmas_c26_reindeerplush name
+            Rendier Knuffel
         </name>
         <description>
             xmas_c26_reindeerplush desc
@@ -198762,7 +198798,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_reindeerringtoss">
         <name>
-            xmas_c26_reindeerringtoss name
+            Rendier Ringgooien
         </name>
         <description>
             xmas_c26_reindeerringtoss desc
@@ -198770,7 +198806,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_santaplush">
         <name>
-            xmas_c26_santaplush name
+            Kerstman Knuffel
         </name>
         <description>
             xmas_c26_santaplush desc
@@ -198778,7 +198814,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_snowduck">
         <name>
-            xmas_c26_snowduck name
+            Sneeuweend
         </name>
         <description>
             xmas_c26_snowduck desc
@@ -198786,7 +198822,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_snowglobe">
         <name>
-            xmas_c26_snowglobe name
+            Sneeuwbol voor de feestdagen
         </name>
         <description>
             xmas_c26_snowglobe desc
@@ -198794,7 +198830,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_stuffedstocking">
         <name>
-            xmas_c26_stuffedstocking name
+            Gevulde Sok
         </name>
         <description>
             xmas_c26_stuffedstocking desc
@@ -198802,7 +198838,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_teacup">
         <name>
-            xmas_c26_teacup name
+            Vrolijke Theekopjesattractie
         </name>
         <description>
             xmas_c26_teacup desc
@@ -198810,7 +198846,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_themeparkbackground">
         <name>
-            xmas_c26_themeparkbackground name
+            Attractiepark Achtergrond
         </name>
         <description>
             xmas_c26_themeparkbackground desc
@@ -198818,7 +198854,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_ticketbooth">
         <name>
-            xmas_c26_ticketbooth name
+            Attractiepark Ticketkiosk
         </name>
         <description>
             xmas_c26_ticketbooth desc
@@ -198826,7 +198862,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_xmasmonorailsleigh">
         <name>
-            xmas_c26_xmasmonorailsleigh name
+            Snoep Achtbaanslee
         </name>
         <description>
             xmas_c26_xmasmonorailsleigh desc
@@ -198834,7 +198870,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_xmaspopcorn">
         <name>
-            xmas_c26_xmaspopcorn name
+            Feestdagen Popcorn Emmer
         </name>
         <description>
             xmas_c26_xmaspopcorn desc
@@ -198842,7 +198878,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_c26_xmastreeballtoss">
         <name>
-            xmas_c26_xmastreeballtoss name
+            Kerstballen Gooien
         </name>
         <description>
             xmas_c26_xmastreeballtoss desc
@@ -198850,7 +198886,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
-            xmas_cloth_c26_friendlygingerbread name
+            Peperkoek Vriendje
         </name>
         <description>
             xmas_cloth_c26_friendlygingerbread desc
@@ -198858,7 +198894,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_gigagiftbow">
         <name>
-            xmas_cloth_c26_gigagiftbow name
+            Enorme Cadeaustrik
         </name>
         <description>
             xmas_cloth_c26_gigagiftbow desc
@@ -198866,7 +198902,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_gingerbreadbackpack">
         <name>
-            xmas_cloth_c26_gingerbreadbackpack name
+            Peperkoek Rugzak
         </name>
         <description>
             xmas_cloth_c26_gingerbreadbackpack desc
@@ -198874,7 +198910,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_gingerbreaddress">
         <name>
-            xmas_cloth_c26_gingerbreaddress name
+            Peperkoekjurk
         </name>
         <description>
             xmas_cloth_c26_gingerbreaddress desc
@@ -198882,7 +198918,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_santakeyring">
         <name>
-            xmas_cloth_c26_santakeyring name
+            Kerstman Sleutelhanger
         </name>
         <description>
             xmas_cloth_c26_santakeyring desc
@@ -198890,7 +198926,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_santamask">
         <name>
-            xmas_cloth_c26_santamask name
+            DIY Kerstman Masker
         </name>
         <description>
             xmas_cloth_c26_santamask desc
@@ -198898,7 +198934,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_shortshag">
         <name>
-            xmas_cloth_c26_shortshag name
+            Kort Laagjes Kapsel
         </name>
         <description>
             xmas_cloth_c26_shortshag desc
@@ -198906,7 +198942,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_themeparkheadband">
         <name>
-            xmas_cloth_c26_themeparkheadband name
+            Attractiepark Haarband
         </name>
         <description>
             xmas_cloth_c26_themeparkheadband desc
@@ -198922,7 +198958,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_xmastophat">
         <name>
-            xmas_cloth_c26_xmastophat name
+            Feestelijke Hoge Hoed
         </name>
         <description>
             xmas_cloth_c26_xmastophat desc
@@ -199858,7 +199894,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="year2027">
         <name>
-            year2027 name
+            Aftelbord tot 2027
         </name>
         <description>
             year2027 desc

@@ -52017,6 +52017,11 @@
         "description": ""
       },
       {
+        "code": "dia_c26_birdfeeder",
+        "name": "Metallinen linnunsyötin",
+        "description": ""
+      },
+      {
         "code": "dia_c26_charcuterie",
         "name": "Charcuterie-leikkelelautanen",
         "description": ""
@@ -52042,8 +52047,23 @@
         "description": ""
       },
       {
+        "code": "dia_c26_plantpot",
+        "name": "Luminen ruukkukukka",
+        "description": ""
+      },
+      {
         "code": "dia_c26_pumpkinspice",
         "name": "Kurpitsamaustejuoma",
+        "description": ""
+      },
+      {
+        "code": "dia_c26_tinygreenhouse",
+        "name": "Pieni talvikasvihuone",
+        "description": ""
+      },
+      {
+        "code": "dia_c26_wateringcan",
+        "name": "Jäätynyt kastelukannu",
         "description": ""
       },
       {
@@ -54278,7 +54298,7 @@
       },
       {
         "code": "ducket_c26_birdfeeder",
-        "name": "ducket_c26_birdfeeder name",
+        "name": "Metallinen linnunsyötin",
         "description": "ducket_c26_birdfeeder desc"
       },
       {
@@ -54393,7 +54413,7 @@
       },
       {
         "code": "ducket_c26_plantpot",
-        "name": "ducket_c26_plantpot name",
+        "name": "Luminen ruukkukukka",
         "description": "ducket_c26_plantpot desc"
       },
       {
@@ -54437,6 +54457,16 @@
         "description": "ducket_c26_sweetflowers desc"
       },
       {
+        "code": "ducket_c26_tinygreenhouse",
+        "name": "Pieni talvikasvihuone",
+        "description": ""
+      },
+      {
+        "code": "ducket_c26_wateringcan",
+        "name": "Jäätynyt kastelukannu",
+        "description": ""
+      },
+      {
         "code": "ducket_c27_gardenstake",
         "name": "ducket_c27_gardenstake name",
         "description": "ducket_c27_gardenstake desc"
@@ -54463,12 +54493,12 @@
       },
       {
         "code": "ducket_c27_tinygreenhouse",
-        "name": "$product_ducket_c26_tinygreenhouse_name$",
+        "name": "Pieni talvikasvihuone",
         "description": "ducket_c27_tinygreenhouse desc"
       },
       {
         "code": "ducket_c27_wateringcan",
-        "name": "$product_ducket_c26_wateringcan_name$",
+        "name": "Jäätynyt kastelukannu",
         "description": "ducket_c27_wateringcan desc"
       },
       {
@@ -88273,7 +88303,7 @@
       },
       {
         "code": "nft_sc26_festivepopcorncart",
-        "name": "nft_sc26_festivepopcorncart name",
+        "name": "Jouluinen popcornämpäri",
         "description": "nft_sc26_festivepopcorncart desc"
       },
       {
@@ -88283,7 +88313,7 @@
       },
       {
         "code": "nft_sc26_popcornbucket",
-        "name": "nft_sc26_popcornbucket name",
+        "name": "Juhlava popcornämpäri",
         "description": "nft_sc26_popcornbucket desc"
       },
       {
@@ -88298,17 +88328,17 @@
       },
       {
         "code": "nft_sc26_xmasmerch",
-        "name": "nft_sc26_xmasmerch name",
+        "name": "Joulutuotteet",
         "description": "nft_sc26_xmasmerch desc"
       },
       {
         "code": "nft_sc26_xmasshopstand",
-        "name": "nft_sc26_xmasshopstand name",
+        "name": "Jouluinen myyntikoju",
         "description": "nft_sc26_xmasshopstand desc"
       },
       {
         "code": "nft_sc26_xmaswalldisplay",
-        "name": "nft_sc26_xmaswalldisplay name",
+        "name": "Myymälän jouluinen seinäesillepano",
         "description": "nft_sc26_xmaswalldisplay desc"
       },
       {
@@ -111313,7 +111343,7 @@
       },
       {
         "code": "sc26_popcornbucket",
-        "name": "sc26_popcornbucket name",
+        "name": "Juhlava popcornämpäri",
         "description": "sc26_popcornbucket desc"
       },
       {
@@ -111328,17 +111358,17 @@
       },
       {
         "code": "sc26_xmasmerch",
-        "name": "sc26_xmasmerch name",
+        "name": "Joulutuotteet",
         "description": "sc26_xmasmerch desc"
       },
       {
         "code": "sc26_xmasshopstand",
-        "name": "sc26_xmasshopstand name",
+        "name": "Jouluinen myyntikoju",
         "description": "sc26_xmasshopstand desc"
       },
       {
         "code": "sc26_xmaswalldisplay",
-        "name": "sc26_xmaswalldisplay name",
+        "name": "Myymälän jouluinen seinäesillepano",
         "description": "sc26_xmaswalldisplay desc"
       },
       {
@@ -128718,207 +128748,207 @@
       },
       {
         "code": "xmas_c26_bluewhitecandle",
-        "name": "xmas_c26_bluewhitecandle name",
+        "name": "Sinivalkoinen kynttilä",
         "description": "xmas_c26_bluewhitecandle desc"
       },
       {
         "code": "xmas_c26_candycanebumpercar",
-        "name": "xmas_c26_candycanebumpercar name",
+        "name": "Karkkikeppitörmäilyauto",
         "description": "xmas_c26_candycanebumpercar desc"
       },
       {
         "code": "xmas_c26_candycanelamppost",
-        "name": "xmas_c26_candycanelamppost name",
+        "name": "Karkkikeppilamppupylväs",
         "description": "xmas_c26_candycanelamppost desc"
       },
       {
         "code": "xmas_c26_candycanelane",
-        "name": "xmas_c26_candycanelane name",
+        "name": "Karkkikeppikuja",
         "description": "xmas_c26_candycanelane desc"
       },
       {
         "code": "xmas_c26_candycanelanecurve",
-        "name": "xmas_c26_candycanelanecurve name",
+        "name": "Mutkikas karkkikeppikuja",
         "description": "xmas_c26_candycanelanecurve desc"
       },
       {
         "code": "xmas_c26_cupsnowman",
-        "name": "xmas_c26_cupsnowman name",
+        "name": "Lumiukkomuki",
         "description": "xmas_c26_cupsnowman desc"
       },
       {
         "code": "xmas_c26_decorhouse",
-        "name": "xmas_c26_decorhouse name",
+        "name": "Joulukyläkoriste",
         "description": "xmas_c26_decorhouse desc"
       },
       {
         "code": "xmas_c26_desksnowman",
-        "name": "xmas_c26_desksnowman name",
+        "name": "Pöytälumiukko",
         "description": "xmas_c26_desksnowman desc"
       },
       {
         "code": "xmas_c26_ferriswheel",
-        "name": "xmas_c26_ferriswheel name",
+        "name": "Minimaailmanpyörä",
         "description": "xmas_c26_ferriswheel desc"
       },
       {
         "code": "xmas_c26_giantgingerbreadhouse",
-        "name": "xmas_c26_giantgingerbreadhouse name",
+        "name": "Jätti piparkakkutalo",
         "description": "xmas_c26_giantgingerbreadhouse desc"
       },
       {
         "code": "xmas_c26_giftduck",
-        "name": "xmas_c26_giftduck name",
+        "name": "Lahjapakettiankka",
         "description": "xmas_c26_giftduck desc"
       },
       {
         "code": "xmas_c26_gingerbreadcutout",
-        "name": "xmas_c26_gingerbreadcutout name",
+        "name": "Piparkakkukoriste",
         "description": "xmas_c26_gingerbreadcutout desc"
       },
       {
         "code": "xmas_c26_gingerbreadcutoutthin",
-        "name": "xmas_c26_gingerbreadcutoutthin name",
+        "name": "Ohut piparkakkukoriste",
         "description": "xmas_c26_gingerbreadcutoutthin desc"
       },
       {
         "code": "xmas_c26_gingerbreadplate",
-        "name": "xmas_c26_gingerbreadplate name",
+        "name": "Piparkakkulautanen",
         "description": "xmas_c26_gingerbreadplate desc"
       },
       {
         "code": "xmas_c26_holidaymocktail",
-        "name": "xmas_c26_holidaymocktail name",
+        "name": "Jouluinen mocktail",
         "description": "xmas_c26_holidaymocktail desc"
       },
       {
         "code": "xmas_c26_monorail",
-        "name": "xmas_c26_monorail name",
+        "name": "Karkkikohorata",
         "description": "xmas_c26_monorail desc"
       },
       {
         "code": "xmas_c26_monorailcorner",
-        "name": "xmas_c26_monorailcorner name",
+        "name": "Karkkikohoradan kaarre",
         "description": "xmas_c26_monorailcorner desc"
       },
       {
         "code": "xmas_c26_parkcottage",
-        "name": "xmas_c26_parkcottage name",
+        "name": "Huvipuistomökki",
         "description": "xmas_c26_parkcottage desc"
       },
       {
         "code": "xmas_c26_parkentrance",
-        "name": "xmas_c26_parkentrance name",
+        "name": "Huvipuiston sisäänkäyntiportti",
         "description": "xmas_c26_parkentrance desc"
       },
       {
         "code": "xmas_c26_parktoteb",
-        "name": "xmas_c26_parktoteb name",
+        "name": "Huvipuistokassi",
         "description": "xmas_c26_parktoteb desc"
       },
       {
         "code": "xmas_c26_parktrashcan",
-        "name": "xmas_c26_parktrashcan name",
+        "name": "Huvipuiston roskakori",
         "description": "xmas_c26_parktrashcan desc"
       },
       {
         "code": "xmas_c26_reindeerplush",
-        "name": "xmas_c26_reindeerplush name",
+        "name": "Poropehmo",
         "description": "xmas_c26_reindeerplush desc"
       },
       {
         "code": "xmas_c26_reindeerringtoss",
-        "name": "xmas_c26_reindeerringtoss name",
+        "name": "Poron renkaanheitto",
         "description": "xmas_c26_reindeerringtoss desc"
       },
       {
         "code": "xmas_c26_santaplush",
-        "name": "xmas_c26_santaplush name",
+        "name": "Joulupukkipehmolelu",
         "description": "xmas_c26_santaplush desc"
       },
       {
         "code": "xmas_c26_snowduck",
-        "name": "xmas_c26_snowduck name",
+        "name": "Lumiankka",
         "description": "xmas_c26_snowduck desc"
       },
       {
         "code": "xmas_c26_snowglobe",
-        "name": "xmas_c26_snowglobe name",
+        "name": "Jouluinen lumisadepallo",
         "description": "xmas_c26_snowglobe desc"
       },
       {
         "code": "xmas_c26_stuffedstocking",
-        "name": "xmas_c26_stuffedstocking name",
+        "name": "Täytetty joulusukka",
         "description": "xmas_c26_stuffedstocking desc"
       },
       {
         "code": "xmas_c26_teacup",
-        "name": "xmas_c26_teacup name",
+        "name": "Iloinen teekuppikaruselli",
         "description": "xmas_c26_teacup desc"
       },
       {
         "code": "xmas_c26_themeparkbackground",
-        "name": "xmas_c26_themeparkbackground name",
+        "name": "Huvipuistotausta",
         "description": "xmas_c26_themeparkbackground desc"
       },
       {
         "code": "xmas_c26_ticketbooth",
-        "name": "xmas_c26_ticketbooth name",
+        "name": "Huvipuiston lippukioski",
         "description": "xmas_c26_ticketbooth desc"
       },
       {
         "code": "xmas_c26_xmasmonorailsleigh",
-        "name": "xmas_c26_xmasmonorailsleigh name",
+        "name": "Karkkikohoradan reki",
         "description": "xmas_c26_xmasmonorailsleigh desc"
       },
       {
         "code": "xmas_c26_xmaspopcorn",
-        "name": "xmas_c26_xmaspopcorn name",
+        "name": "Jouluinen popcornämpäri",
         "description": "xmas_c26_xmaspopcorn desc"
       },
       {
         "code": "xmas_c26_xmastreeballtoss",
-        "name": "xmas_c26_xmastreeballtoss name",
+        "name": "Joulukuusen pallonheitto",
         "description": "xmas_c26_xmastreeballtoss desc"
       },
       {
         "code": "xmas_cloth_c26_friendlygingerbread",
-        "name": "xmas_cloth_c26_friendlygingerbread name",
+        "name": "Piparkakkukumppani",
         "description": "xmas_cloth_c26_friendlygingerbread desc"
       },
       {
         "code": "xmas_cloth_c26_gigagiftbow",
-        "name": "xmas_cloth_c26_gigagiftbow name",
+        "name": "Valtava lahjarusetti",
         "description": "xmas_cloth_c26_gigagiftbow desc"
       },
       {
         "code": "xmas_cloth_c26_gingerbreadbackpack",
-        "name": "xmas_cloth_c26_gingerbreadbackpack name",
+        "name": "Piparkakkureppu",
         "description": "xmas_cloth_c26_gingerbreadbackpack desc"
       },
       {
         "code": "xmas_cloth_c26_gingerbreaddress",
-        "name": "xmas_cloth_c26_gingerbreaddress name",
+        "name": "Piparkakkumekko",
         "description": "xmas_cloth_c26_gingerbreaddress desc"
       },
       {
         "code": "xmas_cloth_c26_santakeyring",
-        "name": "xmas_cloth_c26_santakeyring name",
+        "name": "Joulupukkiavaimenperä",
         "description": "xmas_cloth_c26_santakeyring desc"
       },
       {
         "code": "xmas_cloth_c26_santamask",
-        "name": "xmas_cloth_c26_santamask name",
+        "name": "Tee-se-itse-joulupukkinaamio",
         "description": "xmas_cloth_c26_santamask desc"
       },
       {
         "code": "xmas_cloth_c26_shortshag",
-        "name": "xmas_cloth_c26_shortshag name",
+        "name": "Lyhyt kerrosleikkaus",
         "description": "xmas_cloth_c26_shortshag desc"
       },
       {
         "code": "xmas_cloth_c26_themeparkheadband",
-        "name": "xmas_cloth_c26_themeparkheadband name",
+        "name": "Huvipuistopanta",
         "description": "xmas_cloth_c26_themeparkheadband desc"
       },
       {
@@ -128928,7 +128958,7 @@
       },
       {
         "code": "xmas_cloth_c26_xmastophat",
-        "name": "xmas_cloth_c26_xmastophat name",
+        "name": "Jouluinen silinterihattu",
         "description": "xmas_cloth_c26_xmastophat desc"
       },
       {
@@ -129573,7 +129603,7 @@
       },
       {
         "code": "year2027",
-        "name": "year2027 name",
+        "name": "Lähtölaskenta uuteen vuoteen 2027",
         "description": "year2027 desc"
       },
       {

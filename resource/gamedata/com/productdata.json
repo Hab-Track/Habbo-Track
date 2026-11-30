@@ -58027,6 +58027,11 @@
         "description": ""
       },
       {
+        "code": "dia_c26_birdfeeder",
+        "name": "Metallic Bird Feeder",
+        "description": ""
+      },
+      {
         "code": "dia_c26_charcuterie",
         "name": "Charcuterie Board",
         "description": ""
@@ -58052,8 +58057,23 @@
         "description": ""
       },
       {
+        "code": "dia_c26_plantpot",
+        "name": "Snowy Plant Pot",
+        "description": ""
+      },
+      {
         "code": "dia_c26_pumpkinspice",
         "name": "Pumpkin Spice Drink",
+        "description": ""
+      },
+      {
+        "code": "dia_c26_tinygreenhouse",
+        "name": "Tiny Winter Greenhouse",
+        "description": ""
+      },
+      {
+        "code": "dia_c26_wateringcan",
+        "name": "Frozen Watering Can",
         "description": ""
       },
       {
@@ -60313,7 +60333,7 @@
       },
       {
         "code": "ducket_c26_birdfeeder",
-        "name": "ducket_c26_birdfeeder name",
+        "name": "Metallic Bird Feeder",
         "description": "ducket_c26_birdfeeder desc"
       },
       {
@@ -60428,7 +60448,7 @@
       },
       {
         "code": "ducket_c26_plantpot",
-        "name": "ducket_c26_plantpot name",
+        "name": "Snowy Plant Pot",
         "description": "ducket_c26_plantpot desc"
       },
       {
@@ -60472,6 +60492,16 @@
         "description": "ducket_c26_sweetflowers desc"
       },
       {
+        "code": "ducket_c26_tinygreenhouse",
+        "name": "Tiny Winter Greenhouse",
+        "description": ""
+      },
+      {
+        "code": "ducket_c26_wateringcan",
+        "name": "Frozen Watering Can",
+        "description": ""
+      },
+      {
         "code": "ducket_c27_gardenstake",
         "name": "ducket_c27_gardenstake name",
         "description": "ducket_c27_gardenstake desc"
@@ -60498,12 +60528,12 @@
       },
       {
         "code": "ducket_c27_tinygreenhouse",
-        "name": "$product_ducket_c26_tinygreenhouse_name$",
+        "name": "Tiny Winter Greenhouse",
         "description": "ducket_c27_tinygreenhouse desc"
       },
       {
         "code": "ducket_c27_wateringcan",
-        "name": "$product_ducket_c26_wateringcan_name$",
+        "name": "Frozen Watering Can",
         "description": "ducket_c27_wateringcan desc"
       },
       {
@@ -94728,7 +94758,7 @@
       },
       {
         "code": "nft_sc26_festivepopcorncart",
-        "name": "nft_sc26_festivepopcorncart name",
+        "name": "Festive Popcorn Cart",
         "description": "nft_sc26_festivepopcorncart desc"
       },
       {
@@ -94738,7 +94768,7 @@
       },
       {
         "code": "nft_sc26_popcornbucket",
-        "name": "nft_sc26_popcornbucket name",
+        "name": "Merry Popcorn Bucket",
         "description": "nft_sc26_popcornbucket desc"
       },
       {
@@ -94753,17 +94783,17 @@
       },
       {
         "code": "nft_sc26_xmasmerch",
-        "name": "nft_sc26_xmasmerch name",
+        "name": "Merry Merchandise",
         "description": "nft_sc26_xmasmerch desc"
       },
       {
         "code": "nft_sc26_xmasshopstand",
-        "name": "nft_sc26_xmasshopstand name",
+        "name": "Festive Shop Stand",
         "description": "nft_sc26_xmasshopstand desc"
       },
       {
         "code": "nft_sc26_xmaswalldisplay",
-        "name": "nft_sc26_xmaswalldisplay name",
+        "name": "Festive Shop Wall Display",
         "description": "nft_sc26_xmaswalldisplay desc"
       },
       {
@@ -117958,7 +117988,7 @@
       },
       {
         "code": "sc26_popcornbucket",
-        "name": "sc26_popcornbucket name",
+        "name": "Merry Popcorn Bucket",
         "description": "sc26_popcornbucket desc"
       },
       {
@@ -117973,17 +118003,17 @@
       },
       {
         "code": "sc26_xmasmerch",
-        "name": "sc26_xmasmerch name",
+        "name": "Merry Merchandise",
         "description": "sc26_xmasmerch desc"
       },
       {
         "code": "sc26_xmasshopstand",
-        "name": "sc26_xmasshopstand name",
+        "name": "Festive Shop Stand",
         "description": "sc26_xmasshopstand desc"
       },
       {
         "code": "sc26_xmaswalldisplay",
-        "name": "sc26_xmaswalldisplay name",
+        "name": "Festive Shop Wall Display",
         "description": "sc26_xmaswalldisplay desc"
       },
       {
@@ -135758,207 +135788,207 @@
       },
       {
         "code": "xmas_c26_bluewhitecandle",
-        "name": "xmas_c26_bluewhitecandle name",
+        "name": "Blue and White Candle",
         "description": "xmas_c26_bluewhitecandle desc"
       },
       {
         "code": "xmas_c26_candycanebumpercar",
-        "name": "xmas_c26_candycanebumpercar name",
+        "name": "Candy Cane Bumper Car",
         "description": "xmas_c26_candycanebumpercar desc"
       },
       {
         "code": "xmas_c26_candycanelamppost",
-        "name": "xmas_c26_candycanelamppost name",
+        "name": "Candy Cane Lamp Post",
         "description": "xmas_c26_candycanelamppost desc"
       },
       {
         "code": "xmas_c26_candycanelane",
-        "name": "xmas_c26_candycanelane name",
+        "name": "Candy Cane Lane",
         "description": "xmas_c26_candycanelane desc"
       },
       {
         "code": "xmas_c26_candycanelanecurve",
-        "name": "xmas_c26_candycanelanecurve name",
+        "name": "Curved Candy Cane Lane",
         "description": "xmas_c26_candycanelanecurve desc"
       },
       {
         "code": "xmas_c26_cupsnowman",
-        "name": "xmas_c26_cupsnowman name",
+        "name": "Cup Snowman",
         "description": "xmas_c26_cupsnowman desc"
       },
       {
         "code": "xmas_c26_decorhouse",
-        "name": "xmas_c26_decorhouse name",
+        "name": "Holiday Village Decor",
         "description": "xmas_c26_decorhouse desc"
       },
       {
         "code": "xmas_c26_desksnowman",
-        "name": "xmas_c26_desksnowman name",
+        "name": "Desk Snowman",
         "description": "xmas_c26_desksnowman desc"
       },
       {
         "code": "xmas_c26_ferriswheel",
-        "name": "xmas_c26_ferriswheel name",
+        "name": "Mini Ferris Wheel",
         "description": "xmas_c26_ferriswheel desc"
       },
       {
         "code": "xmas_c26_giantgingerbreadhouse",
-        "name": "xmas_c26_giantgingerbreadhouse name",
+        "name": "Giant Gingerbread House",
         "description": "xmas_c26_giantgingerbreadhouse desc"
       },
       {
         "code": "xmas_c26_giftduck",
-        "name": "xmas_c26_giftduck name",
+        "name": "Gift Wrapped Duck",
         "description": "xmas_c26_giftduck desc"
       },
       {
         "code": "xmas_c26_gingerbreadcutout",
-        "name": "xmas_c26_gingerbreadcutout name",
+        "name": "Gingerbread Cutout",
         "description": "xmas_c26_gingerbreadcutout desc"
       },
       {
         "code": "xmas_c26_gingerbreadcutoutthin",
-        "name": "xmas_c26_gingerbreadcutoutthin name",
+        "name": "Thin Gingerbread Cutout",
         "description": "xmas_c26_gingerbreadcutoutthin desc"
       },
       {
         "code": "xmas_c26_gingerbreadplate",
-        "name": "xmas_c26_gingerbreadplate name",
+        "name": "Plate of Gingerbread",
         "description": "xmas_c26_gingerbreadplate desc"
       },
       {
         "code": "xmas_c26_holidaymocktail",
-        "name": "xmas_c26_holidaymocktail name",
+        "name": "Holiday Mocktail",
         "description": "xmas_c26_holidaymocktail desc"
       },
       {
         "code": "xmas_c26_monorail",
-        "name": "xmas_c26_monorail name",
+        "name": "Candy Monorail",
         "description": "xmas_c26_monorail desc"
       },
       {
         "code": "xmas_c26_monorailcorner",
-        "name": "xmas_c26_monorailcorner name",
+        "name": "Candy Monorail Corner",
         "description": "xmas_c26_monorailcorner desc"
       },
       {
         "code": "xmas_c26_parkcottage",
-        "name": "xmas_c26_parkcottage name",
+        "name": "Theme Park Cottage",
         "description": "xmas_c26_parkcottage desc"
       },
       {
         "code": "xmas_c26_parkentrance",
-        "name": "xmas_c26_parkentrance name",
+        "name": "Theme Park Entrance Gate",
         "description": "xmas_c26_parkentrance desc"
       },
       {
         "code": "xmas_c26_parktoteb",
-        "name": "xmas_c26_parktoteb name",
+        "name": "Theme Park Tote",
         "description": "xmas_c26_parktoteb desc"
       },
       {
         "code": "xmas_c26_parktrashcan",
-        "name": "xmas_c26_parktrashcan name",
+        "name": "Theme Park Trash Can",
         "description": "xmas_c26_parktrashcan desc"
       },
       {
         "code": "xmas_c26_reindeerplush",
-        "name": "xmas_c26_reindeerplush name",
+        "name": "Reindeer Plush",
         "description": "xmas_c26_reindeerplush desc"
       },
       {
         "code": "xmas_c26_reindeerringtoss",
-        "name": "xmas_c26_reindeerringtoss name",
+        "name": "Reindeer Ring Toss",
         "description": "xmas_c26_reindeerringtoss desc"
       },
       {
         "code": "xmas_c26_santaplush",
-        "name": "xmas_c26_santaplush name",
+        "name": "Santa plush",
         "description": "xmas_c26_santaplush desc"
       },
       {
         "code": "xmas_c26_snowduck",
-        "name": "xmas_c26_snowduck name",
+        "name": "Snowduck",
         "description": "xmas_c26_snowduck desc"
       },
       {
         "code": "xmas_c26_snowglobe",
-        "name": "xmas_c26_snowglobe name",
+        "name": "Holiday Snow Globe",
         "description": "xmas_c26_snowglobe desc"
       },
       {
         "code": "xmas_c26_stuffedstocking",
-        "name": "xmas_c26_stuffedstocking name",
+        "name": "Stuffed Stocking",
         "description": "xmas_c26_stuffedstocking desc"
       },
       {
         "code": "xmas_c26_teacup",
-        "name": "xmas_c26_teacup name",
+        "name": "Jolly Teacup Ride",
         "description": "xmas_c26_teacup desc"
       },
       {
         "code": "xmas_c26_themeparkbackground",
-        "name": "xmas_c26_themeparkbackground name",
+        "name": "Theme Park Background",
         "description": "xmas_c26_themeparkbackground desc"
       },
       {
         "code": "xmas_c26_ticketbooth",
-        "name": "xmas_c26_ticketbooth name",
+        "name": "Theme Park Ticket Booth",
         "description": "xmas_c26_ticketbooth desc"
       },
       {
         "code": "xmas_c26_xmasmonorailsleigh",
-        "name": "xmas_c26_xmasmonorailsleigh name",
+        "name": "Candy Monorail Sleigh",
         "description": "xmas_c26_xmasmonorailsleigh desc"
       },
       {
         "code": "xmas_c26_xmaspopcorn",
-        "name": "xmas_c26_xmaspopcorn name",
+        "name": "Festive Popcorn Bucket",
         "description": "xmas_c26_xmaspopcorn desc"
       },
       {
         "code": "xmas_c26_xmastreeballtoss",
-        "name": "xmas_c26_xmastreeballtoss name",
+        "name": "Holiday Tree Ball Toss",
         "description": "xmas_c26_xmastreeballtoss desc"
       },
       {
         "code": "xmas_cloth_c26_friendlygingerbread",
-        "name": "xmas_cloth_c26_friendlygingerbread name",
+        "name": "Gingerbread Companion",
         "description": "xmas_cloth_c26_friendlygingerbread desc"
       },
       {
         "code": "xmas_cloth_c26_gigagiftbow",
-        "name": "xmas_cloth_c26_gigagiftbow name",
+        "name": "Gigantic Gift Bow",
         "description": "xmas_cloth_c26_gigagiftbow desc"
       },
       {
         "code": "xmas_cloth_c26_gingerbreadbackpack",
-        "name": "xmas_cloth_c26_gingerbreadbackpack name",
+        "name": "Gingerbread Backpack",
         "description": "xmas_cloth_c26_gingerbreadbackpack desc"
       },
       {
         "code": "xmas_cloth_c26_gingerbreaddress",
-        "name": "xmas_cloth_c26_gingerbreaddress name",
+        "name": "Gingerbread Dress",
         "description": "xmas_cloth_c26_gingerbreaddress desc"
       },
       {
         "code": "xmas_cloth_c26_santakeyring",
-        "name": "xmas_cloth_c26_santakeyring name",
+        "name": "Santa Keyring",
         "description": "xmas_cloth_c26_santakeyring desc"
       },
       {
         "code": "xmas_cloth_c26_santamask",
-        "name": "xmas_cloth_c26_santamask name",
+        "name": "DIY Santa Mask",
         "description": "xmas_cloth_c26_santamask desc"
       },
       {
         "code": "xmas_cloth_c26_shortshag",
-        "name": "xmas_cloth_c26_shortshag name",
+        "name": "Short Shag Haircut",
         "description": "xmas_cloth_c26_shortshag desc"
       },
       {
         "code": "xmas_cloth_c26_themeparkheadband",
-        "name": "xmas_cloth_c26_themeparkheadband name",
+        "name": "Theme Park Headband",
         "description": "xmas_cloth_c26_themeparkheadband desc"
       },
       {
@@ -135968,7 +135998,7 @@
       },
       {
         "code": "xmas_cloth_c26_xmastophat",
-        "name": "xmas_cloth_c26_xmastophat name",
+        "name": "Festive Top Hat",
         "description": "xmas_cloth_c26_xmastophat desc"
       },
       {
@@ -136618,7 +136648,7 @@
       },
       {
         "code": "year2027",
-        "name": "year2027 name",
+        "name": "2027 NY Countdown",
         "description": "year2027 desc"
       },
       {

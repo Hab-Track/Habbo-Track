@@ -79562,6 +79562,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_birdfeeder">
+        <name>
+            Mangiatoia per Uccelli Metallica
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_charcuterie">
         <name>
             Tagliere di Salumi e Formaggi
@@ -79592,9 +79598,27 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_plantpot">
+        <name>
+            Vaso Innevato
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_pumpkinspice">
         <name>
             Bevanda al Pumpkin Spice
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_tinygreenhouse">
+        <name>
+            Piccola Serra Invernale
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_wateringcan">
+        <name>
+            Annaffiatoio Congelato
         </name>
         <description></description>
     </product>
@@ -83126,7 +83150,7 @@
     </product>
     <product code="ducket_c26_birdfeeder">
         <name>
-            ducket_c26_birdfeeder name
+            Mangiatoia per Uccelli Metallica
         </name>
         <description>
             ducket_c26_birdfeeder desc
@@ -83310,7 +83334,7 @@
     </product>
     <product code="ducket_c26_plantpot">
         <name>
-            ducket_c26_plantpot name
+            Vaso Innevato
         </name>
         <description>
             ducket_c26_plantpot desc
@@ -83380,6 +83404,18 @@
             ducket_c26_sweetflowers desc
         </description>
     </product>
+    <product code="ducket_c26_tinygreenhouse">
+        <name>
+            Piccola Serra Invernale
+        </name>
+        <description></description>
+    </product>
+    <product code="ducket_c26_wateringcan">
+        <name>
+            Annaffiatoio Congelato
+        </name>
+        <description></description>
+    </product>
     <product code="ducket_c27_gardenstake">
         <name>
             ducket_c27_gardenstake name
@@ -83422,7 +83458,7 @@
     </product>
     <product code="ducket_c27_tinygreenhouse">
         <name>
-            $product_ducket_c26_tinygreenhouse_name$
+            Piccola Serra Invernale
         </name>
         <description>
             ducket_c27_tinygreenhouse desc
@@ -83430,7 +83466,7 @@
     </product>
     <product code="ducket_c27_wateringcan">
         <name>
-            $product_ducket_c26_wateringcan_name$
+            Annaffiatoio Congelato
         </name>
         <description>
             ducket_c27_wateringcan desc
@@ -136038,7 +136074,7 @@
     </product>
     <product code="nft_sc26_festivepopcorncart">
         <name>
-            nft_sc26_festivepopcorncart name
+            Carretto dei Popcorn Festivo
         </name>
         <description>
             nft_sc26_festivepopcorncart desc
@@ -136054,7 +136090,7 @@
     </product>
     <product code="nft_sc26_popcornbucket">
         <name>
-            nft_sc26_popcornbucket name
+            Secchiello di Popcorn Natalizio
         </name>
         <description>
             nft_sc26_popcornbucket desc
@@ -136078,7 +136114,7 @@
     </product>
     <product code="nft_sc26_xmasmerch">
         <name>
-            nft_sc26_xmasmerch name
+            Merchandising Natalizio
         </name>
         <description>
             nft_sc26_xmasmerch desc
@@ -136086,7 +136122,7 @@
     </product>
     <product code="nft_sc26_xmasshopstand">
         <name>
-            nft_sc26_xmasshopstand name
+            Bancarella Festiva
         </name>
         <description>
             nft_sc26_xmasshopstand desc
@@ -136094,7 +136130,7 @@
     </product>
     <product code="nft_sc26_xmaswalldisplay">
         <name>
-            nft_sc26_xmaswalldisplay name
+            Allestimento Festivo per Vetrina
         </name>
         <description>
             nft_sc26_xmaswalldisplay desc
@@ -171439,7 +171475,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="sc26_popcornbucket">
         <name>
-            sc26_popcornbucket name
+            Secchiello di Popcorn Natalizio
         </name>
         <description>
             sc26_popcornbucket desc
@@ -171463,7 +171499,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="sc26_xmasmerch">
         <name>
-            sc26_xmasmerch name
+            Merchandising Natalizio
         </name>
         <description>
             sc26_xmasmerch desc
@@ -171471,7 +171507,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="sc26_xmasshopstand">
         <name>
-            sc26_xmasshopstand name
+            Bancarella Festiva
         </name>
         <description>
             sc26_xmasshopstand desc
@@ -171479,7 +171515,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="sc26_xmaswalldisplay">
         <name>
-            sc26_xmaswalldisplay name
+            Allestimento Festivo per Vetrina
         </name>
         <description>
             sc26_xmaswalldisplay desc
@@ -198449,7 +198485,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_bluewhitecandle">
         <name>
-            xmas_c26_bluewhitecandle name
+            Candela Bianca e Blu
         </name>
         <description>
             xmas_c26_bluewhitecandle desc
@@ -198457,7 +198493,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_candycanebumpercar">
         <name>
-            xmas_c26_candycanebumpercar name
+            Autoscontro Bastoncino di Zucchero
         </name>
         <description>
             xmas_c26_candycanebumpercar desc
@@ -198465,7 +198501,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_candycanelamppost">
         <name>
-            xmas_c26_candycanelamppost name
+            Lampione Bastoncino di Zucchero
         </name>
         <description>
             xmas_c26_candycanelamppost desc
@@ -198473,7 +198509,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_candycanelane">
         <name>
-            xmas_c26_candycanelane name
+            Viale di Bastoncini di Zucchero
         </name>
         <description>
             xmas_c26_candycanelane desc
@@ -198481,7 +198517,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_candycanelanecurve">
         <name>
-            xmas_c26_candycanelanecurve name
+            Curva del Viale di Bastoncini di Zucchero
         </name>
         <description>
             xmas_c26_candycanelanecurve desc
@@ -198489,7 +198525,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_cupsnowman">
         <name>
-            xmas_c26_cupsnowman name
+            Tazza Pupazzo di Neve
         </name>
         <description>
             xmas_c26_cupsnowman desc
@@ -198497,7 +198533,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_decorhouse">
         <name>
-            xmas_c26_decorhouse name
+            Decorazione per Villaggio delle Feste
         </name>
         <description>
             xmas_c26_decorhouse desc
@@ -198505,7 +198541,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_desksnowman">
         <name>
-            xmas_c26_desksnowman name
+            Pupazzo di Neve da Scrivania
         </name>
         <description>
             xmas_c26_desksnowman desc
@@ -198513,7 +198549,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_ferriswheel">
         <name>
-            xmas_c26_ferriswheel name
+            Mini Giostra Panoramica
         </name>
         <description>
             xmas_c26_ferriswheel desc
@@ -198521,7 +198557,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_giantgingerbreadhouse">
         <name>
-            xmas_c26_giantgingerbreadhouse name
+            Casa di Pan di Zenzero Gigante
         </name>
         <description>
             xmas_c26_giantgingerbreadhouse desc
@@ -198529,7 +198565,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_giftduck">
         <name>
-            xmas_c26_giftduck name
+            Anatra in Pacchetto Regalo
         </name>
         <description>
             xmas_c26_giftduck desc
@@ -198537,7 +198573,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_gingerbreadcutout">
         <name>
-            xmas_c26_gingerbreadcutout name
+            Sagoma di Pan di Zenzero
         </name>
         <description>
             xmas_c26_gingerbreadcutout desc
@@ -198545,7 +198581,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_gingerbreadcutoutthin">
         <name>
-            xmas_c26_gingerbreadcutoutthin name
+            Sagoma Sottile di Pan di Zenzero
         </name>
         <description>
             xmas_c26_gingerbreadcutoutthin desc
@@ -198553,7 +198589,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_gingerbreadplate">
         <name>
-            xmas_c26_gingerbreadplate name
+            Piatto di Pan di Zenzero
         </name>
         <description>
             xmas_c26_gingerbreadplate desc
@@ -198561,7 +198597,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_holidaymocktail">
         <name>
-            xmas_c26_holidaymocktail name
+            Mocktail delle Feste
         </name>
         <description>
             xmas_c26_holidaymocktail desc
@@ -198569,7 +198605,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_monorail">
         <name>
-            xmas_c26_monorail name
+            Monorotaia di Caramelle
         </name>
         <description>
             xmas_c26_monorail desc
@@ -198577,7 +198613,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_monorailcorner">
         <name>
-            xmas_c26_monorailcorner name
+            Angolo della Monorotaia di Caramelle
         </name>
         <description>
             xmas_c26_monorailcorner desc
@@ -198585,7 +198621,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_parkcottage">
         <name>
-            xmas_c26_parkcottage name
+            Cottage del Parco Tematico
         </name>
         <description>
             xmas_c26_parkcottage desc
@@ -198593,7 +198629,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_parkentrance">
         <name>
-            xmas_c26_parkentrance name
+            Ingresso del Parco Tematico
         </name>
         <description>
             xmas_c26_parkentrance desc
@@ -198601,7 +198637,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            xmas_c26_parktoteb name
+            Borsa Parco Tematico
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -198609,7 +198645,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_parktrashcan">
         <name>
-            xmas_c26_parktrashcan name
+            Cestino dei Rifiuti del Parco Tematico
         </name>
         <description>
             xmas_c26_parktrashcan desc
@@ -198617,7 +198653,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_reindeerplush">
         <name>
-            xmas_c26_reindeerplush name
+            Renna Peluche
         </name>
         <description>
             xmas_c26_reindeerplush desc
@@ -198625,7 +198661,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_reindeerringtoss">
         <name>
-            xmas_c26_reindeerringtoss name
+            Lancio degli Anelli Renna
         </name>
         <description>
             xmas_c26_reindeerringtoss desc
@@ -198633,7 +198669,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_santaplush">
         <name>
-            xmas_c26_santaplush name
+            Babbo Natale di Peluche
         </name>
         <description>
             xmas_c26_santaplush desc
@@ -198641,7 +198677,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_snowduck">
         <name>
-            xmas_c26_snowduck name
+            Anatroccolo di Neve
         </name>
         <description>
             xmas_c26_snowduck desc
@@ -198649,7 +198685,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_snowglobe">
         <name>
-            xmas_c26_snowglobe name
+            Palla di Neve natalizia
         </name>
         <description>
             xmas_c26_snowglobe desc
@@ -198657,7 +198693,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_stuffedstocking">
         <name>
-            xmas_c26_stuffedstocking name
+            Calza piena di regali
         </name>
         <description>
             xmas_c26_stuffedstocking desc
@@ -198665,7 +198701,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_teacup">
         <name>
-            xmas_c26_teacup name
+            Giostra delle Tazze
         </name>
         <description>
             xmas_c26_teacup desc
@@ -198673,7 +198709,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_themeparkbackground">
         <name>
-            xmas_c26_themeparkbackground name
+            Sfondo del Parco Tematico
         </name>
         <description>
             xmas_c26_themeparkbackground desc
@@ -198681,7 +198717,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_ticketbooth">
         <name>
-            xmas_c26_ticketbooth name
+            Biglietteria del Parco Tematico
         </name>
         <description>
             xmas_c26_ticketbooth desc
@@ -198689,7 +198725,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_xmasmonorailsleigh">
         <name>
-            xmas_c26_xmasmonorailsleigh name
+            Slitta della Monorotaia di Caramelle
         </name>
         <description>
             xmas_c26_xmasmonorailsleigh desc
@@ -198697,7 +198733,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_xmaspopcorn">
         <name>
-            xmas_c26_xmaspopcorn name
+            Secchiello di Popcorn Festivo
         </name>
         <description>
             xmas_c26_xmaspopcorn desc
@@ -198705,7 +198741,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_c26_xmastreeballtoss">
         <name>
-            xmas_c26_xmastreeballtoss name
+            Lancio delle Palline Albero di Natale
         </name>
         <description>
             xmas_c26_xmastreeballtoss desc
@@ -198713,7 +198749,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
-            xmas_cloth_c26_friendlygingerbread name
+            Compagno di Pan di Zenzero
         </name>
         <description>
             xmas_cloth_c26_friendlygingerbread desc
@@ -198721,7 +198757,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_gigagiftbow">
         <name>
-            xmas_cloth_c26_gigagiftbow name
+            Fiocco Regalo Gigante
         </name>
         <description>
             xmas_cloth_c26_gigagiftbow desc
@@ -198729,7 +198765,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_gingerbreadbackpack">
         <name>
-            xmas_cloth_c26_gingerbreadbackpack name
+            Zaino Pan di Zenzero
         </name>
         <description>
             xmas_cloth_c26_gingerbreadbackpack desc
@@ -198737,7 +198773,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_gingerbreaddress">
         <name>
-            xmas_cloth_c26_gingerbreaddress name
+            Vestito Pan di Zenzero
         </name>
         <description>
             xmas_cloth_c26_gingerbreaddress desc
@@ -198745,7 +198781,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_santakeyring">
         <name>
-            xmas_cloth_c26_santakeyring name
+            Portachiavi di Babbo Natale
         </name>
         <description>
             xmas_cloth_c26_santakeyring desc
@@ -198753,7 +198789,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_santamask">
         <name>
-            xmas_cloth_c26_santamask name
+            Maschera Babbo Natale fai da te
         </name>
         <description>
             xmas_cloth_c26_santamask desc
@@ -198761,7 +198797,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_shortshag">
         <name>
-            xmas_cloth_c26_shortshag name
+            Taglio corto e sfilato
         </name>
         <description>
             xmas_cloth_c26_shortshag desc
@@ -198769,7 +198805,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_themeparkheadband">
         <name>
-            xmas_cloth_c26_themeparkheadband name
+            Fascia Parco Tematico
         </name>
         <description>
             xmas_cloth_c26_themeparkheadband desc
@@ -198785,7 +198821,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_xmastophat">
         <name>
-            xmas_cloth_c26_xmastophat name
+            Cappello a Cilindro Festivo
         </name>
         <description>
             xmas_cloth_c26_xmastophat desc
@@ -199739,7 +199775,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="year2027">
         <name>
-            year2027 name
+            Countdown Anno Nuovo 2027
         </name>
         <description>
             year2027 desc

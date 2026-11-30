@@ -84960,6 +84960,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_birdfeeder">
+        <name>
+            Metal Kuş Yemliği
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_charcuterie">
         <name>
             Şarküteri Tepsisi
@@ -84990,9 +84996,27 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_plantpot">
+        <name>
+            Karlı Saksı
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_pumpkinspice">
         <name>
             Pumpkin Spice İçeçek
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_tinygreenhouse">
+        <name>
+            Küçük Kış Serası
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_wateringcan">
+        <name>
+            Donmuş Sulama Kabı
         </name>
         <description></description>
     </product>
@@ -88438,7 +88462,7 @@
     </product>
     <product code="ducket_c26_birdfeeder">
         <name>
-            ducket_c26_birdfeeder name
+            Metal Kuş Yemliği
         </name>
         <description>
             ducket_c26_birdfeeder desc
@@ -88622,7 +88646,7 @@
     </product>
     <product code="ducket_c26_plantpot">
         <name>
-            ducket_c26_plantpot name
+            Karlı Saksı
         </name>
         <description>
             ducket_c26_plantpot desc
@@ -88692,6 +88716,18 @@
             ducket_c26_sweetflowers desc
         </description>
     </product>
+    <product code="ducket_c26_tinygreenhouse">
+        <name>
+            Küçük Kış Serası
+        </name>
+        <description></description>
+    </product>
+    <product code="ducket_c26_wateringcan">
+        <name>
+            Donmuş Sulama Kabı
+        </name>
+        <description></description>
+    </product>
     <product code="ducket_c27_gardenstake">
         <name>
             ducket_c27_gardenstake name
@@ -88734,7 +88770,7 @@
     </product>
     <product code="ducket_c27_tinygreenhouse">
         <name>
-            $product_ducket_c26_tinygreenhouse_name$
+            Küçük Kış Serası
         </name>
         <description>
             ducket_c27_tinygreenhouse desc
@@ -88742,7 +88778,7 @@
     </product>
     <product code="ducket_c27_wateringcan">
         <name>
-            $product_ducket_c26_wateringcan_name$
+            Donmuş Sulama Kabı
         </name>
         <description>
             ducket_c27_wateringcan desc
@@ -141869,7 +141905,7 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_sc26_festivepopcorncart">
         <name>
-            nft_sc26_festivepopcorncart name
+            Şenlik Patlamış Mısır Arabası
         </name>
         <description>
             nft_sc26_festivepopcorncart desc
@@ -141885,7 +141921,7 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_sc26_popcornbucket">
         <name>
-            nft_sc26_popcornbucket name
+            Neşeli Patlamış Mısır Kovası
         </name>
         <description>
             nft_sc26_popcornbucket desc
@@ -141909,7 +141945,7 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_sc26_xmasmerch">
         <name>
-            nft_sc26_xmasmerch name
+            Neşeli Ürünler
         </name>
         <description>
             nft_sc26_xmasmerch desc
@@ -141917,7 +141953,7 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_sc26_xmasshopstand">
         <name>
-            nft_sc26_xmasshopstand name
+            Şenlik Satış Standı
         </name>
         <description>
             nft_sc26_xmasshopstand desc
@@ -141925,7 +141961,7 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_sc26_xmaswalldisplay">
         <name>
-            nft_sc26_xmaswalldisplay name
+            Şenlik Mağazası Duvar Standı
         </name>
         <description>
             nft_sc26_xmaswalldisplay desc
@@ -177161,7 +177197,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="sc26_popcornbucket">
         <name>
-            sc26_popcornbucket name
+            Neşeli Patlamış Mısır Kovası
         </name>
         <description>
             sc26_popcornbucket desc
@@ -177185,7 +177221,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="sc26_xmasmerch">
         <name>
-            sc26_xmasmerch name
+            Neşeli Ürünler
         </name>
         <description>
             sc26_xmasmerch desc
@@ -177193,7 +177229,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="sc26_xmasshopstand">
         <name>
-            sc26_xmasshopstand name
+            Şenlik Satış Standı
         </name>
         <description>
             sc26_xmasshopstand desc
@@ -177201,7 +177237,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="sc26_xmaswalldisplay">
         <name>
-            sc26_xmaswalldisplay name
+            Şenlik Mağazası Duvar Standı
         </name>
         <description>
             sc26_xmaswalldisplay desc
@@ -204705,7 +204741,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_bluewhitecandle">
         <name>
-            xmas_c26_bluewhitecandle name
+            Mavi ve Beyaz Mum
         </name>
         <description>
             xmas_c26_bluewhitecandle desc
@@ -204713,7 +204749,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_candycanebumpercar">
         <name>
-            xmas_c26_candycanebumpercar name
+            Baston Şeker Çarpışan Araba
         </name>
         <description>
             xmas_c26_candycanebumpercar desc
@@ -204721,7 +204757,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_candycanelamppost">
         <name>
-            xmas_c26_candycanelamppost name
+            Baston Şeker Lamba Direği
         </name>
         <description>
             xmas_c26_candycanelamppost desc
@@ -204729,7 +204765,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_candycanelane">
         <name>
-            xmas_c26_candycanelane name
+            Baston Şeker Şeridi
         </name>
         <description>
             xmas_c26_candycanelane desc
@@ -204737,7 +204773,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_candycanelanecurve">
         <name>
-            xmas_c26_candycanelanecurve name
+            Kıvrımlı Baston Şeker Şeridi
         </name>
         <description>
             xmas_c26_candycanelanecurve desc
@@ -204745,7 +204781,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_cupsnowman">
         <name>
-            xmas_c26_cupsnowman name
+            Bardak Kardan Adam
         </name>
         <description>
             xmas_c26_cupsnowman desc
@@ -204753,7 +204789,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_decorhouse">
         <name>
-            xmas_c26_decorhouse name
+            Tatil Köyü Dekorasyonu
         </name>
         <description>
             xmas_c26_decorhouse desc
@@ -204761,7 +204797,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_desksnowman">
         <name>
-            xmas_c26_desksnowman name
+            Masa Üstü Kardan Adamı
         </name>
         <description>
             xmas_c26_desksnowman desc
@@ -204769,7 +204805,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_ferriswheel">
         <name>
-            xmas_c26_ferriswheel name
+            Mini Dönme Dolap
         </name>
         <description>
             xmas_c26_ferriswheel desc
@@ -204777,7 +204813,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_giantgingerbreadhouse">
         <name>
-            xmas_c26_giantgingerbreadhouse name
+            Dev Zencefilli Kurabiye Evi
         </name>
         <description>
             xmas_c26_giantgingerbreadhouse desc
@@ -204785,7 +204821,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_giftduck">
         <name>
-            xmas_c26_giftduck name
+            Hediye Paketli Ördek
         </name>
         <description>
             xmas_c26_giftduck desc
@@ -204793,7 +204829,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_gingerbreadcutout">
         <name>
-            xmas_c26_gingerbreadcutout name
+            Zencefilli Kurabiye Paneli
         </name>
         <description>
             xmas_c26_gingerbreadcutout desc
@@ -204801,7 +204837,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_gingerbreadcutoutthin">
         <name>
-            xmas_c26_gingerbreadcutoutthin name
+            İnce Zencefilli Kurabiye Paneli
         </name>
         <description>
             xmas_c26_gingerbreadcutoutthin desc
@@ -204809,7 +204845,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_gingerbreadplate">
         <name>
-            xmas_c26_gingerbreadplate name
+            Zencefilli Kurabiye Tabağı
         </name>
         <description>
             xmas_c26_gingerbreadplate desc
@@ -204817,7 +204853,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_holidaymocktail">
         <name>
-            xmas_c26_holidaymocktail name
+            Tatil Mocktail'i
         </name>
         <description>
             xmas_c26_holidaymocktail desc
@@ -204825,7 +204861,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_monorail">
         <name>
-            xmas_c26_monorail name
+            Şeker Monoray
         </name>
         <description>
             xmas_c26_monorail desc
@@ -204833,7 +204869,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_monorailcorner">
         <name>
-            xmas_c26_monorailcorner name
+            Şeker Monoray Köşesi
         </name>
         <description>
             xmas_c26_monorailcorner desc
@@ -204841,7 +204877,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_parkcottage">
         <name>
-            xmas_c26_parkcottage name
+            Eğlence Parkı Kulübesi
         </name>
         <description>
             xmas_c26_parkcottage desc
@@ -204849,7 +204885,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_parkentrance">
         <name>
-            xmas_c26_parkentrance name
+            Eğlence Parkı Giriş Kapısı
         </name>
         <description>
             xmas_c26_parkentrance desc
@@ -204857,7 +204893,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            xmas_c26_parktoteb name
+            Eğlence Parkı Bez Çantası
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -204865,7 +204901,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_parktrashcan">
         <name>
-            xmas_c26_parktrashcan name
+            Eğlence Parkı Çöp Kutusu
         </name>
         <description>
             xmas_c26_parktrashcan desc
@@ -204873,7 +204909,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_reindeerplush">
         <name>
-            xmas_c26_reindeerplush name
+            Ren geyiği Pelüş
         </name>
         <description>
             xmas_c26_reindeerplush desc
@@ -204881,7 +204917,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_reindeerringtoss">
         <name>
-            xmas_c26_reindeerringtoss name
+            Ren Geyiği Halka Atma Oyunu
         </name>
         <description>
             xmas_c26_reindeerringtoss desc
@@ -204889,7 +204925,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_santaplush">
         <name>
-            xmas_c26_santaplush name
+            Noel Baba pelüş
         </name>
         <description>
             xmas_c26_santaplush desc
@@ -204897,7 +204933,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_snowduck">
         <name>
-            xmas_c26_snowduck name
+            Kar ördeği
         </name>
         <description>
             xmas_c26_snowduck desc
@@ -204905,7 +204941,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_snowglobe">
         <name>
-            xmas_c26_snowglobe name
+            Tatil Kar Küresi
         </name>
         <description>
             xmas_c26_snowglobe desc
@@ -204913,7 +204949,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_stuffedstocking">
         <name>
-            xmas_c26_stuffedstocking name
+            İçi Doldurulmuş Noel Çorabı
         </name>
         <description>
             xmas_c26_stuffedstocking desc
@@ -204921,7 +204957,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_teacup">
         <name>
-            xmas_c26_teacup name
+            Neşeli Çay Fincanı Gezintisi
         </name>
         <description>
             xmas_c26_teacup desc
@@ -204929,7 +204965,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_themeparkbackground">
         <name>
-            xmas_c26_themeparkbackground name
+            Eğlence Parkı Arka Planı
         </name>
         <description>
             xmas_c26_themeparkbackground desc
@@ -204937,7 +204973,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_ticketbooth">
         <name>
-            xmas_c26_ticketbooth name
+            Eğlence Parkı Bilet Gişesi
         </name>
         <description>
             xmas_c26_ticketbooth desc
@@ -204945,7 +204981,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_xmasmonorailsleigh">
         <name>
-            xmas_c26_xmasmonorailsleigh name
+            Şeker Monoray Kızak
         </name>
         <description>
             xmas_c26_xmasmonorailsleigh desc
@@ -204953,7 +204989,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_xmaspopcorn">
         <name>
-            xmas_c26_xmaspopcorn name
+            Şenlik Patlamış Mısır Kovası
         </name>
         <description>
             xmas_c26_xmaspopcorn desc
@@ -204961,7 +204997,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_c26_xmastreeballtoss">
         <name>
-            xmas_c26_xmastreeballtoss name
+            Yılbaşı Ağacı Top Fırlatma Oyunu
         </name>
         <description>
             xmas_c26_xmastreeballtoss desc
@@ -204969,7 +205005,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
-            xmas_cloth_c26_friendlygingerbread name
+            Zencefilli Kurabiye Yoldaş
         </name>
         <description>
             xmas_cloth_c26_friendlygingerbread desc
@@ -204977,7 +205013,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_cloth_c26_gigagiftbow">
         <name>
-            xmas_cloth_c26_gigagiftbow name
+            Dev Hediye Kurdelesi
         </name>
         <description>
             xmas_cloth_c26_gigagiftbow desc
@@ -204985,7 +205021,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_cloth_c26_gingerbreadbackpack">
         <name>
-            xmas_cloth_c26_gingerbreadbackpack name
+            Zencefilli Kurabiye Sırt Çantası
         </name>
         <description>
             xmas_cloth_c26_gingerbreadbackpack desc
@@ -204993,7 +205029,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_cloth_c26_gingerbreaddress">
         <name>
-            xmas_cloth_c26_gingerbreaddress name
+            Zencefilli Kurabiye Elbisesi
         </name>
         <description>
             xmas_cloth_c26_gingerbreaddress desc
@@ -205001,7 +205037,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_cloth_c26_santakeyring">
         <name>
-            xmas_cloth_c26_santakeyring name
+            Noel Baba Anahtarlık
         </name>
         <description>
             xmas_cloth_c26_santakeyring desc
@@ -205009,7 +205045,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_cloth_c26_santamask">
         <name>
-            xmas_cloth_c26_santamask name
+            Kendin Yap Noel Baba Maskesi
         </name>
         <description>
             xmas_cloth_c26_santamask desc
@@ -205017,7 +205053,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_cloth_c26_shortshag">
         <name>
-            xmas_cloth_c26_shortshag name
+            Kısa Shag Kesim
         </name>
         <description>
             xmas_cloth_c26_shortshag desc
@@ -205025,7 +205061,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_cloth_c26_themeparkheadband">
         <name>
-            xmas_cloth_c26_themeparkheadband name
+            Eğlence Parkı Saç Bandı
         </name>
         <description>
             xmas_cloth_c26_themeparkheadband desc
@@ -205041,7 +205077,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="xmas_cloth_c26_xmastophat">
         <name>
-            xmas_cloth_c26_xmastophat name
+            Şenlik Silindir Şapka
         </name>
         <description>
             xmas_cloth_c26_xmastophat desc
@@ -206027,7 +206063,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="year2027">
         <name>
-            year2027 name
+            2027 Yılbaşı Geri Sayımı
         </name>
         <description>
             year2027 desc

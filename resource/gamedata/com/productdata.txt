@@ -89296,6 +89296,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_birdfeeder">
+        <name>
+            Metallic Bird Feeder
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_charcuterie">
         <name>
             Charcuterie Board
@@ -89326,9 +89332,27 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_plantpot">
+        <name>
+            Snowy Plant Pot
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_pumpkinspice">
         <name>
             Pumpkin Spice Drink
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_tinygreenhouse">
+        <name>
+            Tiny Winter Greenhouse
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_wateringcan">
+        <name>
+            Frozen Watering Can
         </name>
         <description></description>
     </product>
@@ -92768,7 +92792,7 @@
     </product>
     <product code="ducket_c26_birdfeeder">
         <name>
-            ducket_c26_birdfeeder name
+            Metallic Bird Feeder
         </name>
         <description>
             ducket_c26_birdfeeder desc
@@ -92952,7 +92976,7 @@
     </product>
     <product code="ducket_c26_plantpot">
         <name>
-            ducket_c26_plantpot name
+            Snowy Plant Pot
         </name>
         <description>
             ducket_c26_plantpot desc
@@ -93022,6 +93046,18 @@
             ducket_c26_sweetflowers desc
         </description>
     </product>
+    <product code="ducket_c26_tinygreenhouse">
+        <name>
+            Tiny Winter Greenhouse
+        </name>
+        <description></description>
+    </product>
+    <product code="ducket_c26_wateringcan">
+        <name>
+            Frozen Watering Can
+        </name>
+        <description></description>
+    </product>
     <product code="ducket_c27_gardenstake">
         <name>
             ducket_c27_gardenstake name
@@ -93064,7 +93100,7 @@
     </product>
     <product code="ducket_c27_tinygreenhouse">
         <name>
-            $product_ducket_c26_tinygreenhouse_name$
+            Tiny Winter Greenhouse
         </name>
         <description>
             ducket_c27_tinygreenhouse desc
@@ -93072,7 +93108,7 @@
     </product>
     <product code="ducket_c27_wateringcan">
         <name>
-            $product_ducket_c26_wateringcan_name$
+            Frozen Watering Can
         </name>
         <description>
             ducket_c27_wateringcan desc
@@ -146000,7 +146036,7 @@
     </product>
     <product code="nft_sc26_festivepopcorncart">
         <name>
-            nft_sc26_festivepopcorncart name
+            Festive Popcorn Cart
         </name>
         <description>
             nft_sc26_festivepopcorncart desc
@@ -146016,7 +146052,7 @@
     </product>
     <product code="nft_sc26_popcornbucket">
         <name>
-            nft_sc26_popcornbucket name
+            Merry Popcorn Bucket
         </name>
         <description>
             nft_sc26_popcornbucket desc
@@ -146040,7 +146076,7 @@
     </product>
     <product code="nft_sc26_xmasmerch">
         <name>
-            nft_sc26_xmasmerch name
+            Merry Merchandise
         </name>
         <description>
             nft_sc26_xmasmerch desc
@@ -146048,7 +146084,7 @@
     </product>
     <product code="nft_sc26_xmasshopstand">
         <name>
-            nft_sc26_xmasshopstand name
+            Festive Shop Stand
         </name>
         <description>
             nft_sc26_xmasshopstand desc
@@ -146056,7 +146092,7 @@
     </product>
     <product code="nft_sc26_xmaswalldisplay">
         <name>
-            nft_sc26_xmaswalldisplay name
+            Festive Shop Wall Display
         </name>
         <description>
             nft_sc26_xmaswalldisplay desc
@@ -181538,7 +181574,7 @@
     </product>
     <product code="sc26_popcornbucket">
         <name>
-            sc26_popcornbucket name
+            Merry Popcorn Bucket
         </name>
         <description>
             sc26_popcornbucket desc
@@ -181562,7 +181598,7 @@
     </product>
     <product code="sc26_xmasmerch">
         <name>
-            sc26_xmasmerch name
+            Merry Merchandise
         </name>
         <description>
             sc26_xmasmerch desc
@@ -181570,7 +181606,7 @@
     </product>
     <product code="sc26_xmasshopstand">
         <name>
-            sc26_xmasshopstand name
+            Festive Shop Stand
         </name>
         <description>
             sc26_xmasshopstand desc
@@ -181578,7 +181614,7 @@
     </product>
     <product code="sc26_xmaswalldisplay">
         <name>
-            sc26_xmaswalldisplay name
+            Festive Shop Wall Display
         </name>
         <description>
             sc26_xmaswalldisplay desc
@@ -209338,7 +209374,7 @@
     </product>
     <product code="xmas_c26_bluewhitecandle">
         <name>
-            xmas_c26_bluewhitecandle name
+            Blue and White Candle
         </name>
         <description>
             xmas_c26_bluewhitecandle desc
@@ -209346,7 +209382,7 @@
     </product>
     <product code="xmas_c26_candycanebumpercar">
         <name>
-            xmas_c26_candycanebumpercar name
+            Candy Cane Bumper Car
         </name>
         <description>
             xmas_c26_candycanebumpercar desc
@@ -209354,7 +209390,7 @@
     </product>
     <product code="xmas_c26_candycanelamppost">
         <name>
-            xmas_c26_candycanelamppost name
+            Candy Cane Lamp Post
         </name>
         <description>
             xmas_c26_candycanelamppost desc
@@ -209362,7 +209398,7 @@
     </product>
     <product code="xmas_c26_candycanelane">
         <name>
-            xmas_c26_candycanelane name
+            Candy Cane Lane
         </name>
         <description>
             xmas_c26_candycanelane desc
@@ -209370,7 +209406,7 @@
     </product>
     <product code="xmas_c26_candycanelanecurve">
         <name>
-            xmas_c26_candycanelanecurve name
+            Curved Candy Cane Lane
         </name>
         <description>
             xmas_c26_candycanelanecurve desc
@@ -209378,7 +209414,7 @@
     </product>
     <product code="xmas_c26_cupsnowman">
         <name>
-            xmas_c26_cupsnowman name
+            Cup Snowman
         </name>
         <description>
             xmas_c26_cupsnowman desc
@@ -209386,7 +209422,7 @@
     </product>
     <product code="xmas_c26_decorhouse">
         <name>
-            xmas_c26_decorhouse name
+            Holiday Village Decor
         </name>
         <description>
             xmas_c26_decorhouse desc
@@ -209394,7 +209430,7 @@
     </product>
     <product code="xmas_c26_desksnowman">
         <name>
-            xmas_c26_desksnowman name
+            Desk Snowman
         </name>
         <description>
             xmas_c26_desksnowman desc
@@ -209402,7 +209438,7 @@
     </product>
     <product code="xmas_c26_ferriswheel">
         <name>
-            xmas_c26_ferriswheel name
+            Mini Ferris Wheel
         </name>
         <description>
             xmas_c26_ferriswheel desc
@@ -209410,7 +209446,7 @@
     </product>
     <product code="xmas_c26_giantgingerbreadhouse">
         <name>
-            xmas_c26_giantgingerbreadhouse name
+            Giant Gingerbread House
         </name>
         <description>
             xmas_c26_giantgingerbreadhouse desc
@@ -209418,7 +209454,7 @@
     </product>
     <product code="xmas_c26_giftduck">
         <name>
-            xmas_c26_giftduck name
+            Gift Wrapped Duck
         </name>
         <description>
             xmas_c26_giftduck desc
@@ -209426,7 +209462,7 @@
     </product>
     <product code="xmas_c26_gingerbreadcutout">
         <name>
-            xmas_c26_gingerbreadcutout name
+            Gingerbread Cutout
         </name>
         <description>
             xmas_c26_gingerbreadcutout desc
@@ -209434,7 +209470,7 @@
     </product>
     <product code="xmas_c26_gingerbreadcutoutthin">
         <name>
-            xmas_c26_gingerbreadcutoutthin name
+            Thin Gingerbread Cutout
         </name>
         <description>
             xmas_c26_gingerbreadcutoutthin desc
@@ -209442,7 +209478,7 @@
     </product>
     <product code="xmas_c26_gingerbreadplate">
         <name>
-            xmas_c26_gingerbreadplate name
+            Plate of Gingerbread
         </name>
         <description>
             xmas_c26_gingerbreadplate desc
@@ -209450,7 +209486,7 @@
     </product>
     <product code="xmas_c26_holidaymocktail">
         <name>
-            xmas_c26_holidaymocktail name
+            Holiday Mocktail
         </name>
         <description>
             xmas_c26_holidaymocktail desc
@@ -209458,7 +209494,7 @@
     </product>
     <product code="xmas_c26_monorail">
         <name>
-            xmas_c26_monorail name
+            Candy Monorail
         </name>
         <description>
             xmas_c26_monorail desc
@@ -209466,7 +209502,7 @@
     </product>
     <product code="xmas_c26_monorailcorner">
         <name>
-            xmas_c26_monorailcorner name
+            Candy Monorail Corner
         </name>
         <description>
             xmas_c26_monorailcorner desc
@@ -209474,7 +209510,7 @@
     </product>
     <product code="xmas_c26_parkcottage">
         <name>
-            xmas_c26_parkcottage name
+            Theme Park Cottage
         </name>
         <description>
             xmas_c26_parkcottage desc
@@ -209482,7 +209518,7 @@
     </product>
     <product code="xmas_c26_parkentrance">
         <name>
-            xmas_c26_parkentrance name
+            Theme Park Entrance Gate
         </name>
         <description>
             xmas_c26_parkentrance desc
@@ -209490,7 +209526,7 @@
     </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            xmas_c26_parktoteb name
+            Theme Park Tote
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -209498,7 +209534,7 @@
     </product>
     <product code="xmas_c26_parktrashcan">
         <name>
-            xmas_c26_parktrashcan name
+            Theme Park Trash Can
         </name>
         <description>
             xmas_c26_parktrashcan desc
@@ -209506,7 +209542,7 @@
     </product>
     <product code="xmas_c26_reindeerplush">
         <name>
-            xmas_c26_reindeerplush name
+            Reindeer Plush
         </name>
         <description>
             xmas_c26_reindeerplush desc
@@ -209514,7 +209550,7 @@
     </product>
     <product code="xmas_c26_reindeerringtoss">
         <name>
-            xmas_c26_reindeerringtoss name
+            Reindeer Ring Toss
         </name>
         <description>
             xmas_c26_reindeerringtoss desc
@@ -209522,7 +209558,7 @@
     </product>
     <product code="xmas_c26_santaplush">
         <name>
-            xmas_c26_santaplush name
+            Santa plush
         </name>
         <description>
             xmas_c26_santaplush desc
@@ -209530,7 +209566,7 @@
     </product>
     <product code="xmas_c26_snowduck">
         <name>
-            xmas_c26_snowduck name
+            Snowduck
         </name>
         <description>
             xmas_c26_snowduck desc
@@ -209538,7 +209574,7 @@
     </product>
     <product code="xmas_c26_snowglobe">
         <name>
-            xmas_c26_snowglobe name
+            Holiday Snow Globe
         </name>
         <description>
             xmas_c26_snowglobe desc
@@ -209546,7 +209582,7 @@
     </product>
     <product code="xmas_c26_stuffedstocking">
         <name>
-            xmas_c26_stuffedstocking name
+            Stuffed Stocking
         </name>
         <description>
             xmas_c26_stuffedstocking desc
@@ -209554,7 +209590,7 @@
     </product>
     <product code="xmas_c26_teacup">
         <name>
-            xmas_c26_teacup name
+            Jolly Teacup Ride
         </name>
         <description>
             xmas_c26_teacup desc
@@ -209562,7 +209598,7 @@
     </product>
     <product code="xmas_c26_themeparkbackground">
         <name>
-            xmas_c26_themeparkbackground name
+            Theme Park Background
         </name>
         <description>
             xmas_c26_themeparkbackground desc
@@ -209570,7 +209606,7 @@
     </product>
     <product code="xmas_c26_ticketbooth">
         <name>
-            xmas_c26_ticketbooth name
+            Theme Park Ticket Booth
         </name>
         <description>
             xmas_c26_ticketbooth desc
@@ -209578,7 +209614,7 @@
     </product>
     <product code="xmas_c26_xmasmonorailsleigh">
         <name>
-            xmas_c26_xmasmonorailsleigh name
+            Candy Monorail Sleigh
         </name>
         <description>
             xmas_c26_xmasmonorailsleigh desc
@@ -209586,7 +209622,7 @@
     </product>
     <product code="xmas_c26_xmaspopcorn">
         <name>
-            xmas_c26_xmaspopcorn name
+            Festive Popcorn Bucket
         </name>
         <description>
             xmas_c26_xmaspopcorn desc
@@ -209594,7 +209630,7 @@
     </product>
     <product code="xmas_c26_xmastreeballtoss">
         <name>
-            xmas_c26_xmastreeballtoss name
+            Holiday Tree Ball Toss
         </name>
         <description>
             xmas_c26_xmastreeballtoss desc
@@ -209602,7 +209638,7 @@
     </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
-            xmas_cloth_c26_friendlygingerbread name
+            Gingerbread Companion
         </name>
         <description>
             xmas_cloth_c26_friendlygingerbread desc
@@ -209610,7 +209646,7 @@
     </product>
     <product code="xmas_cloth_c26_gigagiftbow">
         <name>
-            xmas_cloth_c26_gigagiftbow name
+            Gigantic Gift Bow
         </name>
         <description>
             xmas_cloth_c26_gigagiftbow desc
@@ -209618,7 +209654,7 @@
     </product>
     <product code="xmas_cloth_c26_gingerbreadbackpack">
         <name>
-            xmas_cloth_c26_gingerbreadbackpack name
+            Gingerbread Backpack
         </name>
         <description>
             xmas_cloth_c26_gingerbreadbackpack desc
@@ -209626,7 +209662,7 @@
     </product>
     <product code="xmas_cloth_c26_gingerbreaddress">
         <name>
-            xmas_cloth_c26_gingerbreaddress name
+            Gingerbread Dress
         </name>
         <description>
             xmas_cloth_c26_gingerbreaddress desc
@@ -209634,7 +209670,7 @@
     </product>
     <product code="xmas_cloth_c26_santakeyring">
         <name>
-            xmas_cloth_c26_santakeyring name
+            Santa Keyring
         </name>
         <description>
             xmas_cloth_c26_santakeyring desc
@@ -209642,7 +209678,7 @@
     </product>
     <product code="xmas_cloth_c26_santamask">
         <name>
-            xmas_cloth_c26_santamask name
+            DIY Santa Mask
         </name>
         <description>
             xmas_cloth_c26_santamask desc
@@ -209650,7 +209686,7 @@
     </product>
     <product code="xmas_cloth_c26_shortshag">
         <name>
-            xmas_cloth_c26_shortshag name
+            Short Shag Haircut
         </name>
         <description>
             xmas_cloth_c26_shortshag desc
@@ -209658,7 +209694,7 @@
     </product>
     <product code="xmas_cloth_c26_themeparkheadband">
         <name>
-            xmas_cloth_c26_themeparkheadband name
+            Theme Park Headband
         </name>
         <description>
             xmas_cloth_c26_themeparkheadband desc
@@ -209674,7 +209710,7 @@
     </product>
     <product code="xmas_cloth_c26_xmastophat">
         <name>
-            xmas_cloth_c26_xmastophat name
+            Festive Top Hat
         </name>
         <description>
             xmas_cloth_c26_xmastophat desc
@@ -210618,7 +210654,7 @@
     </product>
     <product code="year2027">
         <name>
-            year2027 name
+            2027 NY Countdown
         </name>
         <description>
             year2027 desc

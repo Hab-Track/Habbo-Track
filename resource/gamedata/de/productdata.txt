@@ -78923,6 +78923,12 @@ Kunstfertigkeit.
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_birdfeeder">
+        <name>
+            Metallisches Vogelhäuschen
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_charcuterie">
         <name>
             Aufschnittplatte
@@ -78953,9 +78959,27 @@ Kunstfertigkeit.
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_plantpot">
+        <name>
+            Verschneiter Blumentopf
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_pumpkinspice">
         <name>
             Kürbisgewürzgetränk
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_tinygreenhouse">
+        <name>
+            Winziges Wintergewächshaus
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_wateringcan">
+        <name>
+            Gefrorene Giesskanne
         </name>
         <description></description>
     </product>
@@ -82367,7 +82391,7 @@ Kunstfertigkeit.
     </product>
     <product code="ducket_c26_birdfeeder">
         <name>
-            ducket_c26_birdfeeder name
+            Metallisches Vogelhäuschen
         </name>
         <description>
             ducket_c26_birdfeeder desc
@@ -82551,7 +82575,7 @@ Kunstfertigkeit.
     </product>
     <product code="ducket_c26_plantpot">
         <name>
-            ducket_c26_plantpot name
+            Verschneiter Blumentopf
         </name>
         <description>
             ducket_c26_plantpot desc
@@ -82621,6 +82645,18 @@ Kunstfertigkeit.
             ducket_c26_sweetflowers desc
         </description>
     </product>
+    <product code="ducket_c26_tinygreenhouse">
+        <name>
+            Winziges Wintergewächshaus
+        </name>
+        <description></description>
+    </product>
+    <product code="ducket_c26_wateringcan">
+        <name>
+            Gefrorene Giesskanne
+        </name>
+        <description></description>
+    </product>
     <product code="ducket_c27_gardenstake">
         <name>
             ducket_c27_gardenstake name
@@ -82663,7 +82699,7 @@ Kunstfertigkeit.
     </product>
     <product code="ducket_c27_tinygreenhouse">
         <name>
-            $product_ducket_c26_tinygreenhouse_name$
+            Winziges Wintergewächshaus
         </name>
         <description>
             ducket_c27_tinygreenhouse desc
@@ -82671,7 +82707,7 @@ Kunstfertigkeit.
     </product>
     <product code="ducket_c27_wateringcan">
         <name>
-            $product_ducket_c26_wateringcan_name$
+            Gefrorene Giesskanne
         </name>
         <description>
             ducket_c27_wateringcan desc
@@ -135211,7 +135247,7 @@ Kunstfertigkeit.
     </product>
     <product code="nft_sc26_festivepopcorncart">
         <name>
-            nft_sc26_festivepopcorncart name
+            Festlicher Popcorn-Stand
         </name>
         <description>
             nft_sc26_festivepopcorncart desc
@@ -135227,7 +135263,7 @@ Kunstfertigkeit.
     </product>
     <product code="nft_sc26_popcornbucket">
         <name>
-            nft_sc26_popcornbucket name
+            Weihnachtlicher Popcorn-Eimer
         </name>
         <description>
             nft_sc26_popcornbucket desc
@@ -135251,7 +135287,7 @@ Kunstfertigkeit.
     </product>
     <product code="nft_sc26_xmasmerch">
         <name>
-            nft_sc26_xmasmerch name
+            Weihnachtsartikel
         </name>
         <description>
             nft_sc26_xmasmerch desc
@@ -135259,7 +135295,7 @@ Kunstfertigkeit.
     </product>
     <product code="nft_sc26_xmasshopstand">
         <name>
-            nft_sc26_xmasshopstand name
+            Festlicher Verkaufsstand
         </name>
         <description>
             nft_sc26_xmasshopstand desc
@@ -135267,7 +135303,7 @@ Kunstfertigkeit.
     </product>
     <product code="nft_sc26_xmaswalldisplay">
         <name>
-            nft_sc26_xmaswalldisplay name
+            Weihnachtliche Schaufenster-Wanddekoration
         </name>
         <description>
             nft_sc26_xmaswalldisplay desc
@@ -170662,7 +170698,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="sc26_popcornbucket">
         <name>
-            sc26_popcornbucket name
+            Weihnachtlicher Popcorn-Eimer
         </name>
         <description>
             sc26_popcornbucket desc
@@ -170686,7 +170722,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="sc26_xmasmerch">
         <name>
-            sc26_xmasmerch name
+            Weihnachtsartikel
         </name>
         <description>
             sc26_xmasmerch desc
@@ -170694,7 +170730,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="sc26_xmasshopstand">
         <name>
-            sc26_xmasshopstand name
+            Festlicher Verkaufsstand
         </name>
         <description>
             sc26_xmasshopstand desc
@@ -170702,7 +170738,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="sc26_xmaswalldisplay">
         <name>
-            sc26_xmaswalldisplay name
+            Weihnachtliche Schaufenster-Wanddekoration
         </name>
         <description>
             sc26_xmaswalldisplay desc
@@ -197522,7 +197558,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_bluewhitecandle">
         <name>
-            xmas_c26_bluewhitecandle name
+            Blau-weiße Kerze
         </name>
         <description>
             xmas_c26_bluewhitecandle desc
@@ -197530,7 +197566,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_candycanebumpercar">
         <name>
-            xmas_c26_candycanebumpercar name
+            Zuckerstangen-Autoscooter
         </name>
         <description>
             xmas_c26_candycanebumpercar desc
@@ -197538,7 +197574,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_candycanelamppost">
         <name>
-            xmas_c26_candycanelamppost name
+            Zuckerstangen-Lampenmast
         </name>
         <description>
             xmas_c26_candycanelamppost desc
@@ -197546,7 +197582,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_candycanelane">
         <name>
-            xmas_c26_candycanelane name
+            Zuckerstangen-Spur
         </name>
         <description>
             xmas_c26_candycanelane desc
@@ -197554,7 +197590,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_candycanelanecurve">
         <name>
-            xmas_c26_candycanelanecurve name
+            Kurvige Zuckerstangen-Spur
         </name>
         <description>
             xmas_c26_candycanelanecurve desc
@@ -197562,7 +197598,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_cupsnowman">
         <name>
-            xmas_c26_cupsnowman name
+            Becher-Schneemann
         </name>
         <description>
             xmas_c26_cupsnowman desc
@@ -197570,7 +197606,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_decorhouse">
         <name>
-            xmas_c26_decorhouse name
+            Weihnachtsdorf-Deko
         </name>
         <description>
             xmas_c26_decorhouse desc
@@ -197578,7 +197614,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_desksnowman">
         <name>
-            xmas_c26_desksnowman name
+            Schreibtisch-Schneemann
         </name>
         <description>
             xmas_c26_desksnowman desc
@@ -197586,7 +197622,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_ferriswheel">
         <name>
-            xmas_c26_ferriswheel name
+            Mini-Riesenrad
         </name>
         <description>
             xmas_c26_ferriswheel desc
@@ -197594,7 +197630,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_giantgingerbreadhouse">
         <name>
-            xmas_c26_giantgingerbreadhouse name
+            Riesen-Lebkuchenhaus
         </name>
         <description>
             xmas_c26_giantgingerbreadhouse desc
@@ -197602,7 +197638,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_giftduck">
         <name>
-            xmas_c26_giftduck name
+            Geschenkverpackte Ente
         </name>
         <description>
             xmas_c26_giftduck desc
@@ -197610,7 +197646,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_gingerbreadcutout">
         <name>
-            xmas_c26_gingerbreadcutout name
+            Lebkuchenstück
         </name>
         <description>
             xmas_c26_gingerbreadcutout desc
@@ -197618,7 +197654,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_gingerbreadcutoutthin">
         <name>
-            xmas_c26_gingerbreadcutoutthin name
+            Dünnes Lebkuchenstück
         </name>
         <description>
             xmas_c26_gingerbreadcutoutthin desc
@@ -197626,7 +197662,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_gingerbreadplate">
         <name>
-            xmas_c26_gingerbreadplate name
+            Teller mit Lebkuchen
         </name>
         <description>
             xmas_c26_gingerbreadplate desc
@@ -197634,7 +197670,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_holidaymocktail">
         <name>
-            xmas_c26_holidaymocktail name
+            Festlicher Mocktail
         </name>
         <description>
             xmas_c26_holidaymocktail desc
@@ -197642,7 +197678,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_monorail">
         <name>
-            xmas_c26_monorail name
+            Zuckerstangen-Einschienenbahn
         </name>
         <description>
             xmas_c26_monorail desc
@@ -197650,7 +197686,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_monorailcorner">
         <name>
-            xmas_c26_monorailcorner name
+            Zuckerstangen-Einschienenbahnecke
         </name>
         <description>
             xmas_c26_monorailcorner desc
@@ -197658,7 +197694,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_parkcottage">
         <name>
-            xmas_c26_parkcottage name
+            Vergnügungspark-Hütte
         </name>
         <description>
             xmas_c26_parkcottage desc
@@ -197666,7 +197702,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_parkentrance">
         <name>
-            xmas_c26_parkentrance name
+            Vergnügungspark-Eingangstor
         </name>
         <description>
             xmas_c26_parkentrance desc
@@ -197674,7 +197710,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            xmas_c26_parktoteb name
+            Vergnügungsparktasche
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -197682,7 +197718,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_parktrashcan">
         <name>
-            xmas_c26_parktrashcan name
+            Vergnügungspark-Mülleimer
         </name>
         <description>
             xmas_c26_parktrashcan desc
@@ -197690,7 +197726,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_reindeerplush">
         <name>
-            xmas_c26_reindeerplush name
+            Plüschrentier
         </name>
         <description>
             xmas_c26_reindeerplush desc
@@ -197698,7 +197734,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_reindeerringtoss">
         <name>
-            xmas_c26_reindeerringtoss name
+            Rentier-Ringwerfen
         </name>
         <description>
             xmas_c26_reindeerringtoss desc
@@ -197706,7 +197742,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_santaplush">
         <name>
-            xmas_c26_santaplush name
+            Plüsch-Weihnachtsmann
         </name>
         <description>
             xmas_c26_santaplush desc
@@ -197714,7 +197750,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_snowduck">
         <name>
-            xmas_c26_snowduck name
+            Schneeente
         </name>
         <description>
             xmas_c26_snowduck desc
@@ -197722,7 +197758,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_snowglobe">
         <name>
-            xmas_c26_snowglobe name
+            Weihnachts-Schneekugel
         </name>
         <description>
             xmas_c26_snowglobe desc
@@ -197730,7 +197766,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_stuffedstocking">
         <name>
-            xmas_c26_stuffedstocking name
+            Gefüllter Weihnachtsstrumpf
         </name>
         <description>
             xmas_c26_stuffedstocking desc
@@ -197738,7 +197774,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_teacup">
         <name>
-            xmas_c26_teacup name
+            Verrückte Tassen-Vergnügungsattraktion
         </name>
         <description>
             xmas_c26_teacup desc
@@ -197746,7 +197782,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_themeparkbackground">
         <name>
-            xmas_c26_themeparkbackground name
+            Vergnügungspark-Hintergrund
         </name>
         <description>
             xmas_c26_themeparkbackground desc
@@ -197754,7 +197790,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_ticketbooth">
         <name>
-            xmas_c26_ticketbooth name
+            Vergnügungspark-Kassenhaus
         </name>
         <description>
             xmas_c26_ticketbooth desc
@@ -197762,7 +197798,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_xmasmonorailsleigh">
         <name>
-            xmas_c26_xmasmonorailsleigh name
+            Zuckerstangen-Einschienenschlitten
         </name>
         <description>
             xmas_c26_xmasmonorailsleigh desc
@@ -197770,7 +197806,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_xmaspopcorn">
         <name>
-            xmas_c26_xmaspopcorn name
+            Festlicher Popcorn-Eimer
         </name>
         <description>
             xmas_c26_xmaspopcorn desc
@@ -197778,7 +197814,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_c26_xmastreeballtoss">
         <name>
-            xmas_c26_xmastreeballtoss name
+            Weihnachtsbaum-Ballwerfen
         </name>
         <description>
             xmas_c26_xmastreeballtoss desc
@@ -197786,7 +197822,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
-            xmas_cloth_c26_friendlygingerbread name
+            Lebkuchen-Begleiter
         </name>
         <description>
             xmas_cloth_c26_friendlygingerbread desc
@@ -197794,7 +197830,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_gigagiftbow">
         <name>
-            xmas_cloth_c26_gigagiftbow name
+            Riesige Geschenkschleife
         </name>
         <description>
             xmas_cloth_c26_gigagiftbow desc
@@ -197802,7 +197838,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_gingerbreadbackpack">
         <name>
-            xmas_cloth_c26_gingerbreadbackpack name
+            Lebkuchen-Rucksack
         </name>
         <description>
             xmas_cloth_c26_gingerbreadbackpack desc
@@ -197810,7 +197846,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_gingerbreaddress">
         <name>
-            xmas_cloth_c26_gingerbreaddress name
+            Lebkuchenkleid
         </name>
         <description>
             xmas_cloth_c26_gingerbreaddress desc
@@ -197818,7 +197854,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_santakeyring">
         <name>
-            xmas_cloth_c26_santakeyring name
+            Weihnachtsmann-Schlüsselanhänger
         </name>
         <description>
             xmas_cloth_c26_santakeyring desc
@@ -197826,7 +197862,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_santamask">
         <name>
-            xmas_cloth_c26_santamask name
+            Weihnachtsmannmaske zum Selbermachen
         </name>
         <description>
             xmas_cloth_c26_santamask desc
@@ -197834,7 +197870,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_shortshag">
         <name>
-            xmas_cloth_c26_shortshag name
+            Kurzhaarfrisur
         </name>
         <description>
             xmas_cloth_c26_shortshag desc
@@ -197842,7 +197878,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_themeparkheadband">
         <name>
-            xmas_cloth_c26_themeparkheadband name
+            Vergnügungspark-Stirnband
         </name>
         <description>
             xmas_cloth_c26_themeparkheadband desc
@@ -197858,7 +197894,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_xmastophat">
         <name>
-            xmas_cloth_c26_xmastophat name
+            Festlicher Zylinderhut
         </name>
         <description>
             xmas_cloth_c26_xmastophat desc
@@ -198842,7 +198878,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="year2027">
         <name>
-            year2027 name
+            2027 Silvester-Countdown
         </name>
         <description>
             year2027 desc

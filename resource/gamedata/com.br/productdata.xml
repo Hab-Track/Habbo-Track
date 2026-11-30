@@ -79932,6 +79932,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_birdfeeder">
+        <name>
+            Comedouro de Pássaros Metálico
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_charcuterie">
         <name>
             Tábua de Charcutaria
@@ -79962,9 +79968,27 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c26_plantpot">
+        <name>
+            Vaso de Plantas Nevado
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c26_pumpkinspice">
         <name>
             Drink de Abóbora com Especiarias
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_tinygreenhouse">
+        <name>
+            Pequena Estufa de Inverno
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c26_wateringcan">
+        <name>
+            Regador Congelado
         </name>
         <description></description>
     </product>
@@ -83386,7 +83410,7 @@
     </product>
     <product code="ducket_c26_birdfeeder">
         <name>
-            ducket_c26_birdfeeder name
+            Comedouro de Pássaros Metálico
         </name>
         <description>
             ducket_c26_birdfeeder desc
@@ -83570,7 +83594,7 @@
     </product>
     <product code="ducket_c26_plantpot">
         <name>
-            ducket_c26_plantpot name
+            Vaso de Plantas Nevado
         </name>
         <description>
             ducket_c26_plantpot desc
@@ -83640,6 +83664,18 @@
             ducket_c26_sweetflowers desc
         </description>
     </product>
+    <product code="ducket_c26_tinygreenhouse">
+        <name>
+            Pequena Estufa de Inverno
+        </name>
+        <description></description>
+    </product>
+    <product code="ducket_c26_wateringcan">
+        <name>
+            Regador Congelado
+        </name>
+        <description></description>
+    </product>
     <product code="ducket_c27_gardenstake">
         <name>
             ducket_c27_gardenstake name
@@ -83682,7 +83718,7 @@
     </product>
     <product code="ducket_c27_tinygreenhouse">
         <name>
-            $product_ducket_c26_tinygreenhouse_name$
+            Pequena Estufa de Inverno
         </name>
         <description>
             ducket_c27_tinygreenhouse desc
@@ -83690,7 +83726,7 @@
     </product>
     <product code="ducket_c27_wateringcan">
         <name>
-            $product_ducket_c26_wateringcan_name$
+            Regador Congelado
         </name>
         <description>
             ducket_c27_wateringcan desc
@@ -136174,7 +136210,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_sc26_festivepopcorncart">
         <name>
-            nft_sc26_festivepopcorncart name
+            Carrinho de Pipoca Festivo
         </name>
         <description>
             nft_sc26_festivepopcorncart desc
@@ -136190,7 +136226,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_sc26_popcornbucket">
         <name>
-            nft_sc26_popcornbucket name
+            Balde de Pipoca Natalino
         </name>
         <description>
             nft_sc26_popcornbucket desc
@@ -136214,7 +136250,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_sc26_xmasmerch">
         <name>
-            nft_sc26_xmasmerch name
+            Mercadorias Natalinas
         </name>
         <description>
             nft_sc26_xmasmerch desc
@@ -136222,7 +136258,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_sc26_xmasshopstand">
         <name>
-            nft_sc26_xmasshopstand name
+            Barraquinha de Festa
         </name>
         <description>
             nft_sc26_xmasshopstand desc
@@ -136230,7 +136266,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_sc26_xmaswalldisplay">
         <name>
-            nft_sc26_xmaswalldisplay name
+            Vitrine de Parede de Festa
         </name>
         <description>
             nft_sc26_xmaswalldisplay desc
@@ -171565,7 +171601,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="sc26_popcornbucket">
         <name>
-            sc26_popcornbucket name
+            Balde de Pipoca Natalino
         </name>
         <description>
             sc26_popcornbucket desc
@@ -171589,7 +171625,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="sc26_xmasmerch">
         <name>
-            sc26_xmasmerch name
+            Mercadorias Natalinas
         </name>
         <description>
             sc26_xmasmerch desc
@@ -171597,7 +171633,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="sc26_xmasshopstand">
         <name>
-            sc26_xmasshopstand name
+            Barraquinha de Festa
         </name>
         <description>
             sc26_xmasshopstand desc
@@ -171605,7 +171641,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="sc26_xmaswalldisplay">
         <name>
-            sc26_xmaswalldisplay name
+            Vitrine de Parede de Festa
         </name>
         <description>
             sc26_xmaswalldisplay desc
@@ -198411,7 +198447,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_bluewhitecandle">
         <name>
-            xmas_c26_bluewhitecandle name
+            Vela Azul e Branca
         </name>
         <description>
             xmas_c26_bluewhitecandle desc
@@ -198419,7 +198455,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_candycanebumpercar">
         <name>
-            xmas_c26_candycanebumpercar name
+            Carrinho Bate-Bate Natalino
         </name>
         <description>
             xmas_c26_candycanebumpercar desc
@@ -198427,7 +198463,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_candycanelamppost">
         <name>
-            xmas_c26_candycanelamppost name
+            Poste de Luz Natalino
         </name>
         <description>
             xmas_c26_candycanelamppost desc
@@ -198435,7 +198471,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_candycanelane">
         <name>
-            xmas_c26_candycanelane name
+            Piso de Doces
         </name>
         <description>
             xmas_c26_candycanelane desc
@@ -198443,7 +198479,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_candycanelanecurve">
         <name>
-            xmas_c26_candycanelanecurve name
+            Piso de Doces Curvado
         </name>
         <description>
             xmas_c26_candycanelanecurve desc
@@ -198451,7 +198487,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_cupsnowman">
         <name>
-            xmas_c26_cupsnowman name
+            Boneco de Neve de Copo
         </name>
         <description>
             xmas_c26_cupsnowman desc
@@ -198459,7 +198495,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_decorhouse">
         <name>
-            xmas_c26_decorhouse name
+            Decoração de Vila Natalina
         </name>
         <description>
             xmas_c26_decorhouse desc
@@ -198467,7 +198503,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_desksnowman">
         <name>
-            xmas_c26_desksnowman name
+            Boneco de Neve de Mesa
         </name>
         <description>
             xmas_c26_desksnowman desc
@@ -198475,7 +198511,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_ferriswheel">
         <name>
-            xmas_c26_ferriswheel name
+            Mini Roda-Gigante
         </name>
         <description>
             xmas_c26_ferriswheel desc
@@ -198483,7 +198519,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_giantgingerbreadhouse">
         <name>
-            xmas_c26_giantgingerbreadhouse name
+            Casa Gigante de Biscoito de Natal
         </name>
         <description>
             xmas_c26_giantgingerbreadhouse desc
@@ -198491,7 +198527,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_giftduck">
         <name>
-            xmas_c26_giftduck name
+            Pato Embrulhado para Presente
         </name>
         <description>
             xmas_c26_giftduck desc
@@ -198499,7 +198535,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_gingerbreadcutout">
         <name>
-            xmas_c26_gingerbreadcutout name
+            Placa Biscoito Natalino
         </name>
         <description>
             xmas_c26_gingerbreadcutout desc
@@ -198507,7 +198543,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_gingerbreadcutoutthin">
         <name>
-            xmas_c26_gingerbreadcutoutthin name
+            Placa Fina Biscoito Natalino
         </name>
         <description>
             xmas_c26_gingerbreadcutoutthin desc
@@ -198515,7 +198551,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_gingerbreadplate">
         <name>
-            xmas_c26_gingerbreadplate name
+            Prato de Biscoito de Natal
         </name>
         <description>
             xmas_c26_gingerbreadplate desc
@@ -198523,7 +198559,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_holidaymocktail">
         <name>
-            xmas_c26_holidaymocktail name
+            Coquetel sem Álcool Natalino
         </name>
         <description>
             xmas_c26_holidaymocktail desc
@@ -198531,7 +198567,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_monorail">
         <name>
-            xmas_c26_monorail name
+            Monotrilho de Doces
         </name>
         <description>
             xmas_c26_monorail desc
@@ -198539,7 +198575,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_monorailcorner">
         <name>
-            xmas_c26_monorailcorner name
+            Esquina Monotrilho de Doces
         </name>
         <description>
             xmas_c26_monorailcorner desc
@@ -198547,7 +198583,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_parkcottage">
         <name>
-            xmas_c26_parkcottage name
+            Cabana Parque Temático
         </name>
         <description>
             xmas_c26_parkcottage desc
@@ -198555,7 +198591,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_parkentrance">
         <name>
-            xmas_c26_parkentrance name
+            Portão de Entrada Parque Temático
         </name>
         <description>
             xmas_c26_parkentrance desc
@@ -198563,7 +198599,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            xmas_c26_parktoteb name
+            Ecobag de Parque Temático
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -198571,7 +198607,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_parktrashcan">
         <name>
-            xmas_c26_parktrashcan name
+            Lixeira Parque Temático
         </name>
         <description>
             xmas_c26_parktrashcan desc
@@ -198579,7 +198615,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_reindeerplush">
         <name>
-            xmas_c26_reindeerplush name
+            Rena de Pelúcia
         </name>
         <description>
             xmas_c26_reindeerplush desc
@@ -198587,7 +198623,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_reindeerringtoss">
         <name>
-            xmas_c26_reindeerringtoss name
+            Jogo das Argolas de Rena
         </name>
         <description>
             xmas_c26_reindeerringtoss desc
@@ -198595,7 +198631,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_santaplush">
         <name>
-            xmas_c26_santaplush name
+            Papai Noel de Pelúcia
         </name>
         <description>
             xmas_c26_santaplush desc
@@ -198603,7 +198639,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_snowduck">
         <name>
-            xmas_c26_snowduck name
+            Pato de Neve
         </name>
         <description>
             xmas_c26_snowduck desc
@@ -198611,7 +198647,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_snowglobe">
         <name>
-            xmas_c26_snowglobe name
+            Globo de Neve Natalino
         </name>
         <description>
             xmas_c26_snowglobe desc
@@ -198619,7 +198655,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_stuffedstocking">
         <name>
-            xmas_c26_stuffedstocking name
+            Meia de Natal Cheia
         </name>
         <description>
             xmas_c26_stuffedstocking desc
@@ -198627,7 +198663,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_teacup">
         <name>
-            xmas_c26_teacup name
+            Brinquedo das Xícaras Giratórias
         </name>
         <description>
             xmas_c26_teacup desc
@@ -198635,7 +198671,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_themeparkbackground">
         <name>
-            xmas_c26_themeparkbackground name
+            Fundo Parque Temático
         </name>
         <description>
             xmas_c26_themeparkbackground desc
@@ -198643,7 +198679,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_ticketbooth">
         <name>
-            xmas_c26_ticketbooth name
+            Bilheteria de Parque Temático
         </name>
         <description>
             xmas_c26_ticketbooth desc
@@ -198651,7 +198687,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_xmasmonorailsleigh">
         <name>
-            xmas_c26_xmasmonorailsleigh name
+            Trenó do Monotrilho de Doces
         </name>
         <description>
             xmas_c26_xmasmonorailsleigh desc
@@ -198659,7 +198695,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_xmaspopcorn">
         <name>
-            xmas_c26_xmaspopcorn name
+            Balde de Pipoca Festivo
         </name>
         <description>
             xmas_c26_xmaspopcorn desc
@@ -198667,7 +198703,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_c26_xmastreeballtoss">
         <name>
-            xmas_c26_xmastreeballtoss name
+            Jogo de Arremesso Árvore Natalina
         </name>
         <description>
             xmas_c26_xmastreeballtoss desc
@@ -198675,7 +198711,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
-            xmas_cloth_c26_friendlygingerbread name
+            Biscoito de Natal Companheiro
         </name>
         <description>
             xmas_cloth_c26_friendlygingerbread desc
@@ -198683,7 +198719,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_gigagiftbow">
         <name>
-            xmas_cloth_c26_gigagiftbow name
+            Laço de Presente Gigante
         </name>
         <description>
             xmas_cloth_c26_gigagiftbow desc
@@ -198691,7 +198727,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_gingerbreadbackpack">
         <name>
-            xmas_cloth_c26_gingerbreadbackpack name
+            Mochila Biscoito de Natal
         </name>
         <description>
             xmas_cloth_c26_gingerbreadbackpack desc
@@ -198699,7 +198735,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_gingerbreaddress">
         <name>
-            xmas_cloth_c26_gingerbreaddress name
+            Vestido Biscoito Natalino
         </name>
         <description>
             xmas_cloth_c26_gingerbreaddress desc
@@ -198707,7 +198743,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_santakeyring">
         <name>
-            xmas_cloth_c26_santakeyring name
+            Chaveiro de Papai Noel
         </name>
         <description>
             xmas_cloth_c26_santakeyring desc
@@ -198715,7 +198751,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_santamask">
         <name>
-            xmas_cloth_c26_santamask name
+            Máscara de Papai Noel DIY
         </name>
         <description>
             xmas_cloth_c26_santamask desc
@@ -198723,7 +198759,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_shortshag">
         <name>
-            xmas_cloth_c26_shortshag name
+            Corte Repicado Curto
         </name>
         <description>
             xmas_cloth_c26_shortshag desc
@@ -198731,7 +198767,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_themeparkheadband">
         <name>
-            xmas_cloth_c26_themeparkheadband name
+            Bandana de Parque Temático
         </name>
         <description>
             xmas_cloth_c26_themeparkheadband desc
@@ -198747,7 +198783,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_xmastophat">
         <name>
-            xmas_cloth_c26_xmastophat name
+            Cartola Natalina
         </name>
         <description>
             xmas_cloth_c26_xmastophat desc
@@ -199669,7 +199705,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="year2027">
         <name>
-            year2027 name
+            Contagem Regressiva Ano Novo 2027
         </name>
         <description>
             year2027 desc
