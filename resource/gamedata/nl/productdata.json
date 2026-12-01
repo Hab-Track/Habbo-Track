@@ -51467,6 +51467,11 @@
         "description": ""
       },
       {
+        "code": "dec26_special2_internal",
+        "name": "The Holiday Fair",
+        "description": ""
+      },
+      {
         "code": "decopromo1",
         "name": "Decoratiekit Pack 1",
         "description": ""
@@ -51763,12 +51768,22 @@
       },
       {
         "code": "dia_c26_tinygreenhouse",
-        "name": "Kleine Winterkas",
+        "name": "Tiny Winter Greenhouse",
         "description": ""
       },
       {
         "code": "dia_c26_wateringcan",
         "name": "Bevroren Gieter",
+        "description": ""
+      },
+      {
+        "code": "dia_c27_tinygreenhouse",
+        "name": "Kleine Winterkas",
+        "description": ""
+      },
+      {
+        "code": "dia_c27_wateringcan",
+        "name": "Frozen Watering Can",
         "description": ""
       },
       {
@@ -71927,6 +71942,11 @@
         "description": ""
       },
       {
+        "code": "in_app_bundle_464",
+        "name": "The Holiday Fair",
+        "description": ""
+      },
+      {
         "code": "in_app_bundle_47",
         "name": "Frosty Winter Castle",
         "description": ""
@@ -80193,8 +80213,8 @@
       },
       {
         "code": "nft_DEV_rclr_sofa",
-        "name": "Polar Sofa",
-        "description": "Snuggle up together"
+        "name": "Noordpoolbank",
+        "description": "Duurzaam berengoed"
       },
       {
         "code": "nft_DEV_romantique_clock",
@@ -80205,6 +80225,11 @@
         "code": "nft_Ecotron_Moon_Lamp",
         "name": "Moon Lamp",
         "description": "Light your space"
+      },
+      {
+        "code": "nft_a0_Throne",
+        "name": "$product_a0 Throne_name$",
+        "description": "$product_a0 Throne_desc$"
       },
       {
         "code": "nft_a0_clubrug",
@@ -80343,8 +80368,8 @@
       },
       {
         "code": "nft_a0_mocchamaster",
-        "name": "$product_a0_mocchamaster_name$",
-        "description": "Wake up and smell it!"
+        "name": "Espressoapparaat",
+        "description": "Ook voor een slap bakkie"
       },
       {
         "code": "nft_a0_moonrug",
@@ -80414,7 +80439,7 @@
       {
         "code": "nft_a0_pillow",
         "name": "Groot wit kussen",
-        "description": "Comfort with style"
+        "description": "Zijdezacht zitgenot"
       },
       {
         "code": "nft_a0_prize1",
@@ -80683,8 +80708,8 @@
       },
       {
         "code": "nft_a1_rare_dragonlamp",
-        "name": "$product_rare_dragonlamp*0_name$",
-        "description": "breathes fire"
+        "name": "Rode Vuurdraak",
+        "description": "Een mythisch meubi"
       },
       {
         "code": "nft_a1_rare_fan",
@@ -80828,8 +80853,8 @@
       },
       {
         "code": "nft_a4_rare_dragonlamp",
-        "name": "$product_rare_dragonlamp*3_name$",
-        "description": "breathes fire"
+        "name": "Zilveren Vuurdraak",
+        "description": "Een mythisch meubi"
       },
       {
         "code": "nft_a4_rare_fan",
@@ -81383,8 +81408,8 @@
       },
       {
         "code": "nft_bubblejuice_r21_fireplace",
-        "name": "nft_bubblejuice_r21_fireplace name",
-        "description": "nft_bubblejuice_r21_fireplace desc"
+        "name": "Gezellig Haardvuur",
+        "description": "bubblejuice_r21_fireplace desc"
       },
       {
         "code": "nft_c22_babykong",
@@ -83098,8 +83123,8 @@
       },
       {
         "code": "nft_gold_c15_arc_div2",
-        "name": "nft_gold_c15_arc_div2 name",
-        "description": "nft_gold_c15_arc_div2 desc"
+        "name": "Puur Gouden Hoeksteen",
+        "description": "Werk je scheidingsmuur af met wat goud!"
       },
       {
         "code": "nft_gold_c15_arc_geysir",
@@ -83139,12 +83164,12 @@
       {
         "code": "nft_gold_c15_arc_statue",
         "name": "Puur Gouden Pinguïn",
-        "description": "nft_gold_c15_arc_statue desc"
+        "description": "Gesmeden in de gouden gieterij van Gnome met gouden vuur."
       },
       {
         "code": "nft_gold_c15_arc_tree1",
-        "name": "nft_gold_c15_arc_tree1 name",
-        "description": "nft_gold_c15_arc_tree1 desc"
+        "name": "Puur Gouden Kubusboom",
+        "description": "Wie zegt dat je niet met goud kan zaaien?"
       },
       {
         "code": "nft_gold_c15_arc_tree2",
@@ -86518,8 +86543,8 @@
       },
       {
         "code": "nft_habbo25_sc25_goldenfountain",
-        "name": "nft_habbo25_sc25_goldenfountain name",
-        "description": "nft_habbo25_sc25_goldenfountain desc"
+        "name": "Gouden Fontein",
+        "description": "habbo25_sc25_goldenfountain desc"
       },
       {
         "code": "nft_hal_cauldron",
@@ -86528,18 +86553,18 @@
       },
       {
         "code": "nft_hblooza14_horsecarob",
-        "name": "nft_hblooza14_horsecarob name",
-        "description": "nft_hblooza14_horsecarob desc"
+        "name": "Blauw Draaimolen Paard",
+        "description": "Waar het stopt weet niemand..."
       },
       {
         "code": "nft_hblooza14_horsecarop",
-        "name": "nft_hblooza14_horsecarop name",
-        "description": "nft_hblooza14_horsecarop desc"
+        "name": "Roze Draaimolen Paard",
+        "description": "Waar het stopt weet niemand..."
       },
       {
         "code": "nft_hblooza14_horsecaroy",
-        "name": "nft_hblooza14_horsecaroy name",
-        "description": "nft_hblooza14_horsecaroy desc"
+        "name": "Geel Draaimolen Paard",
+        "description": "Waar het stopt weet niemand..."
       },
       {
         "code": "nft_hblooza_bubblejuice",
@@ -87174,12 +87199,12 @@
       {
         "code": "nft_qt_xm10_ice_fish",
         "name": "IJsfontein",
-        "description": "nft_qt_xm10_ice_fish desc"
+        "description": "Bevroren tuinornament"
       },
       {
         "code": "nft_qt_xm10_iceclubsofa",
         "name": "IJssofa",
-        "description": "nft_qt_xm10_iceclubsofa desc"
+        "description": "Chille zitbank!"
       },
       {
         "code": "nft_qt_xm10_icedragon",
@@ -87194,12 +87219,12 @@
       {
         "code": "nft_qt_xm10_icepillar",
         "name": "IJspilaar",
-        "description": "nft_qt_xm10_icepillar desc"
+        "description": "Van ons filiaal in siberië"
       },
       {
         "code": "nft_qt_xm10_trex",
         "name": "IJs-Rex",
-        "description": "nft_qt_xm10_trex desc"
+        "description": "Rechtstreeks uit de ijstijd!"
       },
       {
         "code": "nft_rainyday_r19_fluffbun",
@@ -87708,8 +87733,8 @@
       },
       {
         "code": "nft_rare_r24_easel1",
-        "name": "nft_rare_r24_easel1 name",
-        "description": "nft_rare_r24_easel1 desc"
+        "name": "Sterrenhemel Schildersezel",
+        "description": "rare_r24_easel1 desc"
       },
       {
         "code": "nft_rare_r24_htuberchair",
@@ -87818,8 +87843,8 @@
       },
       {
         "code": "nft_roombg_aurora",
-        "name": "nft_roombg_aurora name",
-        "description": "nft_roombg_aurora desc"
+        "name": "Aurora Borealis Achtergrond",
+        "description": "Kijk naar de lichtjes!"
       },
       {
         "code": "nft_runway_changingrare",
@@ -88523,8 +88548,8 @@
       },
       {
         "code": "nft_val_r21_narwhalplush",
-        "name": "nft_val_r21_narwhalplush name",
-        "description": "nft_val_r21_narwhalplush desc"
+        "name": "IJsjes Narwal",
+        "description": "val_r21_narwhalplush desc"
       },
       {
         "code": "nft_val_randomizer",
@@ -88748,33 +88773,33 @@
       },
       {
         "code": "nft_xmas_c15_bushy1",
-        "name": "nft_xmas_c15_bushy1 name",
-        "description": "nft_xmas_c15_bushy1 desc"
+        "name": "Rendiervormige boom",
+        "description": "Wie had gedacht dat een verzameling blaadjes en takken  er zo realistisch uit konden zien?"
       },
       {
         "code": "nft_xmas_c15_bushy2",
-        "name": "nft_xmas_c15_bushy2 name",
-        "description": "nft_xmas_c15_bushy2 desc"
+        "name": "Beervormige Boom",
+        "description": "Wie had gedacht dat bomen er zo realistisch uit konden zien?!"
       },
       {
         "code": "nft_xmas_c15_bushy3",
-        "name": "nft_xmas_c15_bushy3 name",
-        "description": "nft_xmas_c15_bushy3 desc"
+        "name": "Konijnvormige Boom",
+        "description": "Wie had gedacht dat bomen er zo realistisch uit konden zien?!"
       },
       {
         "code": "nft_xmas_c15_bushy4",
-        "name": "nft_xmas_c15_bushy4 name",
-        "description": "nft_xmas_c15_bushy4 desc"
+        "name": "Eekhoornvormige Boom",
+        "description": "Wie had gedacht dat bomen er zo realistisch uit konden zien?!"
       },
       {
         "code": "nft_xmas_c15_bushy5",
-        "name": "nft_xmas_c15_bushy5 name",
-        "description": "nft_xmas_c15_bushy5 desc"
+        "name": "Zeehondvormige Boom",
+        "description": "Wie had gedacht dat struiken zo realistisch uit zouden kunnen zien?!"
       },
       {
         "code": "nft_xmas_c15_bushy6",
-        "name": "nft_xmas_c15_bushy6 name",
-        "description": "nft_xmas_c15_bushy6 desc"
+        "name": "Pinguïnvormige Boom",
+        "description": "Wie had gedacht dat bomen er zo realistisch uit konden zien?!"
       },
       {
         "code": "nft_xmas_r16_owl",
@@ -88818,8 +88843,8 @@
       },
       {
         "code": "nft_xmas_r21_luxuryhotchocolate",
-        "name": "nft_xmas_r21_luxuryhotchocolate name",
-        "description": "nft_xmas_r21_luxuryhotchocolate desc"
+        "name": "Luxe Warme Chocolademaker",
+        "description": "xmas_r21_luxuryhotchocolate desc"
       },
       {
         "code": "nft_xmas_r23_cakethrone2",
@@ -88828,8 +88853,8 @@
       },
       {
         "code": "nft_xmas_r25_icepillow",
-        "name": "nft_xmas_r25_icepillow name",
-        "description": "nft_xmas_r25_icepillow desc"
+        "name": "IJskoud Kussen",
+        "description": "xmas_r25_icepillow desc"
       },
       {
         "code": "nft_zengarden_r18_fountain",
@@ -109489,6 +109514,16 @@
       {
         "code": "rotating_roomdeal463",
         "name": "Overleven-in-de-wildernis Bundel",
+        "description": ""
+      },
+      {
+        "code": "rotating_roomdeal464_d",
+        "name": "De Winterse Markt",
+        "description": ""
+      },
+      {
+        "code": "rotating_roomdeal464",
+        "name": "De Winterse Markt",
         "description": ""
       },
       {

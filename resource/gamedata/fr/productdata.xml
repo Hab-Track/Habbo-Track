@@ -77150,6 +77150,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dec26_special2_internal">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="decopromo1">
         <name>
             Kit de décoration Pack 1
@@ -77554,13 +77560,25 @@
     </product>
     <product code="dia_c26_tinygreenhouse">
         <name>
-            Petite serre d'hiver
+            Tiny Winter Greenhouse
         </name>
         <description></description>
     </product>
     <product code="dia_c26_wateringcan">
         <name>
             Arrosoir gelé
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_tinygreenhouse">
+        <name>
+            Petite serre d'hiver
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_wateringcan">
+        <name>
+            Frozen Watering Can
         </name>
         <description></description>
     </product>
@@ -108756,6 +108774,12 @@
         </name>
         <description></description>
     </product>
+    <product code="in_app_bundle_464">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="in_app_bundle_47">
         <name>
             Frosty Winter Castle
@@ -121382,6 +121406,14 @@
             Light your space
         </description>
     </product>
+    <product code="nft_a0_Throne">
+        <name>
+            $product_a0 Throne_name$
+        </name>
+        <description>
+            $product_a0 Throne_desc$
+        </description>
+    </product>
     <product code="nft_a0_clubrug">
         <name>
             $product_hc_crpt_name$
@@ -121598,10 +121630,10 @@
     </product>
     <product code="nft_a0_mocchamaster">
         <name>
-            $product_a0_mocchamaster_name$
+            Machine à café
         </name>
         <description>
-            Wake up and smell it!
+            Ca donne envie de se lever!
         </description>
     </product>
     <product code="nft_a0_moonrug">
@@ -121713,7 +121745,7 @@
             Maxi-Coussin blanc
         </name>
         <description>
-            Comfort with style
+            Moelleux et molletonneux
         </description>
     </product>
     <product code="nft_a0_prize1">
@@ -122136,10 +122168,10 @@
     </product>
     <product code="nft_a1_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*0_name$
+            Dragon rouge
         </name>
         <description>
-            breathes fire
+            Fidèle serviteur de Mei Ling
         </description>
     </product>
     <product code="nft_a1_rare_fan">
@@ -122368,10 +122400,10 @@
     </product>
     <product code="nft_a4_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*3_name$
+            Lampe Dragon argent
         </name>
         <description>
-            breathes fire
+            Elle réchauffe l'atmosphère!
         </description>
     </product>
     <product code="nft_a4_rare_fan">
@@ -123254,10 +123286,10 @@
     </product>
     <product code="nft_bubblejuice_r21_fireplace">
         <name>
-            nft_bubblejuice_r21_fireplace name
+            Cheminée d'ambiance
         </name>
         <description>
-            nft_bubblejuice_r21_fireplace desc
+            bubblejuice_r21_fireplace desc
         </description>
     </product>
     <product code="nft_c22_babykong">
@@ -125982,10 +126014,10 @@
     </product>
     <product code="nft_gold_c15_arc_div2">
         <name>
-            nft_gold_c15_arc_div2 name
+            Coin Or Massif
         </name>
         <description>
-            nft_gold_c15_arc_div2 desc
+            Un peu d'or pour séparer tes apparts.
         </description>
     </product>
     <product code="nft_gold_c15_arc_geysir">
@@ -126049,15 +126081,15 @@
             Pingouin Or Massif
         </name>
         <description>
-            nft_gold_c15_arc_statue desc
+            Forgé dans le feu d'or massif de la fonderie du Gnome Doré.
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree1">
         <name>
-            nft_gold_c15_arc_tree1 name
+            Arbre à glaçons Or Massif
         </name>
         <description>
-            nft_gold_c15_arc_tree1 desc
+            Qui a dit qu'on ne pouvait pas semer des graines en or ?
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree2">
@@ -131424,10 +131456,10 @@
     </product>
     <product code="nft_habbo25_sc25_goldenfountain">
         <name>
-            nft_habbo25_sc25_goldenfountain name
+            Fontaine d'or
         </name>
         <description>
-            nft_habbo25_sc25_goldenfountain desc
+            habbo25_sc25_goldenfountain desc
         </description>
     </product>
     <product code="nft_hal_cauldron">
@@ -131438,26 +131470,26 @@
     </product>
     <product code="nft_hblooza14_horsecarob">
         <name>
-            nft_hblooza14_horsecarob name
+            Cheval Bleu de Carrousel
         </name>
         <description>
-            nft_hblooza14_horsecarob desc
+            Personne ne sait où il s'arrête...
         </description>
     </product>
     <product code="nft_hblooza14_horsecarop">
         <name>
-            nft_hblooza14_horsecarop name
+            Cheval Rose de Carrousel
         </name>
         <description>
-            nft_hblooza14_horsecarop desc
+            Personne ne sait où il s'arrête...
         </description>
     </product>
     <product code="nft_hblooza14_horsecaroy">
         <name>
-            nft_hblooza14_horsecaroy name
+            Cheval Jaune de Carrousel
         </name>
         <description>
-            nft_hblooza14_horsecaroy desc
+            Personne ne sait où il s'arrête...
         </description>
     </product>
     <product code="nft_hblooza_bubblejuice">
@@ -132453,7 +132485,7 @@
             Fontaine poisson givrée
         </name>
         <description>
-            nft_qt_xm10_ice_fish desc
+            Brrr...
         </description>
     </product>
     <product code="nft_qt_xm10_iceclubsofa">
@@ -132461,7 +132493,7 @@
             Sofa HC givré
         </name>
         <description>
-            nft_qt_xm10_iceclubsofa desc
+            Brrr...
         </description>
     </product>
     <product code="nft_qt_xm10_icedragon">
@@ -132485,7 +132517,7 @@
             Colonne de glace
         </name>
         <description>
-            nft_qt_xm10_icepillar desc
+            Brrr...
         </description>
     </product>
     <product code="nft_qt_xm10_trex">
@@ -132493,7 +132525,7 @@
             T-Rex glacé
         </name>
         <description>
-            nft_qt_xm10_trex desc
+            Brrr...
         </description>
     </product>
     <product code="nft_rainyday_r19_fluffbun">
@@ -133302,10 +133334,10 @@
     </product>
     <product code="nft_rare_r24_easel1">
         <name>
-            nft_rare_r24_easel1 name
+            Chevalet ciel étoilé
         </name>
         <description>
-            nft_rare_r24_easel1 desc
+            rare_r24_easel1 desc
         </description>
     </product>
     <product code="nft_rare_r24_htuberchair">
@@ -133478,10 +133510,10 @@
     </product>
     <product code="nft_roombg_aurora">
         <name>
-            nft_roombg_aurora name
+            Fond mur Aurore Boréale
         </name>
         <description>
-            nft_roombg_aurora desc
+            Regarde les jolies lumières!
         </description>
     </product>
     <product code="nft_runway_changingrare">
@@ -134594,10 +134626,10 @@
     </product>
     <product code="nft_val_r21_narwhalplush">
         <name>
-            nft_val_r21_narwhalplush name
+            Narval sorbet
         </name>
         <description>
-            nft_val_r21_narwhalplush desc
+            val_r21_narwhalplush desc
         </description>
     </product>
     <product code="nft_val_randomizer">
@@ -134954,50 +134986,50 @@
     </product>
     <product code="nft_xmas_c15_bushy1">
         <name>
-            nft_xmas_c15_bushy1 name
+            Sculpture Cerf
         </name>
         <description>
-            nft_xmas_c15_bushy1 desc
+            Qui eut cru que des buissons puissent sembler si réél ?
         </description>
     </product>
     <product code="nft_xmas_c15_bushy2">
         <name>
-            nft_xmas_c15_bushy2 name
+            Ours Topiaire
         </name>
         <description>
-            nft_xmas_c15_bushy2 desc
+            Qui aurait dit qu'un buisson puisse être aussi réaliste ?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy3">
         <name>
-            nft_xmas_c15_bushy3 name
+            Lapin topiaire
         </name>
         <description>
-            nft_xmas_c15_bushy3 desc
+            Qui aurait dit qu'un buisson pouvait être aussi réaliste ?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy4">
         <name>
-            nft_xmas_c15_bushy4 name
+            Écureuil topiaire
         </name>
         <description>
-            nft_xmas_c15_bushy4 desc
+            Qui aurait dit qu'un buisson pouvait être aussi réaliste?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy5">
         <name>
-            nft_xmas_c15_bushy5 name
+            Sculpture Phoque
         </name>
         <description>
-            nft_xmas_c15_bushy5 desc
+            Qui a cru que des buissons puissent être si réalistes ?
         </description>
     </product>
     <product code="nft_xmas_c15_bushy6">
         <name>
-            nft_xmas_c15_bushy6 name
+            Pingouin topiaire
         </name>
         <description>
-            nft_xmas_c15_bushy6 desc
+            Qui aurait dit qu'un buisson pouvait être aussi réaliste ?!
         </description>
     </product>
     <product code="nft_xmas_r16_owl">
@@ -135066,10 +135098,10 @@
     </product>
     <product code="nft_xmas_r21_luxuryhotchocolate">
         <name>
-            nft_xmas_r21_luxuryhotchocolate name
+            Machine à chocolat chaud de luxe
         </name>
         <description>
-            nft_xmas_r21_luxuryhotchocolate desc
+            xmas_r21_luxuryhotchocolate desc
         </description>
     </product>
     <product code="nft_xmas_r23_cakethrone2">
@@ -135082,10 +135114,10 @@
     </product>
     <product code="nft_xmas_r25_icepillow">
         <name>
-            nft_xmas_r25_icepillow name
+            Oreiller glacé
         </name>
         <description>
-            nft_xmas_r25_icepillow desc
+            xmas_r25_icepillow desc
         </description>
     </product>
     <product code="nft_zengarden_r18_fountain">
@@ -166393,6 +166425,18 @@ Par BIBI983
     <product code="rotating_roomdeal463">
         <name>
             NOUVEAU : Pack Survie en pleine nature
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464_d">
+        <name>
+            Le salon des fêtes
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464">
+        <name>
+            Le salon des fêtes
         </name>
         <description></description>
     </product>

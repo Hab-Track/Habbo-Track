@@ -78569,6 +78569,12 @@ Kunstfertigkeit.
         </name>
         <description></description>
     </product>
+    <product code="dec26_special2_internal">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="decopromo1">
         <name>
             Decorating Tools Pack 1
@@ -78973,13 +78979,25 @@ Kunstfertigkeit.
     </product>
     <product code="dia_c26_tinygreenhouse">
         <name>
-            Winziges Wintergewächshaus
+            Tiny Winter Greenhouse
         </name>
         <description></description>
     </product>
     <product code="dia_c26_wateringcan">
         <name>
             Gefrorene Giesskanne
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_tinygreenhouse">
+        <name>
+            Winziges Wintergewächshaus
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_wateringcan">
+        <name>
+            Frozen Watering Can
         </name>
         <description></description>
     </product>
@@ -110149,6 +110167,12 @@ Kunstfertigkeit.
         </name>
         <description></description>
     </product>
+    <product code="in_app_bundle_464">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="in_app_bundle_47">
         <name>
             Frosty Winter Castle
@@ -122869,10 +122893,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_DEV_rclr_sofa">
         <name>
-            Polar Sofa
+            Polarsofa
         </name>
         <description>
-            Snuggle up together
+            Zusammen kuscheln
         </description>
     </product>
     <product code="nft_DEV_romantique_clock">
@@ -122889,6 +122913,14 @@ Kunstfertigkeit.
         </name>
         <description>
             Light your space
+        </description>
+    </product>
+    <product code="nft_a0_Throne">
+        <name>
+            $product_a0 Throne_name$
+        </name>
+        <description>
+            $product_a0 Throne_desc$
         </description>
     </product>
     <product code="nft_a0_clubrug">
@@ -123107,10 +123139,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_a0_mocchamaster">
         <name>
-            $product_a0_mocchamaster_name$
+            Edle Kaffeemaschine
         </name>
         <description>
-            Wake up and smell it!
+            Herrlicher Kaffee-Duft!
         </description>
     </product>
     <product code="nft_a0_moonrug">
@@ -123222,7 +123254,7 @@ Kunstfertigkeit.
             Weißes Kissen
         </name>
         <description>
-            Comfort with style
+            Kuschelig weich und groß
         </description>
     </product>
     <product code="nft_a0_prize1">
@@ -123645,10 +123677,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_a1_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*0_name$
+            Rote Drachenlampe
         </name>
         <description>
-            breathes fire
+            Hol dir das Feuer des Drachens!
         </description>
     </product>
     <product code="nft_a1_rare_fan">
@@ -123877,10 +123909,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_a4_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*3_name$
+            Silberne Drachenlampe
         </name>
         <description>
-            breathes fire
+            Schrecklich hell!
         </description>
     </product>
     <product code="nft_a4_rare_fan">
@@ -124763,10 +124795,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_bubblejuice_r21_fireplace">
         <name>
-            nft_bubblejuice_r21_fireplace name
+            Gemütlicher Kamin
         </name>
         <description>
-            nft_bubblejuice_r21_fireplace desc
+            bubblejuice_r21_fireplace desc
         </description>
     </product>
     <product code="nft_c22_babykong">
@@ -127489,10 +127521,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_gold_c15_arc_div2">
         <name>
-            nft_gold_c15_arc_div2 name
+            Massivgoldene Ecke
         </name>
         <description>
-            nft_gold_c15_arc_div2 desc
+            Verwende ein wenig Gold und kombiniere es mit dem Raumteiler.
         </description>
     </product>
     <product code="nft_gold_c15_arc_geysir">
@@ -127556,15 +127588,15 @@ Kunstfertigkeit.
             Massivgoldener Pinguin
         </name>
         <description>
-            nft_gold_c15_arc_statue desc
+            Wurde in der hauseigenen Gießerei der goldenen Gnome geschmiedet.
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree1">
         <name>
-            nft_gold_c15_arc_tree1 name
+            Massivgoldener Würfelbaum
         </name>
         <description>
-            nft_gold_c15_arc_tree1 desc
+            Wer sagt, dass man keine Goldsamen pflanzen kann?
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree2">
@@ -132929,10 +132961,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_habbo25_sc25_goldenfountain">
         <name>
-            nft_habbo25_sc25_goldenfountain name
+            Goldener Brunnen
         </name>
         <description>
-            nft_habbo25_sc25_goldenfountain desc
+            habbo25_sc25_goldenfountain desc
         </description>
     </product>
     <product code="nft_hal_cauldron">
@@ -132943,26 +132975,26 @@ Kunstfertigkeit.
     </product>
     <product code="nft_hblooza14_horsecarob">
         <name>
-            nft_hblooza14_horsecarob name
+            Blaues Karussellpferd
         </name>
         <description>
-            nft_hblooza14_horsecarob desc
+            Niemand weiß, wo es aufhört...
         </description>
     </product>
     <product code="nft_hblooza14_horsecarop">
         <name>
-            nft_hblooza14_horsecarop name
+            Pinkes Karussellpferd
         </name>
         <description>
-            nft_hblooza14_horsecarop desc
+            Niemand weiß, wo es aufhört...
         </description>
     </product>
     <product code="nft_hblooza14_horsecaroy">
         <name>
-            nft_hblooza14_horsecaroy name
+            Gelbes Karussellpferd
         </name>
         <description>
-            nft_hblooza14_horsecaroy desc
+            Niemand weiß, wo es aufhört...
         </description>
     </product>
     <product code="nft_hblooza_bubblejuice">
@@ -133958,7 +133990,7 @@ Kunstfertigkeit.
             Statue des Frostbarsches
         </name>
         <description>
-            nft_qt_xm10_ice_fish desc
+            Weihnachten 2010 Sonderedition
         </description>
     </product>
     <product code="nft_qt_xm10_iceclubsofa">
@@ -133966,7 +133998,7 @@ Kunstfertigkeit.
             Eisiges Clubsofa
         </name>
         <description>
-            nft_qt_xm10_iceclubsofa desc
+            Weihnachten 2010 Sonderedition
         </description>
     </product>
     <product code="nft_qt_xm10_icedragon">
@@ -133990,7 +134022,7 @@ Kunstfertigkeit.
             Säule des Pankratius
         </name>
         <description>
-            nft_qt_xm10_icepillar desc
+            Weihnachten 2010 Sonderedition
         </description>
     </product>
     <product code="nft_qt_xm10_trex">
@@ -133998,7 +134030,7 @@ Kunstfertigkeit.
             Tyrannosaurus Glacius
         </name>
         <description>
-            nft_qt_xm10_trex desc
+            Weihnachten 2010 Sonderedition
         </description>
     </product>
     <product code="nft_rainyday_r19_fluffbun">
@@ -134807,10 +134839,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_rare_r24_easel1">
         <name>
-            nft_rare_r24_easel1 name
+            Sternklare Nacht Staffelei
         </name>
         <description>
-            nft_rare_r24_easel1 desc
+            rare_r24_easel1 desc
         </description>
     </product>
     <product code="nft_rare_r24_htuberchair">
@@ -134983,10 +135015,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_roombg_aurora">
         <name>
-            nft_roombg_aurora name
+            Nordlicht-Raumhintergrund
         </name>
         <description>
-            nft_roombg_aurora desc
+            Schaue dir die schönen Lichter an!
         </description>
     </product>
     <product code="nft_runway_changingrare">
@@ -136101,10 +136133,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_val_r21_narwhalplush">
         <name>
-            nft_val_r21_narwhalplush name
+            Eiscreme-Narwal
         </name>
         <description>
-            nft_val_r21_narwhalplush desc
+            val_r21_narwhalplush desc
         </description>
     </product>
     <product code="nft_val_randomizer">
@@ -136461,50 +136493,50 @@ Kunstfertigkeit.
     </product>
     <product code="nft_xmas_c15_bushy1">
         <name>
-            nft_xmas_c15_bushy1 name
+            Hirsch Formschnitt
         </name>
         <description>
-            nft_xmas_c15_bushy1 desc
+            Wer hätte gedacht, dass Büsche so realistisch aussehen können?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy2">
         <name>
-            nft_xmas_c15_bushy2 name
+            Bären Formschnitt
         </name>
         <description>
-            nft_xmas_c15_bushy2 desc
+            Wer hätte gedacht, dass Büsche so realistisch aussehen können?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy3">
         <name>
-            nft_xmas_c15_bushy3 name
+            Hasen Formschnitt
         </name>
         <description>
-            nft_xmas_c15_bushy3 desc
+            Wer hätte gedacht, dass Büsche so realistisch aussehen können?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy4">
         <name>
-            nft_xmas_c15_bushy4 name
+            Eichhörnchen Formschnitt
         </name>
         <description>
-            nft_xmas_c15_bushy4 desc
+            Wer hätte gedacht, dass Büsche so realistisch aussehen können?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy5">
         <name>
-            nft_xmas_c15_bushy5 name
+            Robben Formschnitt
         </name>
         <description>
-            nft_xmas_c15_bushy5 desc
+            Wer hätte gedacht, dass Büsche so realistisch aussehen können?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy6">
         <name>
-            nft_xmas_c15_bushy6 name
+            Pinguin Formschnitt
         </name>
         <description>
-            nft_xmas_c15_bushy6 desc
+            Wer hätte gedacht, dass Büsche so realistisch aussehen können?!
         </description>
     </product>
     <product code="nft_xmas_r16_owl">
@@ -136573,10 +136605,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_xmas_r21_luxuryhotchocolate">
         <name>
-            nft_xmas_r21_luxuryhotchocolate name
+            Luxus-Kakaoautomat
         </name>
         <description>
-            nft_xmas_r21_luxuryhotchocolate desc
+            xmas_r21_luxuryhotchocolate desc
         </description>
     </product>
     <product code="nft_xmas_r23_cakethrone2">
@@ -136589,10 +136621,10 @@ Kunstfertigkeit.
     </product>
     <product code="nft_xmas_r25_icepillow">
         <name>
-            nft_xmas_r25_icepillow name
+            Eisiges Kissen
         </name>
         <description>
-            nft_xmas_r25_icepillow desc
+            xmas_r25_icepillow desc
         </description>
     </product>
     <product code="nft_zengarden_r18_fountain">
@@ -168083,6 +168115,18 @@ Enthält 3 Taler
     <product code="rotating_roomdeal463">
         <name>
             NEU: Wildnis-Überlebensbündel
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464_d">
+        <name>
+            Der Festtagsrummelplatz
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464">
+        <name>
+            Der Festtagsrummelplatz
         </name>
         <description></description>
     </product>

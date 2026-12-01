@@ -79578,6 +79578,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dec26_special2_internal">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="decopromo1">
         <name>
             Decorating Tools Pack 1
@@ -79982,13 +79988,25 @@
     </product>
     <product code="dia_c26_tinygreenhouse">
         <name>
-            Pequena Estufa de Inverno
+            Tiny Winter Greenhouse
         </name>
         <description></description>
     </product>
     <product code="dia_c26_wateringcan">
         <name>
             Regador Congelado
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_tinygreenhouse">
+        <name>
+            Pequena Estufa de Inverno
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_wateringcan">
+        <name>
+            Frozen Watering Can
         </name>
         <description></description>
     </product>
@@ -111060,6 +111078,12 @@
         </name>
         <description></description>
     </product>
+    <product code="in_app_bundle_464">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="in_app_bundle_47">
         <name>
             Frosty Winter Castle
@@ -123928,6 +123952,14 @@ por 20 créditos e diamantes!
             Light your space
         </description>
     </product>
+    <product code="nft_a0_Throne">
+        <name>
+            $product_a0 Throne_name$
+        </name>
+        <description>
+            $product_a0 Throne_desc$
+        </description>
+    </product>
     <product code="nft_a0_clubrug">
         <name>
             $product_hc_crpt_name$
@@ -124144,10 +124176,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_a0_mocchamaster">
         <name>
-            $product_a0_mocchamaster_name$
+            Chocomaster
         </name>
         <description>
-            Wake up and smell it!
+            Acorde e sinta o perfume!
         </description>
     </product>
     <product code="nft_a0_moonrug">
@@ -124259,7 +124291,7 @@ por 20 créditos e diamantes!
             Almofada com Laço Branco
         </name>
         <description>
-            Comfort with style
+            Conforto para quem se contenta com pouco!
         </description>
     </product>
     <product code="nft_a0_prize1">
@@ -124682,10 +124714,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_a1_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*0_name$
+            Lâmpada do Dragão de Fogo
         </name>
         <description>
-            breathes fire
+            Abrasadora e assustadora!
         </description>
     </product>
     <product code="nft_a1_rare_fan">
@@ -124914,10 +124946,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_a4_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*3_name$
+            Lâmpada do Dragão Prata
         </name>
         <description>
-            breathes fire
+            Abrasador e assustador!
         </description>
     </product>
     <product code="nft_a4_rare_fan">
@@ -125800,10 +125832,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_bubblejuice_r21_fireplace">
         <name>
-            nft_bubblejuice_r21_fireplace name
+            Lareira Aconchegante
         </name>
         <description>
-            nft_bubblejuice_r21_fireplace desc
+            bubblejuice_r21_fireplace desc
         </description>
     </product>
     <product code="nft_c22_babykong">
@@ -128450,10 +128482,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_gold_c15_arc_div2">
         <name>
-            nft_gold_c15_arc_div2 name
+            Esquina Ouro Puro
         </name>
         <description>
-            nft_gold_c15_arc_div2 desc
+            Use um pouco de ouro para finalizar a sua decoração
         </description>
     </product>
     <product code="nft_gold_c15_arc_geysir">
@@ -128517,15 +128549,15 @@ por 20 créditos e diamantes!
             Pinguim Ouro Puro
         </name>
         <description>
-            nft_gold_c15_arc_statue desc
+            Forjado no fogo dourado do Gnomo dourado com a forja dourada.
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree1">
         <name>
-            nft_gold_c15_arc_tree1 name
+            Árvore de Cubo Ouro Puro
         </name>
         <description>
-            nft_gold_c15_arc_tree1 desc
+            Quem disse que você não pode plantar sementes de ouro?
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree2">
@@ -133892,10 +133924,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_habbo25_sc25_goldenfountain">
         <name>
-            nft_habbo25_sc25_goldenfountain name
+            Chafariz Dourado
         </name>
         <description>
-            nft_habbo25_sc25_goldenfountain desc
+            habbo25_sc25_goldenfountain desc
         </description>
     </product>
     <product code="nft_hal_cauldron">
@@ -133906,26 +133938,26 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_hblooza14_horsecarob">
         <name>
-            nft_hblooza14_horsecarob name
+            Cavalinho azul de carrossel
         </name>
         <description>
-            nft_hblooza14_horsecarob desc
+            Ninguém sabe onde vai parar...
         </description>
     </product>
     <product code="nft_hblooza14_horsecarop">
         <name>
-            nft_hblooza14_horsecarop name
+            Cavalinho cor-de-rosa de carrossel
         </name>
         <description>
-            nft_hblooza14_horsecarop desc
+            Ninguém sabe onde vai parar...
         </description>
     </product>
     <product code="nft_hblooza14_horsecaroy">
         <name>
-            nft_hblooza14_horsecaroy name
+            Cavalinho amarelo de carrossel
         </name>
         <description>
-            nft_hblooza14_horsecaroy desc
+            Ninguém sabe onde vai parar...
         </description>
     </product>
     <product code="nft_hblooza_bubblejuice">
@@ -134921,7 +134953,7 @@ por 20 créditos e diamantes!
             Fonte de Peixe
         </name>
         <description>
-            nft_qt_xm10_ice_fish desc
+            Embelezando os lugares mais gelados.
         </description>
     </product>
     <product code="nft_qt_xm10_iceclubsofa">
@@ -134929,7 +134961,7 @@ por 20 créditos e diamantes!
             Sofá Nevado
         </name>
         <description>
-            nft_qt_xm10_iceclubsofa desc
+            O Sofá do Clube numa nova versão.
         </description>
     </product>
     <product code="nft_qt_xm10_icedragon">
@@ -134953,7 +134985,7 @@ por 20 créditos e diamantes!
             Pilar de Neve
         </name>
         <description>
-            nft_qt_xm10_icepillar desc
+            Formando as estruturas do seu iglu particular.
         </description>
     </product>
     <product code="nft_qt_xm10_trex">
@@ -134961,7 +134993,7 @@ por 20 créditos e diamantes!
             Raro Gelado Rex
         </name>
         <description>
-            nft_qt_xm10_trex desc
+            Um Tiranossauro de gelo, nada mais.
         </description>
     </product>
     <product code="nft_rainyday_r19_fluffbun">
@@ -135770,10 +135802,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_rare_r24_easel1">
         <name>
-            nft_rare_r24_easel1 name
+            Cavalete Céu Estrelado
         </name>
         <description>
-            nft_rare_r24_easel1 desc
+            rare_r24_easel1 desc
         </description>
     </product>
     <product code="nft_rare_r24_htuberchair">
@@ -135946,10 +135978,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_roombg_aurora">
         <name>
-            nft_roombg_aurora name
+            Fundo Aurora Boreal
         </name>
         <description>
-            nft_roombg_aurora desc
+            Olhe para a luz!
         </description>
     </product>
     <product code="nft_runway_changingrare">
@@ -137064,10 +137096,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_val_r21_narwhalplush">
         <name>
-            nft_val_r21_narwhalplush name
+            Narval Sorvete
         </name>
         <description>
-            nft_val_r21_narwhalplush desc
+            val_r21_narwhalplush desc
         </description>
     </product>
     <product code="nft_val_randomizer">
@@ -137424,50 +137456,50 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_xmas_c15_bushy1">
         <name>
-            nft_xmas_c15_bushy1 name
+            Topiaria de Cervo
         </name>
         <description>
-            nft_xmas_c15_bushy1 desc
+            Quem diria que arbustos poderiam ser tão realísticos?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy2">
         <name>
-            nft_xmas_c15_bushy2 name
+            Topiaria de Urso
         </name>
         <description>
-            nft_xmas_c15_bushy2 desc
+            Quem diria que arbustos poderiam ser tão realísticos?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy3">
         <name>
-            nft_xmas_c15_bushy3 name
+            Topiaria de Coelho
         </name>
         <description>
-            nft_xmas_c15_bushy3 desc
+            Quem diria que arbustos poderiam ser tão realísticos?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy4">
         <name>
-            nft_xmas_c15_bushy4 name
+            Topiaria de Esquilo
         </name>
         <description>
-            nft_xmas_c15_bushy4 desc
+            Quem diria que arbustos poderiam ser tão realísticos?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy5">
         <name>
-            nft_xmas_c15_bushy5 name
+            Topiária de Foca
         </name>
         <description>
-            nft_xmas_c15_bushy5 desc
+            Quem diria que arbustos poderiam ser tão realísticos?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy6">
         <name>
-            nft_xmas_c15_bushy6 name
+            Topiaria de Pinguim
         </name>
         <description>
-            nft_xmas_c15_bushy6 desc
+            Quem diria que arbustos poderiam ser tão realísticos?!
         </description>
     </product>
     <product code="nft_xmas_r16_owl">
@@ -137536,10 +137568,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_xmas_r21_luxuryhotchocolate">
         <name>
-            nft_xmas_r21_luxuryhotchocolate name
+            Máquina de Chocolate Quente Luxuosa
         </name>
         <description>
-            nft_xmas_r21_luxuryhotchocolate desc
+            xmas_r21_luxuryhotchocolate desc
         </description>
     </product>
     <product code="nft_xmas_r23_cakethrone2">
@@ -137552,10 +137584,10 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_xmas_r25_icepillow">
         <name>
-            nft_xmas_r25_icepillow name
+            Almofada de Gelo
         </name>
         <description>
-            nft_xmas_r25_icepillow desc
+            xmas_r25_icepillow desc
         </description>
     </product>
     <product code="nft_zengarden_r18_fountain">
@@ -168919,6 +168951,18 @@ por 20 créditos e diamantes!
     <product code="rotating_roomdeal463">
         <name>
             NOVO: Pack Sobrevivência na Floresta
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464_d">
+        <name>
+            A Feira de Natal
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464">
+        <name>
+            A Feira de Natal
         </name>
         <description></description>
     </product>

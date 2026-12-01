@@ -51127,6 +51127,11 @@
         "description": ""
       },
       {
+        "code": "dec26_special2_internal",
+        "name": "The Holiday Fair",
+        "description": ""
+      },
+      {
         "code": "decopromo1",
         "name": "Decorating Tools Pack 1",
         "description": ""
@@ -51428,12 +51433,22 @@
       },
       {
         "code": "dia_c26_tinygreenhouse",
-        "name": "Invernadero Diminuto de Invierno",
+        "name": "Tiny Winter Greenhouse",
         "description": ""
       },
       {
         "code": "dia_c26_wateringcan",
         "name": "Regadera Congelada",
+        "description": ""
+      },
+      {
+        "code": "dia_c27_tinygreenhouse",
+        "name": "Invernadero Diminuto de Invierno",
+        "description": ""
+      },
+      {
+        "code": "dia_c27_wateringcan",
+        "name": "Frozen Watering Can",
         "description": ""
       },
       {
@@ -71597,6 +71612,11 @@
         "description": ""
       },
       {
+        "code": "in_app_bundle_464",
+        "name": "The Holiday Fair",
+        "description": ""
+      },
+      {
         "code": "in_app_bundle_47",
         "name": "Frosty Winter Castle",
         "description": ""
@@ -79908,8 +79928,8 @@
       },
       {
         "code": "nft_DEV_rclr_sofa",
-        "name": "Polar Sofa",
-        "description": "Snuggle up together"
+        "name": "Sofá Polar",
+        "description": "Acoge y abriga por igual"
       },
       {
         "code": "nft_DEV_romantique_clock",
@@ -79920,6 +79940,11 @@
         "code": "nft_Ecotron_Moon_Lamp",
         "name": "Moon Lamp",
         "description": "Light your space"
+      },
+      {
+        "code": "nft_a0_Throne",
+        "name": "$product_a0 Throne_name$",
+        "description": "$product_a0 Throne_desc$"
       },
       {
         "code": "nft_a0_clubrug",
@@ -80058,8 +80083,8 @@
       },
       {
         "code": "nft_a0_mocchamaster",
-        "name": "$product_a0_mocchamaster_name$",
-        "description": "Wake up and smell it!"
+        "name": "La Cafetera",
+        "description": "¿Solo o con leche?"
       },
       {
         "code": "nft_a0_moonrug",
@@ -80129,7 +80154,7 @@
       {
         "code": "nft_a0_pillow",
         "name": "Almohadón Blanco",
-        "description": "Comfort with style"
+        "description": "Enorme, suave y acolchado"
       },
       {
         "code": "nft_a0_prize1",
@@ -80398,8 +80423,8 @@
       },
       {
         "code": "nft_a1_rare_dragonlamp",
-        "name": "$product_rare_dragonlamp*0_name$",
-        "description": "breathes fire"
+        "name": "Dragón de Fuego",
+        "description": "Llamaradas inquietantes"
       },
       {
         "code": "nft_a1_rare_fan",
@@ -80543,8 +80568,8 @@
       },
       {
         "code": "nft_a4_rare_dragonlamp",
-        "name": "$product_rare_dragonlamp*3_name$",
-        "description": "breathes fire"
+        "name": "Dragón de Fuego Plata",
+        "description": "Llamaradas inquietantes"
       },
       {
         "code": "nft_a4_rare_fan",
@@ -81098,8 +81123,8 @@
       },
       {
         "code": "nft_bubblejuice_r21_fireplace",
-        "name": "nft_bubblejuice_r21_fireplace name",
-        "description": "nft_bubblejuice_r21_fireplace desc"
+        "name": "Chimenea Atmosférica",
+        "description": "bubblejuice_r21_fireplace desc"
       },
       {
         "code": "nft_c22_babykong",
@@ -82813,8 +82838,8 @@
       },
       {
         "code": "nft_gold_c15_arc_div2",
-        "name": "nft_gold_c15_arc_div2 name",
-        "description": "nft_gold_c15_arc_div2 desc"
+        "name": "Esquina Oro Macizo",
+        "description": "Use some gold to cap off your divider. Get it? Gold... Cap... Goldcap!"
       },
       {
         "code": "nft_gold_c15_arc_geysir",
@@ -82854,12 +82879,12 @@
       {
         "code": "nft_gold_c15_arc_statue",
         "name": "Pingüino de oro",
-        "description": "nft_gold_c15_arc_statue desc"
+        "description": "Forjado con el fuego dorado de los gnomos."
       },
       {
         "code": "nft_gold_c15_arc_tree1",
-        "name": "nft_gold_c15_arc_tree1 name",
-        "description": "nft_gold_c15_arc_tree1 desc"
+        "name": "Árbol Cubo de oro",
+        "description": "Who says you cant place gold seeds?"
       },
       {
         "code": "nft_gold_c15_arc_tree2",
@@ -86233,8 +86258,8 @@
       },
       {
         "code": "nft_habbo25_sc25_goldenfountain",
-        "name": "nft_habbo25_sc25_goldenfountain name",
-        "description": "nft_habbo25_sc25_goldenfountain desc"
+        "name": "Fontana Dorada",
+        "description": "habbo25_sc25_goldenfountain desc"
       },
       {
         "code": "nft_hal_cauldron",
@@ -86243,18 +86268,18 @@
       },
       {
         "code": "nft_hblooza14_horsecarob",
-        "name": "nft_hblooza14_horsecarob name",
-        "description": "nft_hblooza14_horsecarob desc"
+        "name": "Caballo Carrusel Azul",
+        "description": "Dónde se parará, eso nadie lo sabe..."
       },
       {
         "code": "nft_hblooza14_horsecarop",
-        "name": "nft_hblooza14_horsecarop name",
-        "description": "nft_hblooza14_horsecarop desc"
+        "name": "Caballo Carrusel Rosa",
+        "description": "Dónde se parará, eso nadie lo sabe..."
       },
       {
         "code": "nft_hblooza14_horsecaroy",
-        "name": "nft_hblooza14_horsecaroy name",
-        "description": "nft_hblooza14_horsecaroy desc"
+        "name": "Caballo Carrusel Amarillo",
+        "description": "Dónde se parará, eso nadie lo sabe..."
       },
       {
         "code": "nft_hblooza_bubblejuice",
@@ -86889,12 +86914,12 @@
       {
         "code": "nft_qt_xm10_ice_fish",
         "name": "Pescado Helado",
-        "description": "nft_qt_xm10_ice_fish desc"
+        "description": "¡Cualquiera le hinca el diente!"
       },
       {
         "code": "nft_qt_xm10_iceclubsofa",
         "name": "El Club Sofá Helado",
-        "description": "nft_qt_xm10_iceclubsofa desc"
+        "description": "Posaderas HC congeladas"
       },
       {
         "code": "nft_qt_xm10_icedragon",
@@ -86909,12 +86934,12 @@
       {
         "code": "nft_qt_xm10_icepillar",
         "name": "Pilar Helado",
-        "description": "nft_qt_xm10_icepillar desc"
+        "description": "Y no se resquebraja, oiga..."
       },
       {
         "code": "nft_qt_xm10_trex",
         "name": "T-Rex Helado",
-        "description": "nft_qt_xm10_trex desc"
+        "description": "Así y todo da un miedo..."
       },
       {
         "code": "nft_rainyday_r19_fluffbun",
@@ -87423,8 +87448,8 @@
       },
       {
         "code": "nft_rare_r24_easel1",
-        "name": "nft_rare_r24_easel1 name",
-        "description": "nft_rare_r24_easel1 desc"
+        "name": "Lienzo Cielo Estrellado",
+        "description": "rare_r24_easel1 desc"
       },
       {
         "code": "nft_rare_r24_htuberchair",
@@ -87533,8 +87558,8 @@
       },
       {
         "code": "nft_roombg_aurora",
-        "name": "nft_roombg_aurora name",
-        "description": "nft_roombg_aurora desc"
+        "name": "Fondo de Sala Aurora Boreal",
+        "description": "¡Mira qué luces más bonitas!"
       },
       {
         "code": "nft_runway_changingrare",
@@ -88238,8 +88263,8 @@
       },
       {
         "code": "nft_val_r21_narwhalplush",
-        "name": "nft_val_r21_narwhalplush name",
-        "description": "nft_val_r21_narwhalplush desc"
+        "name": "Helado Marino",
+        "description": "val_r21_narwhalplush desc"
       },
       {
         "code": "nft_val_randomizer",
@@ -88463,33 +88488,33 @@
       },
       {
         "code": "nft_xmas_c15_bushy1",
-        "name": "nft_xmas_c15_bushy1 name",
-        "description": "nft_xmas_c15_bushy1 desc"
+        "name": "Arbusto Ciervo",
+        "description": "¿Quién dijo que los arbustos no podían parecer reales?"
       },
       {
         "code": "nft_xmas_c15_bushy2",
-        "name": "nft_xmas_c15_bushy2 name",
-        "description": "nft_xmas_c15_bushy2 desc"
+        "name": "Arbusto Oso",
+        "description": "¿Quién hubiese imaginado que un arbusto pudiera parecer tan realista?"
       },
       {
         "code": "nft_xmas_c15_bushy3",
-        "name": "nft_xmas_c15_bushy3 name",
-        "description": "nft_xmas_c15_bushy3 desc"
+        "name": "Arbusto Conejo",
+        "description": "¿Quién hubiese imaginado que un arbusto pudiera parecer tan realista?"
       },
       {
         "code": "nft_xmas_c15_bushy4",
-        "name": "nft_xmas_c15_bushy4 name",
-        "description": "nft_xmas_c15_bushy4 desc"
+        "name": "Arbusto Ardilla",
+        "description": "¿Quién sabía que un arbusto puede parecer tan real?"
       },
       {
         "code": "nft_xmas_c15_bushy5",
-        "name": "nft_xmas_c15_bushy5 name",
-        "description": "nft_xmas_c15_bushy5 desc"
+        "name": "Arbusto Foca",
+        "description": "¿Quién sabía que los arbustos pueden ser tan realistas?"
       },
       {
         "code": "nft_xmas_c15_bushy6",
-        "name": "nft_xmas_c15_bushy6 name",
-        "description": "nft_xmas_c15_bushy6 desc"
+        "name": "Arbusto Pingüino",
+        "description": "¿Quién hubiese imaginado que un arbusto pudiera parecer tan realista?"
       },
       {
         "code": "nft_xmas_r16_owl",
@@ -88533,8 +88558,8 @@
       },
       {
         "code": "nft_xmas_r21_luxuryhotchocolate",
-        "name": "nft_xmas_r21_luxuryhotchocolate name",
-        "description": "nft_xmas_r21_luxuryhotchocolate desc"
+        "name": "Máquina de Chocolate Caliente de Lujo",
+        "description": "xmas_r21_luxuryhotchocolate desc"
       },
       {
         "code": "nft_xmas_r23_cakethrone2",
@@ -88543,8 +88568,8 @@
       },
       {
         "code": "nft_xmas_r25_icepillow",
-        "name": "nft_xmas_r25_icepillow name",
-        "description": "nft_xmas_r25_icepillow desc"
+        "name": "Cojín de Hielo",
+        "description": "xmas_r25_icepillow desc"
       },
       {
         "code": "nft_zengarden_r18_fountain",
@@ -109279,6 +109304,16 @@
       {
         "code": "rotating_roomdeal463",
         "name": "NUEVO: Lote Supervivencia en la Naturaleza",
+        "description": ""
+      },
+      {
+        "code": "rotating_roomdeal464_d",
+        "name": "Feria Navideña",
+        "description": ""
+      },
+      {
+        "code": "rotating_roomdeal464",
+        "name": "Feria Navideña",
         "description": ""
       },
       {

@@ -84608,6 +84608,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dec26_special2_internal">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="decopromo1">
         <name>
             Decorating Tools Pack 1
@@ -85010,13 +85016,25 @@
     </product>
     <product code="dia_c26_tinygreenhouse">
         <name>
-            Küçük Kış Serası
+            Tiny Winter Greenhouse
         </name>
         <description></description>
     </product>
     <product code="dia_c26_wateringcan">
         <name>
             Donmuş Sulama Kabı
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_tinygreenhouse">
+        <name>
+            Küçük Kış Serası
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_wateringcan">
+        <name>
+            Frozen Watering Can
         </name>
         <description></description>
     </product>
@@ -116606,6 +116624,12 @@
         </name>
         <description></description>
     </product>
+    <product code="in_app_bundle_464">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="in_app_bundle_47">
         <name>
             Frosty Winter Castle
@@ -129543,10 +129567,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_DEV_rclr_sofa">
         <name>
-            Polar Sofa
+            Kutup Kanepesi
         </name>
         <description>
-            Snuggle up together
+            Birlikte sarılıp uzan
         </description>
     </product>
     <product code="nft_DEV_romantique_clock">
@@ -129563,6 +129587,14 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
         </name>
         <description>
             Light your space
+        </description>
+    </product>
+    <product code="nft_a0_Throne">
+        <name>
+            $product_a0 Throne_name$
+        </name>
+        <description>
+            $product_a0 Throne_desc$
         </description>
     </product>
     <product code="nft_a0_clubrug">
@@ -129781,10 +129813,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_a0_mocchamaster">
         <name>
-            $product_a0_mocchamaster_name$
+            Moka Ustası
         </name>
         <description>
-            Wake up and smell it!
+            Uyan ve kokla!
         </description>
     </product>
     <product code="nft_a0_moonrug">
@@ -129896,7 +129928,7 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
             Bir Kar Yığını
         </name>
         <description>
-            Comfort with style
+            Frosty buradaydı!
         </description>
     </product>
     <product code="nft_a0_prize1">
@@ -130319,10 +130351,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_a1_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*0_name$
+            Alev Ejderha Lambası
         </name>
         <description>
-            breathes fire
+            Ürkütücü ve kavurucu!
         </description>
     </product>
     <product code="nft_a1_rare_fan">
@@ -130551,11 +130583,9 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_a4_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*3_name$
+            Gümüş Ejderha Lambası
         </name>
-        <description>
-            breathes fire
-        </description>
+        <description></description>
     </product>
     <product code="nft_a4_rare_fan">
         <name>
@@ -131437,10 +131467,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_bubblejuice_r21_fireplace">
         <name>
-            nft_bubblejuice_r21_fireplace name
+            Atmosferik Şömine
         </name>
         <description>
-            nft_bubblejuice_r21_fireplace desc
+            bubblejuice_r21_fireplace desc
         </description>
     </product>
     <product code="nft_c22_babykong">
@@ -134163,10 +134193,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_gold_c15_arc_div2">
         <name>
-            nft_gold_c15_arc_div2 name
+            Som Altın Köşe
         </name>
         <description>
-            nft_gold_c15_arc_div2 desc
+            Bölücünü tamamlamak için biraz altın kullan.
         </description>
     </product>
     <product code="nft_gold_c15_arc_geysir">
@@ -134230,15 +134260,15 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
             Som Altın Penguen
         </name>
         <description>
-            nft_gold_c15_arc_statue desc
+            Altın Cüceler tarafından Som altın dökümhanesinde altından ateşte işlendi.
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree1">
         <name>
-            nft_gold_c15_arc_tree1 name
+            Som Altın Küp Ağacı
         </name>
         <description>
-            nft_gold_c15_arc_tree1 desc
+            Kim demiş altın tohumları ekemezsin diye?
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree2">
@@ -139605,10 +139635,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_habbo25_sc25_goldenfountain">
         <name>
-            nft_habbo25_sc25_goldenfountain name
+            Altın Çeşme
         </name>
         <description>
-            nft_habbo25_sc25_goldenfountain desc
+            habbo25_sc25_goldenfountain desc
         </description>
     </product>
     <product code="nft_hal_cauldron">
@@ -139619,26 +139649,26 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_hblooza14_horsecarob">
         <name>
-            nft_hblooza14_horsecarob name
+            Mavi Atlıkarınca Atı
         </name>
         <description>
-            nft_hblooza14_horsecarob desc
+            Nerde bittiğini kimse bilmez..
         </description>
     </product>
     <product code="nft_hblooza14_horsecarop">
         <name>
-            nft_hblooza14_horsecarop name
+            Pembe Atlıkarınca Atı
         </name>
         <description>
-            nft_hblooza14_horsecarop desc
+            Nerde bittiğini kimse bilmez..
         </description>
     </product>
     <product code="nft_hblooza14_horsecaroy">
         <name>
-            nft_hblooza14_horsecaroy name
+            Sarı Atlıkarınca Atı
         </name>
         <description>
-            nft_hblooza14_horsecaroy desc
+            Nerde bittiğini kimse bilmez..
         </description>
     </product>
     <product code="nft_hblooza_bubblejuice">
@@ -140625,15 +140655,11 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_qt_xm10_ice_fish">
         <name></name>
-        <description>
-            nft_qt_xm10_ice_fish desc
-        </description>
+        <description></description>
     </product>
     <product code="nft_qt_xm10_iceclubsofa">
         <name></name>
-        <description>
-            nft_qt_xm10_iceclubsofa desc
-        </description>
+        <description></description>
     </product>
     <product code="nft_qt_xm10_icedragon">
         <name>
@@ -140651,15 +140677,11 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_qt_xm10_icepillar">
         <name></name>
-        <description>
-            nft_qt_xm10_icepillar desc
-        </description>
+        <description></description>
     </product>
     <product code="nft_qt_xm10_trex">
         <name></name>
-        <description>
-            nft_qt_xm10_trex desc
-        </description>
+        <description></description>
     </product>
     <product code="nft_rainyday_r19_fluffbun">
         <name>
@@ -141465,10 +141487,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_rare_r24_easel1">
         <name>
-            nft_rare_r24_easel1 name
+            Yıldızlı Gökyüzü Şövale
         </name>
         <description>
-            nft_rare_r24_easel1 desc
+            rare_r24_easel1 desc
         </description>
     </product>
     <product code="nft_rare_r24_htuberchair">
@@ -141641,10 +141663,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_roombg_aurora">
         <name>
-            nft_roombg_aurora name
+            Kutup ışıkları oda Arka Planı
         </name>
         <description>
-            nft_roombg_aurora desc
+            Şu güzel ışıklara bak!
         </description>
     </product>
     <product code="nft_runway_changingrare">
@@ -142749,10 +142771,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_val_r21_narwhalplush">
         <name>
-            nft_val_r21_narwhalplush name
+            Dondurma Narwal
         </name>
         <description>
-            nft_val_r21_narwhalplush desc
+            val_r21_narwhalplush desc
         </description>
     </product>
     <product code="nft_val_randomizer">
@@ -143109,50 +143131,50 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_xmas_c15_bushy1">
         <name>
-            nft_xmas_c15_bushy1 name
+            Geyik Çalı Heykeli
         </name>
         <description>
-            nft_xmas_c15_bushy1 desc
+            Çalıların bu kadar gerçekçi görüneceğini kim bilirdi?!!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy2">
         <name>
-            nft_xmas_c15_bushy2 name
+            Ayı Çalı Heykeli
         </name>
         <description>
-            nft_xmas_c15_bushy2 desc
+            Çalıların bu kadar gerçekçi görünebileceği kimin aklına gelirdi?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy3">
         <name>
-            nft_xmas_c15_bushy3 name
+            Tavşan Çalı Heykeli
         </name>
         <description>
-            nft_xmas_c15_bushy3 desc
+            Çalıların bu kadar gerçekçi görünebileceği kimin aklına gelirdi?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy4">
         <name>
-            nft_xmas_c15_bushy4 name
+            Sincap Çalı Heykeli
         </name>
         <description>
-            nft_xmas_c15_bushy4 desc
+            Çalıların bu kadar gerçekçi görünebileceği kimin aklına gelirdi?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy5">
         <name>
-            nft_xmas_c15_bushy5 name
+            Fok Çalı Heykeli
         </name>
         <description>
-            nft_xmas_c15_bushy5 desc
+            Çalıların bu kadar gerçekçi görünebileceği kimin aklına gelirdi?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy6">
         <name>
-            nft_xmas_c15_bushy6 name
+            Penguen Çalı Heykeli
         </name>
         <description>
-            nft_xmas_c15_bushy6 desc
+            Çalıların bu kadar gerçekçi görünebileceği kimin aklına gelirdi?!
         </description>
     </product>
     <product code="nft_xmas_r16_owl">
@@ -143221,10 +143243,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_xmas_r21_luxuryhotchocolate">
         <name>
-            nft_xmas_r21_luxuryhotchocolate name
+            Lüks Sıcak Çikolata Makinesi
         </name>
         <description>
-            nft_xmas_r21_luxuryhotchocolate desc
+            xmas_r21_luxuryhotchocolate desc
         </description>
     </product>
     <product code="nft_xmas_r23_cakethrone2">
@@ -143237,10 +143259,10 @@ Sizin içi dekore edilmiş bu Sinema Odası Paketi, film tutkunu olan herkesin i
     </product>
     <product code="nft_xmas_r25_icepillow">
         <name>
-            nft_xmas_r25_icepillow name
+            Buz Yastık
         </name>
         <description>
-            nft_xmas_r25_icepillow desc
+            xmas_r25_icepillow desc
         </description>
     </product>
     <product code="nft_zengarden_r18_fountain">
@@ -174562,6 +174584,18 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     <product code="rotating_roomdeal463">
         <name>
             YENİ: Vahşi Ortamda Hayatta Kalma Oda Paketi
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464_d">
+        <name>
+            Tatil Panayırı
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464">
+        <name>
+            Tatil Panayırı
         </name>
         <description></description>
     </product>

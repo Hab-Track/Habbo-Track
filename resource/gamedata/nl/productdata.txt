@@ -79368,6 +79368,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dec26_special2_internal">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="decopromo1">
         <name>
             Decoratiekit Pack 1
@@ -79766,13 +79772,25 @@
     </product>
     <product code="dia_c26_tinygreenhouse">
         <name>
-            Kleine Winterkas
+            Tiny Winter Greenhouse
         </name>
         <description></description>
     </product>
     <product code="dia_c26_wateringcan">
         <name>
             Bevroren Gieter
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_tinygreenhouse">
+        <name>
+            Kleine Winterkas
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_wateringcan">
+        <name>
+            Frozen Watering Can
         </name>
         <description></description>
     </product>
@@ -111032,6 +111050,12 @@
         </name>
         <description></description>
     </product>
+    <product code="in_app_bundle_464">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="in_app_bundle_47">
         <name>
             Frosty Winter Castle
@@ -123722,10 +123746,10 @@
     </product>
     <product code="nft_DEV_rclr_sofa">
         <name>
-            Polar Sofa
+            Noordpoolbank
         </name>
         <description>
-            Snuggle up together
+            Duurzaam berengoed
         </description>
     </product>
     <product code="nft_DEV_romantique_clock">
@@ -123742,6 +123766,14 @@
         </name>
         <description>
             Light your space
+        </description>
+    </product>
+    <product code="nft_a0_Throne">
+        <name>
+            $product_a0 Throne_name$
+        </name>
+        <description>
+            $product_a0 Throne_desc$
         </description>
     </product>
     <product code="nft_a0_clubrug">
@@ -123960,10 +123992,10 @@
     </product>
     <product code="nft_a0_mocchamaster">
         <name>
-            $product_a0_mocchamaster_name$
+            Espressoapparaat
         </name>
         <description>
-            Wake up and smell it!
+            Ook voor een slap bakkie
         </description>
     </product>
     <product code="nft_a0_moonrug">
@@ -124075,7 +124107,7 @@
             Groot wit kussen
         </name>
         <description>
-            Comfort with style
+            Zijdezacht zitgenot
         </description>
     </product>
     <product code="nft_a0_prize1">
@@ -124498,10 +124530,10 @@
     </product>
     <product code="nft_a1_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*0_name$
+            Rode Vuurdraak
         </name>
         <description>
-            breathes fire
+            Een mythisch meubi
         </description>
     </product>
     <product code="nft_a1_rare_fan">
@@ -124730,10 +124762,10 @@
     </product>
     <product code="nft_a4_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*3_name$
+            Zilveren Vuurdraak
         </name>
         <description>
-            breathes fire
+            Een mythisch meubi
         </description>
     </product>
     <product code="nft_a4_rare_fan">
@@ -125616,10 +125648,10 @@
     </product>
     <product code="nft_bubblejuice_r21_fireplace">
         <name>
-            nft_bubblejuice_r21_fireplace name
+            Gezellig Haardvuur
         </name>
         <description>
-            nft_bubblejuice_r21_fireplace desc
+            bubblejuice_r21_fireplace desc
         </description>
     </product>
     <product code="nft_c22_babykong">
@@ -128344,10 +128376,10 @@
     </product>
     <product code="nft_gold_c15_arc_div2">
         <name>
-            nft_gold_c15_arc_div2 name
+            Puur Gouden Hoeksteen
         </name>
         <description>
-            nft_gold_c15_arc_div2 desc
+            Werk je scheidingsmuur af met wat goud!
         </description>
     </product>
     <product code="nft_gold_c15_arc_geysir">
@@ -128411,15 +128443,15 @@
             Puur Gouden Pinguïn
         </name>
         <description>
-            nft_gold_c15_arc_statue desc
+            Gesmeden in de gouden gieterij van Gnome met gouden vuur.
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree1">
         <name>
-            nft_gold_c15_arc_tree1 name
+            Puur Gouden Kubusboom
         </name>
         <description>
-            nft_gold_c15_arc_tree1 desc
+            Wie zegt dat je niet met goud kan zaaien?
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree2">
@@ -133786,10 +133818,10 @@
     </product>
     <product code="nft_habbo25_sc25_goldenfountain">
         <name>
-            nft_habbo25_sc25_goldenfountain name
+            Gouden Fontein
         </name>
         <description>
-            nft_habbo25_sc25_goldenfountain desc
+            habbo25_sc25_goldenfountain desc
         </description>
     </product>
     <product code="nft_hal_cauldron">
@@ -133800,26 +133832,26 @@
     </product>
     <product code="nft_hblooza14_horsecarob">
         <name>
-            nft_hblooza14_horsecarob name
+            Blauw Draaimolen Paard
         </name>
         <description>
-            nft_hblooza14_horsecarob desc
+            Waar het stopt weet niemand...
         </description>
     </product>
     <product code="nft_hblooza14_horsecarop">
         <name>
-            nft_hblooza14_horsecarop name
+            Roze Draaimolen Paard
         </name>
         <description>
-            nft_hblooza14_horsecarop desc
+            Waar het stopt weet niemand...
         </description>
     </product>
     <product code="nft_hblooza14_horsecaroy">
         <name>
-            nft_hblooza14_horsecaroy name
+            Geel Draaimolen Paard
         </name>
         <description>
-            nft_hblooza14_horsecaroy desc
+            Waar het stopt weet niemand...
         </description>
     </product>
     <product code="nft_hblooza_bubblejuice">
@@ -134815,7 +134847,7 @@
             IJsfontein
         </name>
         <description>
-            nft_qt_xm10_ice_fish desc
+            Bevroren tuinornament
         </description>
     </product>
     <product code="nft_qt_xm10_iceclubsofa">
@@ -134823,7 +134855,7 @@
             IJssofa
         </name>
         <description>
-            nft_qt_xm10_iceclubsofa desc
+            Chille zitbank!
         </description>
     </product>
     <product code="nft_qt_xm10_icedragon">
@@ -134847,7 +134879,7 @@
             IJspilaar
         </name>
         <description>
-            nft_qt_xm10_icepillar desc
+            Van ons filiaal in siberië
         </description>
     </product>
     <product code="nft_qt_xm10_trex">
@@ -134855,7 +134887,7 @@
             IJs-Rex
         </name>
         <description>
-            nft_qt_xm10_trex desc
+            Rechtstreeks uit de ijstijd!
         </description>
     </product>
     <product code="nft_rainyday_r19_fluffbun">
@@ -135664,10 +135696,10 @@
     </product>
     <product code="nft_rare_r24_easel1">
         <name>
-            nft_rare_r24_easel1 name
+            Sterrenhemel Schildersezel
         </name>
         <description>
-            nft_rare_r24_easel1 desc
+            rare_r24_easel1 desc
         </description>
     </product>
     <product code="nft_rare_r24_htuberchair">
@@ -135840,10 +135872,10 @@
     </product>
     <product code="nft_roombg_aurora">
         <name>
-            nft_roombg_aurora name
+            Aurora Borealis Achtergrond
         </name>
         <description>
-            nft_roombg_aurora desc
+            Kijk naar de lichtjes!
         </description>
     </product>
     <product code="nft_runway_changingrare">
@@ -136958,10 +136990,10 @@
     </product>
     <product code="nft_val_r21_narwhalplush">
         <name>
-            nft_val_r21_narwhalplush name
+            IJsjes Narwal
         </name>
         <description>
-            nft_val_r21_narwhalplush desc
+            val_r21_narwhalplush desc
         </description>
     </product>
     <product code="nft_val_randomizer">
@@ -137318,50 +137350,50 @@
     </product>
     <product code="nft_xmas_c15_bushy1">
         <name>
-            nft_xmas_c15_bushy1 name
+            Rendiervormige boom
         </name>
         <description>
-            nft_xmas_c15_bushy1 desc
+            Wie had gedacht dat een verzameling blaadjes en takken  er zo realistisch uit konden zien?
         </description>
     </product>
     <product code="nft_xmas_c15_bushy2">
         <name>
-            nft_xmas_c15_bushy2 name
+            Beervormige Boom
         </name>
         <description>
-            nft_xmas_c15_bushy2 desc
+            Wie had gedacht dat bomen er zo realistisch uit konden zien?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy3">
         <name>
-            nft_xmas_c15_bushy3 name
+            Konijnvormige Boom
         </name>
         <description>
-            nft_xmas_c15_bushy3 desc
+            Wie had gedacht dat bomen er zo realistisch uit konden zien?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy4">
         <name>
-            nft_xmas_c15_bushy4 name
+            Eekhoornvormige Boom
         </name>
         <description>
-            nft_xmas_c15_bushy4 desc
+            Wie had gedacht dat bomen er zo realistisch uit konden zien?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy5">
         <name>
-            nft_xmas_c15_bushy5 name
+            Zeehondvormige Boom
         </name>
         <description>
-            nft_xmas_c15_bushy5 desc
+            Wie had gedacht dat struiken zo realistisch uit zouden kunnen zien?!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy6">
         <name>
-            nft_xmas_c15_bushy6 name
+            Pinguïnvormige Boom
         </name>
         <description>
-            nft_xmas_c15_bushy6 desc
+            Wie had gedacht dat bomen er zo realistisch uit konden zien?!
         </description>
     </product>
     <product code="nft_xmas_r16_owl">
@@ -137430,10 +137462,10 @@
     </product>
     <product code="nft_xmas_r21_luxuryhotchocolate">
         <name>
-            nft_xmas_r21_luxuryhotchocolate name
+            Luxe Warme Chocolademaker
         </name>
         <description>
-            nft_xmas_r21_luxuryhotchocolate desc
+            xmas_r21_luxuryhotchocolate desc
         </description>
     </product>
     <product code="nft_xmas_r23_cakethrone2">
@@ -137446,10 +137478,10 @@
     </product>
     <product code="nft_xmas_r25_icepillow">
         <name>
-            nft_xmas_r25_icepillow name
+            IJskoud Kussen
         </name>
         <description>
-            nft_xmas_r25_icepillow desc
+            xmas_r25_icepillow desc
         </description>
     </product>
     <product code="nft_zengarden_r18_fountain">
@@ -168931,6 +168963,18 @@ Inclusief 10 Credits
     <product code="rotating_roomdeal463">
         <name>
             Overleven-in-de-wildernis Bundel
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464_d">
+        <name>
+            De Winterse Markt
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464">
+        <name>
+            De Winterse Markt
         </name>
         <description></description>
     </product>

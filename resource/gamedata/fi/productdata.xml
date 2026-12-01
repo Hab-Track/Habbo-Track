@@ -80001,6 +80001,12 @@
         </name>
         <description></description>
     </product>
+    <product code="dec26_special2_internal">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="decopromo1">
         <name>
             Decorating Tools Pack 1
@@ -80405,13 +80411,25 @@
     </product>
     <product code="dia_c26_tinygreenhouse">
         <name>
-            Pieni talvikasvihuone
+            Tiny Winter Greenhouse
         </name>
         <description></description>
     </product>
     <product code="dia_c26_wateringcan">
         <name>
             Jäätynyt kastelukannu
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_tinygreenhouse">
+        <name>
+            Pieni talvikasvihuone
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_wateringcan">
+        <name>
+            Frozen Watering Can
         </name>
         <description></description>
     </product>
@@ -111553,6 +111571,12 @@ Minkä niistä saat omaksesi?
         </name>
         <description></description>
     </product>
+    <product code="in_app_bundle_464">
+        <name>
+            The Holiday Fair
+        </name>
+        <description></description>
+    </product>
     <product code="in_app_bundle_47">
         <name>
             Frosty Winter Castle
@@ -124353,6 +124377,14 @@ Minkä niistä saat omaksesi?
             Light your space
         </description>
     </product>
+    <product code="nft_a0_Throne">
+        <name>
+            $product_a0 Throne_name$
+        </name>
+        <description>
+            $product_a0 Throne_desc$
+        </description>
+    </product>
     <product code="nft_a0_clubrug">
         <name>
             $product_hc_crpt_name$
@@ -124569,10 +124601,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_a0_mocchamaster">
         <name>
-            $product_a0_mocchamaster_name$
+            Mokkamasteri
         </name>
         <description>
-            Wake up and smell it!
+            Jalopuinen kahviautomaatti
         </description>
     </product>
     <product code="nft_a0_moonrug">
@@ -124684,7 +124716,7 @@ Minkä niistä saat omaksesi?
             Untuvatyyny
         </name>
         <description>
-            Comfort with style
+            Kuin pumpulilla istuisi
         </description>
     </product>
     <product code="nft_a0_prize1">
@@ -125107,10 +125139,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_a1_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*0_name$
+            Tulinen lohikäärmelamppu
         </name>
         <description>
-            breathes fire
+            Tuo hyvää onnea omistajalleen
         </description>
     </product>
     <product code="nft_a1_rare_fan">
@@ -125339,10 +125371,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_a4_rare_dragonlamp">
         <name>
-            $product_rare_dragonlamp*3_name$
+            Hopeinen lohikäärme
         </name>
         <description>
-            breathes fire
+            Varo! Kärtsäävä!
         </description>
     </product>
     <product code="nft_a4_rare_fan">
@@ -126225,10 +126257,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_bubblejuice_r21_fireplace">
         <name>
-            nft_bubblejuice_r21_fireplace name
+            Tunnelmallinen takka
         </name>
         <description>
-            nft_bubblejuice_r21_fireplace desc
+            bubblejuice_r21_fireplace desc
         </description>
     </product>
     <product code="nft_c22_babykong">
@@ -128953,10 +128985,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_gold_c15_arc_div2">
         <name>
-            nft_gold_c15_arc_div2 name
+            Kultainen kulma
         </name>
         <description>
-            nft_gold_c15_arc_div2 desc
+            Kultaa elämään!
         </description>
     </product>
     <product code="nft_gold_c15_arc_geysir">
@@ -129020,15 +129052,15 @@ Minkä niistä saat omaksesi?
             Kultainen pingviini
         </name>
         <description>
-            nft_gold_c15_arc_statue desc
+            Kultaisen napapiirin kasvatti.
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree1">
         <name>
-            nft_gold_c15_arc_tree1 name
+            Kultainen kuutiopuu
         </name>
         <description>
-            nft_gold_c15_arc_tree1 desc
+            Kuka sanoi ettei kulta kasva puussa?
         </description>
     </product>
     <product code="nft_gold_c15_arc_tree2">
@@ -134395,10 +134427,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_habbo25_sc25_goldenfountain">
         <name>
-            nft_habbo25_sc25_goldenfountain name
+            Kultainen suihkulähde
         </name>
         <description>
-            nft_habbo25_sc25_goldenfountain desc
+            habbo25_sc25_goldenfountain desc
         </description>
     </product>
     <product code="nft_hal_cauldron">
@@ -134409,26 +134441,26 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_hblooza14_horsecarob">
         <name>
-            nft_hblooza14_horsecarob name
+            Pinkki karusellihevonen
         </name>
         <description>
-            nft_hblooza14_horsecarob desc
+            Milloin pyöritys loppuu, sitä ei tiedä kukaan...
         </description>
     </product>
     <product code="nft_hblooza14_horsecarop">
         <name>
-            nft_hblooza14_horsecarop name
+            Keltainen karusellihevonen
         </name>
         <description>
-            nft_hblooza14_horsecarop desc
+            Milloin pyöritys loppuu, sitä ei tiedä kukaan...
         </description>
     </product>
     <product code="nft_hblooza14_horsecaroy">
         <name>
-            nft_hblooza14_horsecaroy name
+            Sininen karusellihevonen
         </name>
         <description>
-            nft_hblooza14_horsecaroy desc
+            Milloin pyöritys loppuu, sitä ei tiedä kukaan...
         </description>
     </product>
     <product code="nft_hblooza_bubblejuice">
@@ -135422,7 +135454,7 @@ Minkä niistä saat omaksesi?
             Jäätynyt kalanvonkale
         </name>
         <description>
-            nft_qt_xm10_ice_fish desc
+            Pilkkijän kalavale
         </description>
     </product>
     <product code="nft_qt_xm10_iceclubsofa">
@@ -135430,7 +135462,7 @@ Minkä niistä saat omaksesi?
             Jäinen klubisohva
         </name>
         <description>
-            nft_qt_xm10_iceclubsofa desc
+            Viileä retrosohva
         </description>
     </product>
     <product code="nft_qt_xm10_icedragon">
@@ -135454,7 +135486,7 @@ Minkä niistä saat omaksesi?
             Jääpylväs
         </name>
         <description>
-            nft_qt_xm10_icepillar desc
+            Antiikin jäätaidetta
         </description>
     </product>
     <product code="nft_qt_xm10_trex">
@@ -135462,7 +135494,7 @@ Minkä niistä saat omaksesi?
             Jäinen Tyrannosaurus Rex
         </name>
         <description>
-            nft_qt_xm10_trex desc
+            Jäätynyt esihistoriallinen hirmulisko
         </description>
     </product>
     <product code="nft_rainyday_r19_fluffbun">
@@ -136271,10 +136303,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_rare_r24_easel1">
         <name>
-            nft_rare_r24_easel1 name
+            Tähtitaivas-maalausteline
         </name>
         <description>
-            nft_rare_r24_easel1 desc
+            rare_r24_easel1 desc
         </description>
     </product>
     <product code="nft_rare_r24_htuberchair">
@@ -136447,10 +136479,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_roombg_aurora">
         <name>
-            nft_roombg_aurora name
+            Revontulet-tausta
         </name>
         <description>
-            nft_roombg_aurora desc
+            Ihastele kauniita revontulia!
         </description>
     </product>
     <product code="nft_runway_changingrare">
@@ -137565,10 +137597,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_val_r21_narwhalplush">
         <name>
-            nft_val_r21_narwhalplush name
+            Tuutillinen sarvivalas
         </name>
         <description>
-            nft_val_r21_narwhalplush desc
+            val_r21_narwhalplush desc
         </description>
     </product>
     <product code="nft_val_randomizer">
@@ -137925,50 +137957,50 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_xmas_c15_bushy1">
         <name>
-            nft_xmas_c15_bushy1 name
+            Poron pensaspatsas
         </name>
         <description>
-            nft_xmas_c15_bushy1 desc
+            xmas_c15_bushy1 desc
         </description>
     </product>
     <product code="nft_xmas_c15_bushy2">
         <name>
-            nft_xmas_c15_bushy2 name
+            Karhun pensaspatsas
         </name>
         <description>
-            nft_xmas_c15_bushy2 desc
+            Kuka uskoi, että pensas voi näyttää noin aidolle?
         </description>
     </product>
     <product code="nft_xmas_c15_bushy3">
         <name>
-            nft_xmas_c15_bushy3 name
+            Pupun pensaspatsas
         </name>
         <description>
-            nft_xmas_c15_bushy3 desc
+            Kuka tiesi, että pensas voi näyttää noin aidolle?
         </description>
     </product>
     <product code="nft_xmas_c15_bushy4">
         <name>
-            nft_xmas_c15_bushy4 name
+            Oravan pensaspatsas
         </name>
         <description>
-            nft_xmas_c15_bushy4 desc
+            Ihan kuin orava, jos väristä ja koosta ei välitetä!
         </description>
     </product>
     <product code="nft_xmas_c15_bushy5">
         <name>
-            nft_xmas_c15_bushy5 name
+            Hylkeen pensaspatsas
         </name>
         <description>
-            nft_xmas_c15_bushy5 desc
+            Kuka olisi uskonut miten aidolle pensas voi näyttää?
         </description>
     </product>
     <product code="nft_xmas_c15_bushy6">
         <name>
-            nft_xmas_c15_bushy6 name
+            Pingviinin pensaspatsas
         </name>
         <description>
-            nft_xmas_c15_bushy6 desc
+            Ihan kuin oikea pingviini, vähän vaan tavallista vihreämpi!
         </description>
     </product>
     <product code="nft_xmas_r16_owl">
@@ -138037,10 +138069,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_xmas_r21_luxuryhotchocolate">
         <name>
-            nft_xmas_r21_luxuryhotchocolate name
+            Luksuskaakaokeitin
         </name>
         <description>
-            nft_xmas_r21_luxuryhotchocolate desc
+            xmas_r21_luxuryhotchocolate desc
         </description>
     </product>
     <product code="nft_xmas_r23_cakethrone2">
@@ -138053,10 +138085,10 @@ Minkä niistä saat omaksesi?
     </product>
     <product code="nft_xmas_r25_icepillow">
         <name>
-            nft_xmas_r25_icepillow name
+            Jäinen tyyny
         </name>
         <description>
-            nft_xmas_r25_icepillow desc
+            xmas_r25_icepillow desc
         </description>
     </product>
     <product code="nft_zengarden_r18_fountain">
@@ -169400,6 +169432,18 @@ Sisältää merkin.
     <product code="rotating_roomdeal463">
         <name>
             UUTUUS: Selviytyminen erämaassa -huonepaketti
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464_d">
+        <name>
+            Joulumarkkinat
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal464">
+        <name>
+            Joulumarkkinat
         </name>
         <description></description>
     </product>
