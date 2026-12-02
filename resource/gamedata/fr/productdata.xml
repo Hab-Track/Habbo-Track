@@ -50172,6 +50172,18 @@
         </name>
         <description></description>
     </product>
+    <product code="cl_c26_winternhair_bd">
+        <name>
+            Winter Princess Hair
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_c26_winterprincesshair_bd">
+        <name>
+            Chevelure Princesse hiver
+        </name>
+        <description></description>
+    </product>
     <product code="cl_cheerbearoutfit_bd">
         <name>
             Tenue de l'Ours Cheer
@@ -50501,6 +50513,18 @@
     <product code="cl_r26_plushiewings_bd">
         <name>
             Ailes de Cupidon vintage
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_polarbearcub_bd">
+        <name>
+            Ourson polaire
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_reindeerscarf_bd">
+        <name>
+            Écharpe peluche Renne
         </name>
         <description></description>
     </product>
@@ -67893,6 +67917,54 @@
         <description>
             clothing_r26_plushiewings desc
         </description>
+    </product>
+    <product code="clothing_r26_popbottle1">
+        <name>
+            Bouteilles pétillantes rose
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle2">
+        <name>
+            Bouteilles pétillantes rouge
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle3">
+        <name>
+            Bouteilles pétillantes or
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle4">
+        <name>
+            Bouteilles pétillantes bleu foncé
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle5">
+        <name>
+            Bouteilles pétillantes orange
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle6">
+        <name>
+            Bouteilles pétillantes bleu ciel
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle7">
+        <name>
+            Bouteilles pétillantes bleu sarcelle
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle8">
+        <name>
+            Bouteilles pétillantes mauve
+        </name>
+        <description></description>
     </product>
     <product code="clothing_r26_popbottle">
         <name>
@@ -130578,7 +130650,7 @@
     </product>
     <product code="nft_h26_candycane">
         <name>
-            nft_h26_candycane name
+            Sucre d'orge sucré
         </name>
         <description>
             nft_h26_candycane desc
@@ -136559,6 +136631,12 @@
         <description>
             ny_r25_crackable desc
         </description>
+    </product>
+    <product code="ny_r26_crackable">
+        <name>
+            Boîte bouteilles pétillantes 2026
+        </name>
+        <description></description>
     </product>
     <product code="nyc_c23_bag1">
         <name>
@@ -196075,9 +196153,15 @@ Badge exclusif inclus
             xmas_c26_parkentrance desc
         </description>
     </product>
+    <product code="xmas_c26_parktoteb_bd">
+        <name>
+            Sac fourre-tout Parc thématique (non crackable)
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            Sac fourre-tout Parc thématique
+            Sac fourre-tout Parc thématique (non crackable)
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -196187,6 +196271,36 @@ Badge exclusif inclus
             xmas_c26_xmastreeballtoss desc
         </description>
     </product>
+    <product code="xmas_cl_c26_gigagiftbow_b">
+        <name>
+            Gigantic Gift Bow
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_gingerdress_b">
+        <name>
+            Gingerbread Dress
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_headband_bd">
+        <name>
+            Theme Park Headband
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_shortshag_bd">
+        <name>
+            Short Shag Haircut
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_xmashat_bd">
+        <name>
+            Festive Top Hat
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
             Compagnon Pain d'épices
@@ -196253,7 +196367,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_c26_winterprincesshair">
         <name>
-            xmas_cloth_c26_winterprincesshair name
+            Chevelure Princesse hiver
         </name>
         <description>
             xmas_cloth_c26_winterprincesshair desc
@@ -196269,7 +196383,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_r26_polarbearcub">
         <name>
-            xmas_cloth_r26_polarbearcub name
+            Ourson polaire
         </name>
         <description>
             xmas_cloth_r26_polarbearcub desc
@@ -196277,7 +196391,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_cloth_r26_reindeerscarf">
         <name>
-            xmas_cloth_r26_reindeerscarf name
+            Écharpe peluche Renne
         </name>
         <description>
             xmas_cloth_r26_reindeerscarf desc
@@ -196981,6 +197095,12 @@ Badge exclusif inclus
             xmas_r25_icepillow desc
         </description>
     </product>
+    <product code="xmas_r26_ferriswheel_bd">
+        <name>
+            Mini Ferris Wheel
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_ferriswheel">
         <name>
             xmas_r26_ferriswheel name
@@ -196989,9 +197109,21 @@ Badge exclusif inclus
             xmas_r26_ferriswheel desc
         </description>
     </product>
+    <product code="xmas_r26_goround_bd">
+        <name>
+            Mini manège
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_r26_merryarcade_bd">
+        <name>
+            Mini machine arcade
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_merryarcade">
         <name>
-            xmas_r26_merryarcade name
+            Mini machine arcade
         </name>
         <description>
             xmas_r26_merryarcade desc
@@ -196999,7 +197131,7 @@ Badge exclusif inclus
     </product>
     <product code="xmas_r26_minimerrygoround">
         <name>
-            xmas_r26_minimerrygoround name
+            Mini manège
         </name>
         <description>
             xmas_r26_minimerrygoround desc

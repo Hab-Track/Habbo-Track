@@ -33207,6 +33207,16 @@
         "description": ""
       },
       {
+        "code": "cl_c26_winternhair_bd",
+        "name": "Winter Princess Hair",
+        "description": ""
+      },
+      {
+        "code": "cl_c26_winterprincesshair_bd",
+        "name": "Penteado de Princesa do Inverno",
+        "description": ""
+      },
+      {
         "code": "cl_cheerbearoutfit_bd",
         "name": "Ursinhos Carinhosos Animadinha",
         "description": ""
@@ -33479,6 +33489,16 @@
       {
         "code": "cl_r26_plushiewings_bd",
         "name": "Asas de Cupido Vintage",
+        "description": ""
+      },
+      {
+        "code": "cl_r26_polarbearcub_bd",
+        "name": "Filhote de Urso Polar",
+        "description": ""
+      },
+      {
+        "code": "cl_r26_reindeerscarf_bd",
+        "name": "Cachecol de Pelúcia de Rena",
         "description": ""
       },
       {
@@ -44720,6 +44740,46 @@
         "code": "clothing_r26_plushiewings",
         "name": "Asas de Cupido Vintage",
         "description": "clothing_r26_plushiewings desc"
+      },
+      {
+        "code": "clothing_r26_popbottle1",
+        "name": "Garrafa Estourando Rosa",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle2",
+        "name": "Garrafa Estourando Vermelha",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle3",
+        "name": "Garrafa Estourando Ouro",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle4",
+        "name": "Garrafa Estourando Azul Escura",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle5",
+        "name": "Garrafa Estourando Laranja",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle6",
+        "name": "Garrafa Estourando Azul Céu",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle7",
+        "name": "Garrafa Estourando Água-Marinha",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle8",
+        "name": "Garrafa Estourando Roxa",
+        "description": ""
       },
       {
         "code": "clothing_r26_popbottle",
@@ -86248,7 +86308,7 @@
       },
       {
         "code": "nft_h26_candycane",
-        "name": "nft_h26_candycane name",
+        "name": "Bengala Doces Natalinos",
         "description": "nft_h26_candycane desc"
       },
       {
@@ -90055,6 +90115,11 @@
         "code": "ny_r25_crackable",
         "name": "Caixa de Faixas 2026",
         "description": "ny_r25_crackable desc"
+      },
+      {
+        "code": "ny_r26_crackable",
+        "name": "Caixa Estoura-Garrafa 2026",
+        "description": ""
       },
       {
         "code": "nyc_c23_bag1",
@@ -128642,8 +128707,13 @@
         "description": "xmas_c26_parkentrance desc"
       },
       {
+        "code": "xmas_c26_parktoteb_bd",
+        "name": "Ecobag de Parque Temático (não transformável)",
+        "description": ""
+      },
+      {
         "code": "xmas_c26_parktoteb",
-        "name": "Ecobag de Parque Temático",
+        "name": "Ecobag de Parque Temático (não transformável)",
         "description": "xmas_c26_parktoteb desc"
       },
       {
@@ -128712,6 +128782,31 @@
         "description": "xmas_c26_xmastreeballtoss desc"
       },
       {
+        "code": "xmas_cl_c26_gigagiftbow_b",
+        "name": "Gigantic Gift Bow",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_gingerdress_b",
+        "name": "Gingerbread Dress",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_headband_bd",
+        "name": "Theme Park Headband",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_shortshag_bd",
+        "name": "Short Shag Haircut",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_xmashat_bd",
+        "name": "Festive Top Hat",
+        "description": ""
+      },
+      {
         "code": "xmas_cloth_c26_friendlygingerbread",
         "name": "Biscoito de Natal Companheiro",
         "description": "xmas_cloth_c26_friendlygingerbread desc"
@@ -128753,7 +128848,7 @@
       },
       {
         "code": "xmas_cloth_c26_winterprincesshair",
-        "name": "xmas_cloth_c26_winterprincesshair name",
+        "name": "Penteado de Princesa do Inverno",
         "description": "xmas_cloth_c26_winterprincesshair desc"
       },
       {
@@ -128763,12 +128858,12 @@
       },
       {
         "code": "xmas_cloth_r26_polarbearcub",
-        "name": "xmas_cloth_r26_polarbearcub name",
+        "name": "Filhote de Urso Polar",
         "description": "xmas_cloth_r26_polarbearcub desc"
       },
       {
         "code": "xmas_cloth_r26_reindeerscarf",
-        "name": "xmas_cloth_r26_reindeerscarf name",
+        "name": "Cachecol de Pelúcia de Rena",
         "description": "xmas_cloth_r26_reindeerscarf desc"
       },
       {
@@ -129267,18 +129362,33 @@
         "description": "xmas_r25_icepillow desc"
       },
       {
+        "code": "xmas_r26_ferriswheel_bd",
+        "name": "Mini Ferris Wheel",
+        "description": ""
+      },
+      {
         "code": "xmas_r26_ferriswheel",
         "name": "xmas_r26_ferriswheel name",
         "description": "xmas_r26_ferriswheel desc"
       },
       {
+        "code": "xmas_r26_goround_bd",
+        "name": "Miniatura de Carrossel",
+        "description": ""
+      },
+      {
+        "code": "xmas_r26_merryarcade_bd",
+        "name": "Fliperama Natalino",
+        "description": ""
+      },
+      {
         "code": "xmas_r26_merryarcade",
-        "name": "xmas_r26_merryarcade name",
+        "name": "Fliperama Natalino",
         "description": "xmas_r26_merryarcade desc"
       },
       {
         "code": "xmas_r26_minimerrygoround",
-        "name": "xmas_r26_minimerrygoround name",
+        "name": "Miniatura de Carrossel",
         "description": "xmas_r26_minimerrygoround desc"
       },
       {

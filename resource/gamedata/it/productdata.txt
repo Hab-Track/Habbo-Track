@@ -51068,6 +51068,18 @@
         </name>
         <description></description>
     </product>
+    <product code="cl_c26_winternhair_bd">
+        <name>
+            Winter Princess Hair
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_c26_winterprincesshair_bd">
+        <name>
+            Acconciatura Principessa Invernale
+        </name>
+        <description></description>
+    </product>
     <product code="cl_cheerbearoutfit_bd">
         <name>
             Outfit Allegrorsa
@@ -51397,6 +51409,18 @@
     <product code="cl_r26_plushiewings_bd">
         <name>
             Ali di Cupido Vintage
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_polarbearcub_bd">
+        <name>
+            Cucciolo di Orso Polare
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_reindeerscarf_bd">
+        <name>
+            Sciarpa con Renna di Peluche
         </name>
         <description></description>
     </product>
@@ -68773,6 +68797,54 @@
         <description>
             clothing_r26_plushiewings desc
         </description>
+    </product>
+    <product code="clothing_r26_popbottle1">
+        <name>
+            Bottiglia Brindisi Rosa
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle2">
+        <name>
+            Bottiglia Brindisi Rossa
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle3">
+        <name>
+            Bottiglia Brindisi Oro
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle4">
+        <name>
+            Bottiglia Brindisi Blu Scuro
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle5">
+        <name>
+            Bottiglia Brindisi Arancione
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle6">
+        <name>
+            Bottiglia Brindisi Azzurra
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle7">
+        <name>
+            Bottiglia Brindisi Verde
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle8">
+        <name>
+            Bottiglia Brindisi Viola
+        </name>
+        <description></description>
     </product>
     <product code="clothing_r26_popbottle">
         <name>
@@ -132910,7 +132982,7 @@
     </product>
     <product code="nft_h26_candycane">
         <name>
-            nft_h26_candycane name
+            Bastone Bastoncino di Zucchero
         </name>
         <description>
             nft_h26_candycane desc
@@ -138905,6 +138977,12 @@
         <description>
             ny_r25_crackable desc
         </description>
+    </product>
+    <product code="ny_r26_crackable">
+        <name>
+            Cofanetto Brindisi 2026
+        </name>
+        <description></description>
     </product>
     <product code="nyc_c23_bag1">
         <name>
@@ -198679,9 +198757,15 @@ Include un ESCLUSIVO Distintivo.
             xmas_c26_parkentrance desc
         </description>
     </product>
+    <product code="xmas_c26_parktoteb_bd">
+        <name>
+            Borsa Parco Tematico (non crackable)
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            Borsa Parco Tematico
+            Borsa Parco Tematico (non crackable)
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -198791,6 +198875,36 @@ Include un ESCLUSIVO Distintivo.
             xmas_c26_xmastreeballtoss desc
         </description>
     </product>
+    <product code="xmas_cl_c26_gigagiftbow_b">
+        <name>
+            Gigantic Gift Bow
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_gingerdress_b">
+        <name>
+            Gingerbread Dress
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_headband_bd">
+        <name>
+            Theme Park Headband
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_shortshag_bd">
+        <name>
+            Short Shag Haircut
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_xmashat_bd">
+        <name>
+            Festive Top Hat
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
             Compagno di Pan di Zenzero
@@ -198857,7 +198971,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_c26_winterprincesshair">
         <name>
-            xmas_cloth_c26_winterprincesshair name
+            Acconciatura Principessa Invernale
         </name>
         <description>
             xmas_cloth_c26_winterprincesshair desc
@@ -198873,7 +198987,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_r26_polarbearcub">
         <name>
-            xmas_cloth_r26_polarbearcub name
+            Cucciolo di Orso Polare
         </name>
         <description>
             xmas_cloth_r26_polarbearcub desc
@@ -198881,7 +198995,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_cloth_r26_reindeerscarf">
         <name>
-            xmas_cloth_r26_reindeerscarf name
+            Sciarpa con Renna di Peluche
         </name>
         <description>
             xmas_cloth_r26_reindeerscarf desc
@@ -199585,6 +199699,12 @@ Include un ESCLUSIVO Distintivo.
             xmas_r25_icepillow desc
         </description>
     </product>
+    <product code="xmas_r26_ferriswheel_bd">
+        <name>
+            Mini Ferris Wheel
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_ferriswheel">
         <name>
             xmas_r26_ferriswheel name
@@ -199593,9 +199713,21 @@ Include un ESCLUSIVO Distintivo.
             xmas_r26_ferriswheel desc
         </description>
     </product>
+    <product code="xmas_r26_goround_bd">
+        <name>
+            Giostra in Miniatura
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_r26_merryarcade_bd">
+        <name>
+            Videogioco Arcade Natalizio
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_merryarcade">
         <name>
-            xmas_r26_merryarcade name
+            Videogioco Arcade Natalizio
         </name>
         <description>
             xmas_r26_merryarcade desc
@@ -199603,7 +199735,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="xmas_r26_minimerrygoround">
         <name>
-            xmas_r26_minimerrygoround name
+            Giostra in Miniatura
         </name>
         <description>
             xmas_r26_minimerrygoround desc

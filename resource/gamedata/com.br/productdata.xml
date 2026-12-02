@@ -51006,6 +51006,18 @@
         </name>
         <description></description>
     </product>
+    <product code="cl_c26_winternhair_bd">
+        <name>
+            Winter Princess Hair
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_c26_winterprincesshair_bd">
+        <name>
+            Penteado de Princesa do Inverno
+        </name>
+        <description></description>
+    </product>
     <product code="cl_cheerbearoutfit_bd">
         <name>
             Ursinhos Carinhosos Animadinha
@@ -51335,6 +51347,18 @@
     <product code="cl_r26_plushiewings_bd">
         <name>
             Asas de Cupido Vintage
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_polarbearcub_bd">
+        <name>
+            Filhote de Urso Polar
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_reindeerscarf_bd">
+        <name>
+            Cachecol de Pelúcia de Rena
         </name>
         <description></description>
     </product>
@@ -68769,6 +68793,54 @@
         <description>
             clothing_r26_plushiewings desc
         </description>
+    </product>
+    <product code="clothing_r26_popbottle1">
+        <name>
+            Garrafa Estourando Rosa
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle2">
+        <name>
+            Garrafa Estourando Vermelha
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle3">
+        <name>
+            Garrafa Estourando Ouro
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle4">
+        <name>
+            Garrafa Estourando Azul Escura
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle5">
+        <name>
+            Garrafa Estourando Laranja
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle6">
+        <name>
+            Garrafa Estourando Azul Céu
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle7">
+        <name>
+            Garrafa Estourando Água-Marinha
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle8">
+        <name>
+            Garrafa Estourando Roxa
+        </name>
+        <description></description>
     </product>
     <product code="clothing_r26_popbottle">
         <name>
@@ -133046,7 +133118,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="nft_h26_candycane">
         <name>
-            nft_h26_candycane name
+            Bengala Doces Natalinos
         </name>
         <description>
             nft_h26_candycane desc
@@ -139033,6 +139105,12 @@ por 20 créditos e diamantes!
         <description>
             ny_r25_crackable desc
         </description>
+    </product>
+    <product code="ny_r26_crackable">
+        <name>
+            Caixa Estoura-Garrafa 2026
+        </name>
+        <description></description>
     </product>
     <product code="nyc_c23_bag1">
         <name>
@@ -198641,9 +198719,15 @@ por 20 créditos e diamantes!
             xmas_c26_parkentrance desc
         </description>
     </product>
+    <product code="xmas_c26_parktoteb_bd">
+        <name>
+            Ecobag de Parque Temático (não transformável)
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            Ecobag de Parque Temático
+            Ecobag de Parque Temático (não transformável)
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -198753,6 +198837,36 @@ por 20 créditos e diamantes!
             xmas_c26_xmastreeballtoss desc
         </description>
     </product>
+    <product code="xmas_cl_c26_gigagiftbow_b">
+        <name>
+            Gigantic Gift Bow
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_gingerdress_b">
+        <name>
+            Gingerbread Dress
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_headband_bd">
+        <name>
+            Theme Park Headband
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_shortshag_bd">
+        <name>
+            Short Shag Haircut
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_xmashat_bd">
+        <name>
+            Festive Top Hat
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
             Biscoito de Natal Companheiro
@@ -198819,7 +198933,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_c26_winterprincesshair">
         <name>
-            xmas_cloth_c26_winterprincesshair name
+            Penteado de Princesa do Inverno
         </name>
         <description>
             xmas_cloth_c26_winterprincesshair desc
@@ -198835,7 +198949,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_r26_polarbearcub">
         <name>
-            xmas_cloth_r26_polarbearcub name
+            Filhote de Urso Polar
         </name>
         <description>
             xmas_cloth_r26_polarbearcub desc
@@ -198843,7 +198957,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_cloth_r26_reindeerscarf">
         <name>
-            xmas_cloth_r26_reindeerscarf name
+            Cachecol de Pelúcia de Rena
         </name>
         <description>
             xmas_cloth_r26_reindeerscarf desc
@@ -199547,6 +199661,12 @@ por 20 créditos e diamantes!
             xmas_r25_icepillow desc
         </description>
     </product>
+    <product code="xmas_r26_ferriswheel_bd">
+        <name>
+            Mini Ferris Wheel
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_ferriswheel">
         <name>
             xmas_r26_ferriswheel name
@@ -199555,9 +199675,21 @@ por 20 créditos e diamantes!
             xmas_r26_ferriswheel desc
         </description>
     </product>
+    <product code="xmas_r26_goround_bd">
+        <name>
+            Miniatura de Carrossel
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_r26_merryarcade_bd">
+        <name>
+            Fliperama Natalino
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_merryarcade">
         <name>
-            xmas_r26_merryarcade name
+            Fliperama Natalino
         </name>
         <description>
             xmas_r26_merryarcade desc
@@ -199565,7 +199697,7 @@ por 20 créditos e diamantes!
     </product>
     <product code="xmas_r26_minimerrygoround">
         <name>
-            xmas_r26_minimerrygoround name
+            Miniatura de Carrossel
         </name>
         <description>
             xmas_r26_minimerrygoround desc

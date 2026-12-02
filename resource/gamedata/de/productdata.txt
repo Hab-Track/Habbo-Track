@@ -50434,6 +50434,18 @@
         </name>
         <description></description>
     </product>
+    <product code="cl_c26_winternhair_bd">
+        <name>
+            Winter Princess Hair
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_c26_winterprincesshair_bd">
+        <name>
+            Winterprinzessinen-Frisur
+        </name>
+        <description></description>
+    </product>
     <product code="cl_cheerbearoutfit_bd">
         <name>
             Hurrabärchi-Outfit
@@ -50763,6 +50775,18 @@
     <product code="cl_r26_plushiewings_bd">
         <name>
             Vintage Cupid-Flügel
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_polarbearcub_bd">
+        <name>
+            Eisbärenjunges
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_reindeerscarf_bd">
+        <name>
+            Plüschrentier-Schal
         </name>
         <description></description>
     </product>
@@ -68169,6 +68193,54 @@ Kunstfertigkeit.
             clothing_r26_plushiewings desc
         </description>
     </product>
+    <product code="clothing_r26_popbottle1">
+        <name>
+            Pinke geköpfte Flasche
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle2">
+        <name>
+            Rote geköpfte Flasche
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle3">
+        <name>
+            Goldene geköpfte Flasche
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle4">
+        <name>
+            Dunkelblaue geköpfte Flasche
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle5">
+        <name>
+            Orangene geköpfte Flasche
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle6">
+        <name>
+            Himmelblaue geköpfte Flasche
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle7">
+        <name>
+            Blaugrüne geköpfte Flasche
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle8">
+        <name>
+            Lila geköpfte Flasche
+        </name>
+        <description></description>
+    </product>
     <product code="clothing_r26_popbottle">
         <name>
             clothing_r26_popbottle name
@@ -78571,7 +78643,7 @@ Kunstfertigkeit.
     </product>
     <product code="dec26_special2_internal">
         <name>
-            The Holiday Fair
+            Der Festtagsrummelplatz
         </name>
         <description></description>
     </product>
@@ -110169,7 +110241,7 @@ Kunstfertigkeit.
     </product>
     <product code="in_app_bundle_464">
         <name>
-            The Holiday Fair
+            Der Festtagsrummelplatz
         </name>
         <description></description>
     </product>
@@ -132083,7 +132155,7 @@ Kunstfertigkeit.
     </product>
     <product code="nft_h26_candycane">
         <name>
-            nft_h26_candycane name
+            Süsse Zuckerstange
         </name>
         <description>
             nft_h26_candycane desc
@@ -138072,6 +138144,12 @@ Kunstfertigkeit.
         <description>
             ny_r25_crackable desc
         </description>
+    </product>
+    <product code="ny_r26_crackable">
+        <name>
+            2026 Geköpfte Flaschen-Box
+        </name>
+        <description></description>
     </product>
     <product code="nyc_c23_bag1">
         <name>
@@ -197752,9 +197830,15 @@ Beinhaltet ein exklusives Badge!
             xmas_c26_parkentrance desc
         </description>
     </product>
+    <product code="xmas_c26_parktoteb_bd">
+        <name>
+            Vergnügungsparktasche (nicht aufbrechbar)
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            Vergnügungsparktasche
+            Vergnügungsparktasche (nicht aufbrechbar)
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -197864,6 +197948,36 @@ Beinhaltet ein exklusives Badge!
             xmas_c26_xmastreeballtoss desc
         </description>
     </product>
+    <product code="xmas_cl_c26_gigagiftbow_b">
+        <name>
+            Gigantic Gift Bow
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_gingerdress_b">
+        <name>
+            Gingerbread Dress
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_headband_bd">
+        <name>
+            Theme Park Headband
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_shortshag_bd">
+        <name>
+            Short Shag Haircut
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_xmashat_bd">
+        <name>
+            Festive Top Hat
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
             Lebkuchen-Begleiter
@@ -197930,7 +198044,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_c26_winterprincesshair">
         <name>
-            xmas_cloth_c26_winterprincesshair name
+            Winterprinzessinen-Frisur
         </name>
         <description>
             xmas_cloth_c26_winterprincesshair desc
@@ -197946,7 +198060,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_r26_polarbearcub">
         <name>
-            xmas_cloth_r26_polarbearcub name
+            Eisbärenjunges
         </name>
         <description>
             xmas_cloth_r26_polarbearcub desc
@@ -197954,7 +198068,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_cloth_r26_reindeerscarf">
         <name>
-            xmas_cloth_r26_reindeerscarf name
+            Plüschrentier-Schal
         </name>
         <description>
             xmas_cloth_r26_reindeerscarf desc
@@ -198666,6 +198780,12 @@ Beinhaltet ein exklusives Badge!
             xmas_r25_icepillow desc
         </description>
     </product>
+    <product code="xmas_r26_ferriswheel_bd">
+        <name>
+            Mini Ferris Wheel
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_ferriswheel">
         <name>
             xmas_r26_ferriswheel name
@@ -198674,9 +198794,21 @@ Beinhaltet ein exklusives Badge!
             xmas_r26_ferriswheel desc
         </description>
     </product>
+    <product code="xmas_r26_goround_bd">
+        <name>
+            Miniatur-Karussell
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_r26_merryarcade_bd">
+        <name>
+            Weihnachtliche Arkaden-Maschine
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_merryarcade">
         <name>
-            xmas_r26_merryarcade name
+            Weihnachtliche Arkaden-Maschine
         </name>
         <description>
             xmas_r26_merryarcade desc
@@ -198684,7 +198816,7 @@ Beinhaltet ein exklusives Badge!
     </product>
     <product code="xmas_r26_minimerrygoround">
         <name>
-            xmas_r26_minimerrygoround name
+            Miniatur-Karussell
         </name>
         <description>
             xmas_r26_minimerrygoround desc

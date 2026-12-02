@@ -50976,6 +50976,18 @@
         </name>
         <description></description>
     </product>
+    <product code="cl_c26_winternhair_bd">
+        <name>
+            Winter Princess Hair
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_c26_winterprincesshair_bd">
+        <name>
+            Pelo Princesa de Invierno
+        </name>
+        <description></description>
+    </product>
     <product code="cl_cheerbearoutfit_bd">
         <name>
             Traje Alegrosita de Osos Amorosos
@@ -51305,6 +51317,18 @@
     <product code="cl_r26_plushiewings_bd">
         <name>
             Alas de Cupido Retro
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_polarbearcub_bd">
+        <name>
+            Cachorro Oso Polar
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_reindeerscarf_bd">
+        <name>
+            Bufanda Peluche Reno
         </name>
         <description></description>
     </product>
@@ -68747,6 +68771,54 @@
         <description>
             clothing_r26_plushiewings desc
         </description>
+    </product>
+    <product code="clothing_r26_popbottle1">
+        <name>
+            Botella de Celebración Rosa
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle2">
+        <name>
+            Botella de Celebración Roja
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle3">
+        <name>
+            Botella de Celebración Oro
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle4">
+        <name>
+            Botella de Celebración Azul Oscuro
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle5">
+        <name>
+            Botella de Celebración Naranja
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle6">
+        <name>
+            Botella de Celebración Azul Cielo
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle7">
+        <name>
+            Botella de Celebración Turquesa
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle8">
+        <name>
+            Botella de Celebración Púrpura
+        </name>
+        <description></description>
     </product>
     <product code="clothing_r26_popbottle">
         <name>
@@ -132755,7 +132827,7 @@ Caja + Wired
     </product>
     <product code="nft_h26_candycane">
         <name>
-            nft_h26_candycane name
+            Bastón de Caramelo Dulce
         </name>
         <description>
             nft_h26_candycane desc
@@ -138736,6 +138808,12 @@ Caja + Wired
         <description>
             ny_r25_crackable desc
         </description>
+    </product>
+    <product code="ny_r26_crackable">
+        <name>
+            Caja Botella de Celebración 2026
+        </name>
+        <description></description>
     </product>
     <product code="nyc_c23_bag1">
         <name>
@@ -198653,9 +198731,15 @@ Caja + Wired
             xmas_c26_parkentrance desc
         </description>
     </product>
+    <product code="xmas_c26_parktoteb_bd">
+        <name>
+            Bolsa de Tela Parque Temático (no craqueable)
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            Bolsa de Tela Parque Temático
+            Bolsa de Tela Parque Temático (no craqueable)
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -198765,6 +198849,36 @@ Caja + Wired
             xmas_c26_xmastreeballtoss desc
         </description>
     </product>
+    <product code="xmas_cl_c26_gigagiftbow_b">
+        <name>
+            Gigantic Gift Bow
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_gingerdress_b">
+        <name>
+            Gingerbread Dress
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_headband_bd">
+        <name>
+            Theme Park Headband
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_shortshag_bd">
+        <name>
+            Short Shag Haircut
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_xmashat_bd">
+        <name>
+            Festive Top Hat
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
             Hombre de Jengibre de Compañía
@@ -198831,7 +198945,7 @@ Caja + Wired
     </product>
     <product code="xmas_cloth_c26_winterprincesshair">
         <name>
-            xmas_cloth_c26_winterprincesshair name
+            Pelo Princesa de Invierno
         </name>
         <description>
             xmas_cloth_c26_winterprincesshair desc
@@ -198847,7 +198961,7 @@ Caja + Wired
     </product>
     <product code="xmas_cloth_r26_polarbearcub">
         <name>
-            xmas_cloth_r26_polarbearcub name
+            Cachorro Oso Polar
         </name>
         <description>
             xmas_cloth_r26_polarbearcub desc
@@ -198855,7 +198969,7 @@ Caja + Wired
     </product>
     <product code="xmas_cloth_r26_reindeerscarf">
         <name>
-            xmas_cloth_r26_reindeerscarf name
+            Bufanda Peluche Reno
         </name>
         <description>
             xmas_cloth_r26_reindeerscarf desc
@@ -199571,6 +199685,12 @@ Caja + Wired
             xmas_r25_icepillow desc
         </description>
     </product>
+    <product code="xmas_r26_ferriswheel_bd">
+        <name>
+            Mini Ferris Wheel
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_ferriswheel">
         <name>
             xmas_r26_ferriswheel name
@@ -199579,9 +199699,21 @@ Caja + Wired
             xmas_r26_ferriswheel desc
         </description>
     </product>
+    <product code="xmas_r26_goround_bd">
+        <name>
+            Mini Carrusel Navideño
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_r26_merryarcade_bd">
+        <name>
+            Máquina Arcade Navideña
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_merryarcade">
         <name>
-            xmas_r26_merryarcade name
+            Máquina Arcade Navideña
         </name>
         <description>
             xmas_r26_merryarcade desc
@@ -199589,7 +199721,7 @@ Caja + Wired
     </product>
     <product code="xmas_r26_minimerrygoround">
         <name>
-            xmas_r26_minimerrygoround name
+            Mini Carrusel Navideño
         </name>
         <description>
             xmas_r26_minimerrygoround desc

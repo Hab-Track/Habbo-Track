@@ -52229,6 +52229,18 @@
         </name>
         <description></description>
     </product>
+    <product code="cl_c26_winternhair_bd">
+        <name>
+            Winter Princess Hair
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_c26_winterprincesshair_bd">
+        <name>
+            Talviprinsessan hiukset
+        </name>
+        <description></description>
+    </product>
     <product code="cl_cheerbearoutfit_bd">
         <name>
             Ilonallen asu
@@ -52558,6 +52570,18 @@
     <product code="cl_r26_plushiewings_bd">
         <name>
             Perinteiset enkelin siivet
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_polarbearcub_bd">
+        <name>
+            Jääkarhunpentu
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_reindeerscarf_bd">
+        <name>
+            Pehmoinen porohuivi
         </name>
         <description></description>
     </product>
@@ -69960,6 +69984,54 @@
         <description>
             clothing_r26_plushiewings desc
         </description>
+    </product>
+    <product code="clothing_r26_popbottle1">
+        <name>
+            Pinkki poksahtava pullo
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle2">
+        <name>
+            Punainen poksahtava pullo
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle3">
+        <name>
+            Kultainen poksahtava pullo
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle4">
+        <name>
+            Tummansininen poksahtava pullo
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle5">
+        <name>
+            Oranssi poksahtava pullo
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle6">
+        <name>
+            Taivaansininen poksahtava pullo
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle7">
+        <name>
+            Sinivihreä poksahtava pullo
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle8">
+        <name>
+            Violetti poksahtava pullo
+        </name>
+        <description></description>
     </product>
     <product code="clothing_r26_popbottle">
         <name>
@@ -139531,6 +139603,12 @@ Minkä niistä saat omaksesi?
             ny_r25_crackable desc
         </description>
     </product>
+    <product code="ny_r26_crackable">
+        <name>
+            2026 Poksahtava pullolaatikko
+        </name>
+        <description></description>
+    </product>
     <product code="nyc_c23_bag1">
         <name>
             Päivisin ostoksilla
@@ -199413,9 +199491,15 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
             xmas_c26_parkentrance desc
         </description>
     </product>
+    <product code="xmas_c26_parktoteb_bd">
+        <name>
+            Huvipuistokassi (rikkoontumaton)
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            Huvipuistokassi
+            Huvipuistokassi (rikkoontumaton)
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -199525,6 +199609,36 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
             xmas_c26_xmastreeballtoss desc
         </description>
     </product>
+    <product code="xmas_cl_c26_gigagiftbow_b">
+        <name>
+            Gigantic Gift Bow
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_gingerdress_b">
+        <name>
+            Gingerbread Dress
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_headband_bd">
+        <name>
+            Theme Park Headband
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_shortshag_bd">
+        <name>
+            Short Shag Haircut
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_xmashat_bd">
+        <name>
+            Festive Top Hat
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
             Piparkakkukumppani
@@ -199591,7 +199705,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="xmas_cloth_c26_winterprincesshair">
         <name>
-            xmas_cloth_c26_winterprincesshair name
+            Talviprinsessan hiukset
         </name>
         <description>
             xmas_cloth_c26_winterprincesshair desc
@@ -199607,7 +199721,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="xmas_cloth_r26_polarbearcub">
         <name>
-            xmas_cloth_r26_polarbearcub name
+            Jääkarhunpentu
         </name>
         <description>
             xmas_cloth_r26_polarbearcub desc
@@ -199615,7 +199729,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="xmas_cloth_r26_reindeerscarf">
         <name>
-            xmas_cloth_r26_reindeerscarf name
+            Pehmoinen porohuivi
         </name>
         <description>
             xmas_cloth_r26_reindeerscarf desc
@@ -200319,6 +200433,12 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
             xmas_r25_icepillow desc
         </description>
     </product>
+    <product code="xmas_r26_ferriswheel_bd">
+        <name>
+            Mini Ferris Wheel
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_ferriswheel">
         <name>
             xmas_r26_ferriswheel name
@@ -200327,9 +200447,21 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
             xmas_r26_ferriswheel desc
         </description>
     </product>
+    <product code="xmas_r26_goround_bd">
+        <name>
+            Miniatyyri joulukaruselli
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_r26_merryarcade_bd">
+        <name>
+            Jouluinen peliautomaatti
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_merryarcade">
         <name>
-            xmas_r26_merryarcade name
+            Jouluinen peliautomaatti
         </name>
         <description>
             xmas_r26_merryarcade desc
@@ -200337,7 +200469,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="xmas_r26_minimerrygoround">
         <name>
-            xmas_r26_minimerrygoround name
+            Miniatyyri joulukaruselli
         </name>
         <description>
             xmas_r26_minimerrygoround desc

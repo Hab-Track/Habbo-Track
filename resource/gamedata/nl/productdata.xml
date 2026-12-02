@@ -49878,6 +49878,18 @@
         </name>
         <description></description>
     </product>
+    <product code="cl_c26_winternhair_bd">
+        <name>
+            Winter Princess Hair
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_c26_winterprincesshair_bd">
+        <name>
+            Winterprinsessen Haar
+        </name>
+        <description></description>
+    </product>
     <product code="cl_cheerbearoutfit_bd">
         <name>
             Lachbeer Outfit
@@ -50207,6 +50219,18 @@
     <product code="cl_r26_plushiewings_bd">
         <name>
             Vintage Cupido Vleugels
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_polarbearcub_bd">
+        <name>
+            Ijsbeerwelp
+        </name>
+        <description></description>
+    </product>
+    <product code="cl_r26_reindeerscarf_bd">
+        <name>
+            Knuffelige Rendiersjaal
         </name>
         <description></description>
     </product>
@@ -67623,6 +67647,54 @@
         <description>
             clothing_r26_plushiewings desc
         </description>
+    </product>
+    <product code="clothing_r26_popbottle1">
+        <name>
+            Roze Knallende Fles
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle2">
+        <name>
+            Rode Knallende Fles
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle3">
+        <name>
+            Gouden Knallende Fles
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle4">
+        <name>
+            Donker Blauwe Knallende Fles
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle5">
+        <name>
+            Oranje Knallende Fles
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle6">
+        <name>
+            Hemelsblauwe Knallende Fles
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle7">
+        <name>
+            Turquoise Knallende Fles
+        </name>
+        <description></description>
+    </product>
+    <product code="clothing_r26_popbottle8">
+        <name>
+            Paarse Knallende Fles
+        </name>
+        <description></description>
     </product>
     <product code="clothing_r26_popbottle">
         <name>
@@ -132940,7 +133012,7 @@
     </product>
     <product code="nft_h26_candycane">
         <name>
-            nft_h26_candycane name
+            Zuurstok
         </name>
         <description>
             nft_h26_candycane desc
@@ -138933,6 +139005,12 @@
         <description>
             ny_r25_crackable desc
         </description>
+    </product>
+    <product code="ny_r26_crackable">
+        <name>
+            2026 Knallende Flessendoos
+        </name>
+        <description></description>
     </product>
     <product code="nyc_c23_bag1">
         <name>
@@ -198816,9 +198894,15 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
             xmas_c26_parkentrance desc
         </description>
     </product>
+    <product code="xmas_c26_parktoteb_bd">
+        <name>
+            Attractiepark Draagtas (niet crackable)
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_c26_parktoteb">
         <name>
-            Attractiepark Draagtas
+            Attractiepark Draagtas (niet crackable)
         </name>
         <description>
             xmas_c26_parktoteb desc
@@ -198928,6 +199012,36 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
             xmas_c26_xmastreeballtoss desc
         </description>
     </product>
+    <product code="xmas_cl_c26_gigagiftbow_b">
+        <name>
+            Gigantic Gift Bow
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_gingerdress_b">
+        <name>
+            Gingerbread Dress
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_headband_bd">
+        <name>
+            Theme Park Headband
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_shortshag_bd">
+        <name>
+            Short Shag Haircut
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_cl_c26_xmashat_bd">
+        <name>
+            Festive Top Hat
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_cloth_c26_friendlygingerbread">
         <name>
             Peperkoek Vriendje
@@ -198994,7 +199108,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_c26_winterprincesshair">
         <name>
-            xmas_cloth_c26_winterprincesshair name
+            Winterprinsessen Haar
         </name>
         <description>
             xmas_cloth_c26_winterprincesshair desc
@@ -199010,7 +199124,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_r26_polarbearcub">
         <name>
-            xmas_cloth_r26_polarbearcub name
+            Ijsbeerwelp
         </name>
         <description>
             xmas_cloth_r26_polarbearcub desc
@@ -199018,7 +199132,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_cloth_r26_reindeerscarf">
         <name>
-            xmas_cloth_r26_reindeerscarf name
+            Knuffelige Rendiersjaal
         </name>
         <description>
             xmas_cloth_r26_reindeerscarf desc
@@ -199722,6 +199836,12 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
             xmas_r25_icepillow desc
         </description>
     </product>
+    <product code="xmas_r26_ferriswheel_bd">
+        <name>
+            Mini Ferris Wheel
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_ferriswheel">
         <name>
             xmas_r26_ferriswheel name
@@ -199730,9 +199850,21 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
             xmas_r26_ferriswheel desc
         </description>
     </product>
+    <product code="xmas_r26_goround_bd">
+        <name>
+            Miniatuur Draaimolen
+        </name>
+        <description></description>
+    </product>
+    <product code="xmas_r26_merryarcade_bd">
+        <name>
+            Winterse Arcade Machine
+        </name>
+        <description></description>
+    </product>
     <product code="xmas_r26_merryarcade">
         <name>
-            xmas_r26_merryarcade name
+            Winterse Arcade Machine
         </name>
         <description>
             xmas_r26_merryarcade desc
@@ -199740,7 +199872,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="xmas_r26_minimerrygoround">
         <name>
-            xmas_r26_minimerrygoround name
+            Miniatuur Draaimolen
         </name>
         <description>
             xmas_r26_minimerrygoround desc

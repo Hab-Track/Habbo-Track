@@ -32612,6 +32612,16 @@
         "description": ""
       },
       {
+        "code": "cl_c26_winternhair_bd",
+        "name": "Winter Princess Hair",
+        "description": ""
+      },
+      {
+        "code": "cl_c26_winterprincesshair_bd",
+        "name": "Winterprinzessinen-Frisur",
+        "description": ""
+      },
+      {
         "code": "cl_cheerbearoutfit_bd",
         "name": "Hurrabärchi-Outfit",
         "description": ""
@@ -32884,6 +32894,16 @@
       {
         "code": "cl_r26_plushiewings_bd",
         "name": "Vintage Cupid-Flügel",
+        "description": ""
+      },
+      {
+        "code": "cl_r26_polarbearcub_bd",
+        "name": "Eisbärenjunges",
+        "description": ""
+      },
+      {
+        "code": "cl_r26_reindeerscarf_bd",
+        "name": "Plüschrentier-Schal",
         "description": ""
       },
       {
@@ -44107,6 +44127,46 @@
         "description": "clothing_r26_plushiewings desc"
       },
       {
+        "code": "clothing_r26_popbottle1",
+        "name": "Pinke geköpfte Flasche",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle2",
+        "name": "Rote geköpfte Flasche",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle3",
+        "name": "Goldene geköpfte Flasche",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle4",
+        "name": "Dunkelblaue geköpfte Flasche",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle5",
+        "name": "Orangene geköpfte Flasche",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle6",
+        "name": "Himmelblaue geköpfte Flasche",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle7",
+        "name": "Blaugrüne geköpfte Flasche",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle8",
+        "name": "Lila geköpfte Flasche",
+        "description": ""
+      },
+      {
         "code": "clothing_r26_popbottle",
         "name": "clothing_r26_popbottle name",
         "description": "clothing_r26_popbottle desc"
@@ -50798,7 +50858,7 @@
       },
       {
         "code": "dec26_special2_internal",
-        "name": "The Holiday Fair",
+        "name": "Der Festtagsrummelplatz",
         "description": ""
       },
       {
@@ -71223,7 +71283,7 @@
       },
       {
         "code": "in_app_bundle_464",
-        "name": "The Holiday Fair",
+        "name": "Der Festtagsrummelplatz",
         "description": ""
       },
       {
@@ -85288,7 +85348,7 @@
       },
       {
         "code": "nft_h26_candycane",
-        "name": "nft_h26_candycane name",
+        "name": "Süsse Zuckerstange",
         "description": "nft_h26_candycane desc"
       },
       {
@@ -89095,6 +89155,11 @@
         "code": "ny_r25_crackable",
         "name": "Schärpenbox 2026",
         "description": "ny_r25_crackable desc"
+      },
+      {
+        "code": "ny_r26_crackable",
+        "name": "2026 Geköpfte Flaschen-Box",
+        "description": ""
       },
       {
         "code": "nyc_c23_bag1",
@@ -127742,8 +127807,13 @@
         "description": "xmas_c26_parkentrance desc"
       },
       {
+        "code": "xmas_c26_parktoteb_bd",
+        "name": "Vergnügungsparktasche (nicht aufbrechbar)",
+        "description": ""
+      },
+      {
         "code": "xmas_c26_parktoteb",
-        "name": "Vergnügungsparktasche",
+        "name": "Vergnügungsparktasche (nicht aufbrechbar)",
         "description": "xmas_c26_parktoteb desc"
       },
       {
@@ -127812,6 +127882,31 @@
         "description": "xmas_c26_xmastreeballtoss desc"
       },
       {
+        "code": "xmas_cl_c26_gigagiftbow_b",
+        "name": "Gigantic Gift Bow",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_gingerdress_b",
+        "name": "Gingerbread Dress",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_headband_bd",
+        "name": "Theme Park Headband",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_shortshag_bd",
+        "name": "Short Shag Haircut",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_xmashat_bd",
+        "name": "Festive Top Hat",
+        "description": ""
+      },
+      {
         "code": "xmas_cloth_c26_friendlygingerbread",
         "name": "Lebkuchen-Begleiter",
         "description": "xmas_cloth_c26_friendlygingerbread desc"
@@ -127853,7 +127948,7 @@
       },
       {
         "code": "xmas_cloth_c26_winterprincesshair",
-        "name": "xmas_cloth_c26_winterprincesshair name",
+        "name": "Winterprinzessinen-Frisur",
         "description": "xmas_cloth_c26_winterprincesshair desc"
       },
       {
@@ -127863,12 +127958,12 @@
       },
       {
         "code": "xmas_cloth_r26_polarbearcub",
-        "name": "xmas_cloth_r26_polarbearcub name",
+        "name": "Eisbärenjunges",
         "description": "xmas_cloth_r26_polarbearcub desc"
       },
       {
         "code": "xmas_cloth_r26_reindeerscarf",
-        "name": "xmas_cloth_r26_reindeerscarf name",
+        "name": "Plüschrentier-Schal",
         "description": "xmas_cloth_r26_reindeerscarf desc"
       },
       {
@@ -128372,18 +128467,33 @@
         "description": "xmas_r25_icepillow desc"
       },
       {
+        "code": "xmas_r26_ferriswheel_bd",
+        "name": "Mini Ferris Wheel",
+        "description": ""
+      },
+      {
         "code": "xmas_r26_ferriswheel",
         "name": "xmas_r26_ferriswheel name",
         "description": "xmas_r26_ferriswheel desc"
       },
       {
+        "code": "xmas_r26_goround_bd",
+        "name": "Miniatur-Karussell",
+        "description": ""
+      },
+      {
+        "code": "xmas_r26_merryarcade_bd",
+        "name": "Weihnachtliche Arkaden-Maschine",
+        "description": ""
+      },
+      {
         "code": "xmas_r26_merryarcade",
-        "name": "xmas_r26_merryarcade name",
+        "name": "Weihnachtliche Arkaden-Maschine",
         "description": "xmas_r26_merryarcade desc"
       },
       {
         "code": "xmas_r26_minimerrygoround",
-        "name": "xmas_r26_minimerrygoround name",
+        "name": "Miniatur-Karussell",
         "description": "xmas_r26_minimerrygoround desc"
       },
       {

@@ -32517,6 +32517,16 @@
         "description": ""
       },
       {
+        "code": "cl_c26_winternhair_bd",
+        "name": "Winter Princess Hair",
+        "description": ""
+      },
+      {
+        "code": "cl_c26_winterprincesshair_bd",
+        "name": "Chevelure Princesse hiver",
+        "description": ""
+      },
+      {
         "code": "cl_cheerbearoutfit_bd",
         "name": "Tenue de l'Ours Cheer",
         "description": ""
@@ -32789,6 +32799,16 @@
       {
         "code": "cl_r26_plushiewings_bd",
         "name": "Ailes de Cupidon vintage",
+        "description": ""
+      },
+      {
+        "code": "cl_r26_polarbearcub_bd",
+        "name": "Ourson polaire",
+        "description": ""
+      },
+      {
+        "code": "cl_r26_reindeerscarf_bd",
+        "name": "Écharpe peluche Renne",
         "description": ""
       },
       {
@@ -44005,6 +44025,46 @@
         "code": "clothing_r26_plushiewings",
         "name": "Ailes de Cupidon vintage",
         "description": "clothing_r26_plushiewings desc"
+      },
+      {
+        "code": "clothing_r26_popbottle1",
+        "name": "Bouteilles pétillantes rose",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle2",
+        "name": "Bouteilles pétillantes rouge",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle3",
+        "name": "Bouteilles pétillantes or",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle4",
+        "name": "Bouteilles pétillantes bleu foncé",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle5",
+        "name": "Bouteilles pétillantes orange",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle6",
+        "name": "Bouteilles pétillantes bleu ciel",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle7",
+        "name": "Bouteilles pétillantes bleu sarcelle",
+        "description": ""
+      },
+      {
+        "code": "clothing_r26_popbottle8",
+        "name": "Bouteilles pétillantes mauve",
+        "description": ""
       },
       {
         "code": "clothing_r26_popbottle",
@@ -84358,7 +84418,7 @@
       },
       {
         "code": "nft_h26_candycane",
-        "name": "nft_h26_candycane name",
+        "name": "Sucre d'orge sucré",
         "description": "nft_h26_candycane desc"
       },
       {
@@ -88160,6 +88220,11 @@
         "code": "ny_r25_crackable",
         "name": "Boîte à écharpe 2026",
         "description": "ny_r25_crackable desc"
+      },
+      {
+        "code": "ny_r26_crackable",
+        "name": "Boîte bouteilles pétillantes 2026",
+        "description": ""
       },
       {
         "code": "nyc_c23_bag1",
@@ -126712,8 +126777,13 @@
         "description": "xmas_c26_parkentrance desc"
       },
       {
+        "code": "xmas_c26_parktoteb_bd",
+        "name": "Sac fourre-tout Parc thématique (non crackable)",
+        "description": ""
+      },
+      {
         "code": "xmas_c26_parktoteb",
-        "name": "Sac fourre-tout Parc thématique",
+        "name": "Sac fourre-tout Parc thématique (non crackable)",
         "description": "xmas_c26_parktoteb desc"
       },
       {
@@ -126782,6 +126852,31 @@
         "description": "xmas_c26_xmastreeballtoss desc"
       },
       {
+        "code": "xmas_cl_c26_gigagiftbow_b",
+        "name": "Gigantic Gift Bow",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_gingerdress_b",
+        "name": "Gingerbread Dress",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_headband_bd",
+        "name": "Theme Park Headband",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_shortshag_bd",
+        "name": "Short Shag Haircut",
+        "description": ""
+      },
+      {
+        "code": "xmas_cl_c26_xmashat_bd",
+        "name": "Festive Top Hat",
+        "description": ""
+      },
+      {
         "code": "xmas_cloth_c26_friendlygingerbread",
         "name": "Compagnon Pain d'épices",
         "description": "xmas_cloth_c26_friendlygingerbread desc"
@@ -126823,7 +126918,7 @@
       },
       {
         "code": "xmas_cloth_c26_winterprincesshair",
-        "name": "xmas_cloth_c26_winterprincesshair name",
+        "name": "Chevelure Princesse hiver",
         "description": "xmas_cloth_c26_winterprincesshair desc"
       },
       {
@@ -126833,12 +126928,12 @@
       },
       {
         "code": "xmas_cloth_r26_polarbearcub",
-        "name": "xmas_cloth_r26_polarbearcub name",
+        "name": "Ourson polaire",
         "description": "xmas_cloth_r26_polarbearcub desc"
       },
       {
         "code": "xmas_cloth_r26_reindeerscarf",
-        "name": "xmas_cloth_r26_reindeerscarf name",
+        "name": "Écharpe peluche Renne",
         "description": "xmas_cloth_r26_reindeerscarf desc"
       },
       {
@@ -127337,18 +127432,33 @@
         "description": "xmas_r25_icepillow desc"
       },
       {
+        "code": "xmas_r26_ferriswheel_bd",
+        "name": "Mini Ferris Wheel",
+        "description": ""
+      },
+      {
         "code": "xmas_r26_ferriswheel",
         "name": "xmas_r26_ferriswheel name",
         "description": "xmas_r26_ferriswheel desc"
       },
       {
+        "code": "xmas_r26_goround_bd",
+        "name": "Mini manège",
+        "description": ""
+      },
+      {
+        "code": "xmas_r26_merryarcade_bd",
+        "name": "Mini machine arcade",
+        "description": ""
+      },
+      {
         "code": "xmas_r26_merryarcade",
-        "name": "xmas_r26_merryarcade name",
+        "name": "Mini machine arcade",
         "description": "xmas_r26_merryarcade desc"
       },
       {
         "code": "xmas_r26_minimerrygoround",
-        "name": "xmas_r26_minimerrygoround name",
+        "name": "Mini manège",
         "description": "xmas_r26_minimerrygoround desc"
       },
       {
