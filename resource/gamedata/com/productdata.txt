@@ -142944,7 +142944,7 @@
     </product>
     <product code="nft_h26_candycane">
         <name>
-            Sweet Candy Cane
+            $product_nft_h26_candycane name$
         </name>
         <description>
             nft_h26_candycane desc
@@ -167321,6 +167321,12 @@
         <description></description>
     </product>
     <product code="rm_dbl_tto295">
+        <name>
+            50 per cent Off 220 Credits
+        </name>
+        <description></description>
+    </product>
+    <product code="rm_dbl_tto296">
         <name>
             50 per cent Off 220 Credits
         </name>
