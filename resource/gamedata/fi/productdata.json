@@ -3252,6 +3252,11 @@
         "description": "CF_250_goldenh desc"
       },
       {
+        "code": "CF_250_gradedcard",
+        "name": "CF_250_gradedcard name",
+        "description": "CF_250_gradedcard desc"
+      },
+      {
         "code": "CF_250_helix",
         "name": "Kultainen kierresimpukka",
         "description": "CF_250_helix desc"
@@ -3347,6 +3352,11 @@
         "description": "CF_350_goldenwall desc"
       },
       {
+        "code": "CF_350_gun",
+        "name": "CF_350_gun name",
+        "description": "CF_350_gun desc"
+      },
+      {
         "code": "CF_350_jadefish",
         "name": "Väsynyt karppi 350 kolikon arvoinen",
         "description": "CF_350_jadefish desc"
@@ -3410,6 +3420,11 @@
         "code": "CF_500_goodboy",
         "name": "Kultapoika",
         "description": "CF_500_goodboy desc"
+      },
+      {
+        "code": "CF_500_grandfatherclock",
+        "name": "CF_500_grandfatherclock name",
+        "description": "CF_500_grandfatherclock desc"
       },
       {
         "code": "CF_500_jewelledsnake",
@@ -3505,6 +3520,11 @@
         "code": "CF_750_hphone",
         "name": "Kultainen H-phone",
         "description": "CF_750_hphone desc"
+      },
+      {
+        "code": "CF_750_liquidgold",
+        "name": "CF_750_liquidgold name",
+        "description": "CF_750_liquidgold desc"
       },
       {
         "code": "CF_750_minihabberge",
@@ -39397,6 +39417,16 @@
         "description": "clothing_nft26_zigzagmustache desc"
       },
       {
+        "code": "clothing_nft27_geometricglasses",
+        "name": "clothing_nft27_geometricglasses name",
+        "description": "clothing_nft27_geometricglasses desc"
+      },
+      {
+        "code": "clothing_nft27_nordicbun",
+        "name": "clothing_nft27_nordicbun name",
+        "description": "clothing_nft27_nordicbun desc"
+      },
+      {
         "code": "clothing_nft27_nynecklace",
         "name": "clothing_nft27_nynecklace name",
         "description": "clothing_nft27_nynecklace desc"
@@ -71162,6 +71192,246 @@
         "description": "hygge_c25_window2 desc"
       },
       {
+        "code": "hygge_c27_armchair",
+        "name": "hygge_c27_armchair name",
+        "description": "hygge_c27_armchair desc"
+      },
+      {
+        "code": "hygge_c27_assemblyzone",
+        "name": "hygge_c27_assemblyzone name",
+        "description": "hygge_c27_assemblyzone desc"
+      },
+      {
+        "code": "hygge_c27_barstool",
+        "name": "hygge_c27_barstool name",
+        "description": "hygge_c27_barstool desc"
+      },
+      {
+        "code": "hygge_c27_blanket",
+        "name": "hygge_c27_blanket name",
+        "description": "hygge_c27_blanket desc"
+      },
+      {
+        "code": "hygge_c27_branchdecor",
+        "name": "hygge_c27_branchdecor name",
+        "description": "hygge_c27_branchdecor desc"
+      },
+      {
+        "code": "hygge_c27_carpet",
+        "name": "hygge_c27_carpet name",
+        "description": "hygge_c27_carpet desc"
+      },
+      {
+        "code": "hygge_c27_coatrack",
+        "name": "hygge_c27_coatrack name",
+        "description": "hygge_c27_coatrack desc"
+      },
+      {
+        "code": "hygge_c27_curtain",
+        "name": "hygge_c27_curtain name",
+        "description": "hygge_c27_curtain desc"
+      },
+      {
+        "code": "hygge_c27_diningtable",
+        "name": "hygge_c27_diningtable name",
+        "description": "hygge_c27_diningtable desc"
+      },
+      {
+        "code": "hygge_c27_divider",
+        "name": "hygge_c27_divider name",
+        "description": "hygge_c27_divider desc"
+      },
+      {
+        "code": "hygge_c27_fabric",
+        "name": "hygge_c27_fabric name",
+        "description": "hygge_c27_fabric desc"
+      },
+      {
+        "code": "hygge_c27_floor1",
+        "name": "hygge_c27_floor1 name",
+        "description": "hygge_c27_floor1 desc"
+      },
+      {
+        "code": "hygge_c27_hangingchair",
+        "name": "hygge_c27_hangingchair name",
+        "description": "hygge_c27_hangingchair desc"
+      },
+      {
+        "code": "hygge_c27_horizontalshelf",
+        "name": "hygge_c27_horizontalshelf name",
+        "description": "hygge_c27_horizontalshelf desc"
+      },
+      {
+        "code": "hygge_c27_instructions",
+        "name": "hygge_c27_instructions name",
+        "description": "hygge_c27_instructions desc"
+      },
+      {
+        "code": "hygge_c27_lamp",
+        "name": "hygge_c27_lamp name",
+        "description": "hygge_c27_lamp desc"
+      },
+      {
+        "code": "hygge_c27_package",
+        "name": "hygge_c27_package name",
+        "description": "hygge_c27_package desc"
+      },
+      {
+        "code": "hygge_c27_pillow",
+        "name": "hygge_c27_pillow name",
+        "description": "hygge_c27_pillow desc"
+      },
+      {
+        "code": "hygge_c27_print",
+        "name": "hygge_c27_print name",
+        "description": "hygge_c27_print desc"
+      },
+      {
+        "code": "hygge_c27_sauna",
+        "name": "hygge_c27_sauna name",
+        "description": "hygge_c27_sauna desc"
+      },
+      {
+        "code": "hygge_c27_saunabasin",
+        "name": "hygge_c27_saunabasin name",
+        "description": "hygge_c27_saunabasin desc"
+      },
+      {
+        "code": "hygge_c27_saunaseat2",
+        "name": "hygge_c27_saunaseat2 name",
+        "description": "hygge_c27_saunaseat2 desc"
+      },
+      {
+        "code": "hygge_c27_saunaseat",
+        "name": "hygge_c27_saunaseat name",
+        "description": "hygge_c27_saunaseat desc"
+      },
+      {
+        "code": "hygge_c27_saunastool",
+        "name": "hygge_c27_saunastool name",
+        "description": "hygge_c27_saunastool desc"
+      },
+      {
+        "code": "hygge_c27_saunastove",
+        "name": "hygge_c27_saunastove name",
+        "description": "hygge_c27_saunastove desc"
+      },
+      {
+        "code": "hygge_c27_shoppingbag",
+        "name": "hygge_c27_shoppingbag name",
+        "description": "hygge_c27_shoppingbag desc"
+      },
+      {
+        "code": "hygge_c27_sofa",
+        "name": "hygge_c27_sofa name",
+        "description": "hygge_c27_sofa desc"
+      },
+      {
+        "code": "hygge_c27_stool",
+        "name": "hygge_c27_stool name",
+        "description": "hygge_c27_stool desc"
+      },
+      {
+        "code": "hygge_c27_storagebox",
+        "name": "hygge_c27_storagebox name",
+        "description": "hygge_c27_storagebox desc"
+      },
+      {
+        "code": "hygge_c27_vase",
+        "name": "hygge_c27_vase name",
+        "description": "hygge_c27_vase desc"
+      },
+      {
+        "code": "hygge_c27_verticalshelf",
+        "name": "hygge_c27_verticalshelf name",
+        "description": "hygge_c27_verticalshelf desc"
+      },
+      {
+        "code": "hygge_c27_wall1",
+        "name": "hygge_c27_wall1 name",
+        "description": "hygge_c27_wall1 desc"
+      },
+      {
+        "code": "hygge_c27_wall2",
+        "name": "hygge_c27_wall2 name",
+        "description": "hygge_c27_wall2 desc"
+      },
+      {
+        "code": "hygge_c27_wallpaper1",
+        "name": "hygge_c27_wallpaper1 name",
+        "description": "hygge_c27_wallpaper1 desc"
+      },
+      {
+        "code": "hygge_c27_wallpaper2",
+        "name": "hygge_c27_wallpaper2 name",
+        "description": "hygge_c27_wallpaper2 desc"
+      },
+      {
+        "code": "hygge_c27_wallshelf",
+        "name": "hygge_c27_wallshelf name",
+        "description": "hygge_c27_wallshelf desc"
+      },
+      {
+        "code": "hygge_c27_window1",
+        "name": "hygge_c27_window1 name",
+        "description": "hygge_c27_window1 desc"
+      },
+      {
+        "code": "hygge_c27_window2",
+        "name": "hygge_c27_window2 name",
+        "description": "hygge_c27_window2 desc"
+      },
+      {
+        "code": "hygge_c27_woodduck",
+        "name": "hygge_c27_woodduck name",
+        "description": "hygge_c27_woodduck desc"
+      },
+      {
+        "code": "hygge_cloth_c27_boxhead",
+        "name": "hygge_cloth_c27_boxhead name",
+        "description": "hygge_cloth_c27_boxhead desc"
+      },
+      {
+        "code": "hygge_cloth_c27_boxkitty",
+        "name": "hygge_cloth_c27_boxkitty name",
+        "description": "hygge_cloth_c27_boxkitty desc"
+      },
+      {
+        "code": "hygge_cloth_c27_knitearflapcap",
+        "name": "hygge_cloth_c27_knitearflapcap name",
+        "description": "hygge_cloth_c27_knitearflapcap desc"
+      },
+      {
+        "code": "hygge_cloth_c27_knithoodie",
+        "name": "hygge_cloth_c27_knithoodie name",
+        "description": "hygge_cloth_c27_knithoodie desc"
+      },
+      {
+        "code": "hygge_cloth_c27_saunahat",
+        "name": "hygge_cloth_c27_saunahat name",
+        "description": "hygge_cloth_c27_saunahat desc"
+      },
+      {
+        "code": "hygge_cloth_c27_woodearrings",
+        "name": "hygge_cloth_c27_woodearrings name",
+        "description": "hygge_cloth_c27_woodearrings desc"
+      },
+      {
+        "code": "hygge_cloth_c27_woodnecklace",
+        "name": "hygge_cloth_c27_woodnecklace name",
+        "description": "hygge_cloth_c27_woodnecklace desc"
+      },
+      {
+        "code": "hygge_cloth_r27_designerfrock",
+        "name": "hygge_cloth_r27_designerfrock name",
+        "description": "hygge_cloth_r27_designerfrock desc"
+      },
+      {
+        "code": "hygge_cloth_r27_patternumbrella",
+        "name": "hygge_cloth_r27_patternumbrella name",
+        "description": "hygge_cloth_r27_patternumbrella desc"
+      },
+      {
         "code": "hygge_r18_fox_bd",
         "name": "Torkkuva kettu",
         "description": ""
@@ -71180,6 +71450,16 @@
         "code": "hygge_r25_toastcat",
         "name": "Paahtiskisu",
         "description": "hygge_r25_toastcat desc"
+      },
+      {
+        "code": "hygge_r27_animalplush",
+        "name": "hygge_r27_animalplush name",
+        "description": "hygge_r27_animalplush desc"
+      },
+      {
+        "code": "hygge_r27_lapphund",
+        "name": "hygge_r27_lapphund name",
+        "description": "hygge_r27_lapphund desc"
       },
       {
         "code": "icecream_c21_bartable",
@@ -86825,6 +87105,51 @@
         "code": "nft_h26_xmastree_trippy",
         "name": "Spykedeelinen joulukuusi",
         "description": "nft_h26_xmastree_trippy desc"
+      },
+      {
+        "code": "nft_h27_animalsculpture",
+        "name": "nft_h27_animalsculpture name",
+        "description": "nft_h27_animalsculpture desc"
+      },
+      {
+        "code": "nft_h27_designchair_bronze",
+        "name": "nft_h27_designchair_bronze name",
+        "description": "nft_h27_designchair_bronze desc"
+      },
+      {
+        "code": "nft_h27_designchair_gold",
+        "name": "nft_h27_designchair_gold name",
+        "description": "nft_h27_designchair_gold desc"
+      },
+      {
+        "code": "nft_h27_designchair_silver",
+        "name": "nft_h27_designchair_silver name",
+        "description": "nft_h27_designchair_silver desc"
+      },
+      {
+        "code": "nft_h27_designchair_trippy",
+        "name": "nft_h27_designchair_trippy name",
+        "description": "nft_h27_designchair_trippy desc"
+      },
+      {
+        "code": "nft_h27_designerducklamp",
+        "name": "nft_h27_designerducklamp name",
+        "description": "nft_h27_designerducklamp desc"
+      },
+      {
+        "code": "nft_h27_geometricstool",
+        "name": "nft_h27_geometricstool name",
+        "description": "nft_h27_geometricstool desc"
+      },
+      {
+        "code": "nft_h27_geometrictable",
+        "name": "nft_h27_geometrictable name",
+        "description": "nft_h27_geometrictable desc"
+      },
+      {
+        "code": "nft_h27_weightybeanbag",
+        "name": "nft_h27_weightybeanbag name",
+        "description": "nft_h27_weightybeanbag desc"
       },
       {
         "code": "nft_habbo15_beehive",

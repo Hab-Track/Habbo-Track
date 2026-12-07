@@ -4622,6 +4622,14 @@
             CF_250_goldenh desc
         </description>
     </product>
+    <product code="CF_250_gradedcard">
+        <name>
+            CF_250_gradedcard name
+        </name>
+        <description>
+            CF_250_gradedcard desc
+        </description>
+    </product>
     <product code="CF_250_helix">
         <name>
             Goldene gewundene Muschel
@@ -4772,6 +4780,14 @@
             CF_350_goldenwall desc
         </description>
     </product>
+    <product code="CF_350_gun">
+        <name>
+            CF_350_gun name
+        </name>
+        <description>
+            CF_350_gun desc
+        </description>
+    </product>
     <product code="CF_350_jadefish">
         <name>
             Jadegrüner Karpfen (350 Taler wert)
@@ -4872,6 +4888,14 @@
         </name>
         <description>
             CF_500_goodboy desc
+        </description>
+    </product>
+    <product code="CF_500_grandfatherclock">
+        <name>
+            CF_500_grandfatherclock name
+        </name>
+        <description>
+            CF_500_grandfatherclock desc
         </description>
     </product>
     <product code="CF_500_jewelledsnake">
@@ -5020,6 +5044,14 @@
         </name>
         <description>
             CF_750_hphone desc
+        </description>
+    </product>
+    <product code="CF_750_liquidgold">
+        <name>
+            CF_750_liquidgold name
+        </name>
+        <description>
+            CF_750_liquidgold desc
         </description>
     </product>
     <product code="CF_750_minihabberge">
@@ -59125,6 +59157,22 @@ Kunstfertigkeit.
             clothing_nft26_zigzagmustache desc
         </description>
     </product>
+    <product code="clothing_nft27_geometricglasses">
+        <name>
+            clothing_nft27_geometricglasses name
+        </name>
+        <description>
+            clothing_nft27_geometricglasses desc
+        </description>
+    </product>
+    <product code="clothing_nft27_nordicbun">
+        <name>
+            clothing_nft27_nordicbun name
+        </name>
+        <description>
+            clothing_nft27_nordicbun desc
+        </description>
+    </product>
     <product code="clothing_nft27_nynecklace">
         <name>
             clothing_nft27_nynecklace name
@@ -108607,6 +108655,390 @@ Kunstfertigkeit.
             hygge_c25_window2 desc
         </description>
     </product>
+    <product code="hygge_c27_armchair">
+        <name>
+            hygge_c27_armchair name
+        </name>
+        <description>
+            hygge_c27_armchair desc
+        </description>
+    </product>
+    <product code="hygge_c27_assemblyzone">
+        <name>
+            hygge_c27_assemblyzone name
+        </name>
+        <description>
+            hygge_c27_assemblyzone desc
+        </description>
+    </product>
+    <product code="hygge_c27_barstool">
+        <name>
+            hygge_c27_barstool name
+        </name>
+        <description>
+            hygge_c27_barstool desc
+        </description>
+    </product>
+    <product code="hygge_c27_blanket">
+        <name>
+            hygge_c27_blanket name
+        </name>
+        <description>
+            hygge_c27_blanket desc
+        </description>
+    </product>
+    <product code="hygge_c27_branchdecor">
+        <name>
+            hygge_c27_branchdecor name
+        </name>
+        <description>
+            hygge_c27_branchdecor desc
+        </description>
+    </product>
+    <product code="hygge_c27_carpet">
+        <name>
+            hygge_c27_carpet name
+        </name>
+        <description>
+            hygge_c27_carpet desc
+        </description>
+    </product>
+    <product code="hygge_c27_coatrack">
+        <name>
+            hygge_c27_coatrack name
+        </name>
+        <description>
+            hygge_c27_coatrack desc
+        </description>
+    </product>
+    <product code="hygge_c27_curtain">
+        <name>
+            hygge_c27_curtain name
+        </name>
+        <description>
+            hygge_c27_curtain desc
+        </description>
+    </product>
+    <product code="hygge_c27_diningtable">
+        <name>
+            hygge_c27_diningtable name
+        </name>
+        <description>
+            hygge_c27_diningtable desc
+        </description>
+    </product>
+    <product code="hygge_c27_divider">
+        <name>
+            hygge_c27_divider name
+        </name>
+        <description>
+            hygge_c27_divider desc
+        </description>
+    </product>
+    <product code="hygge_c27_fabric">
+        <name>
+            hygge_c27_fabric name
+        </name>
+        <description>
+            hygge_c27_fabric desc
+        </description>
+    </product>
+    <product code="hygge_c27_floor1">
+        <name>
+            hygge_c27_floor1 name
+        </name>
+        <description>
+            hygge_c27_floor1 desc
+        </description>
+    </product>
+    <product code="hygge_c27_hangingchair">
+        <name>
+            hygge_c27_hangingchair name
+        </name>
+        <description>
+            hygge_c27_hangingchair desc
+        </description>
+    </product>
+    <product code="hygge_c27_horizontalshelf">
+        <name>
+            hygge_c27_horizontalshelf name
+        </name>
+        <description>
+            hygge_c27_horizontalshelf desc
+        </description>
+    </product>
+    <product code="hygge_c27_instructions">
+        <name>
+            hygge_c27_instructions name
+        </name>
+        <description>
+            hygge_c27_instructions desc
+        </description>
+    </product>
+    <product code="hygge_c27_lamp">
+        <name>
+            hygge_c27_lamp name
+        </name>
+        <description>
+            hygge_c27_lamp desc
+        </description>
+    </product>
+    <product code="hygge_c27_package">
+        <name>
+            hygge_c27_package name
+        </name>
+        <description>
+            hygge_c27_package desc
+        </description>
+    </product>
+    <product code="hygge_c27_pillow">
+        <name>
+            hygge_c27_pillow name
+        </name>
+        <description>
+            hygge_c27_pillow desc
+        </description>
+    </product>
+    <product code="hygge_c27_print">
+        <name>
+            hygge_c27_print name
+        </name>
+        <description>
+            hygge_c27_print desc
+        </description>
+    </product>
+    <product code="hygge_c27_sauna">
+        <name>
+            hygge_c27_sauna name
+        </name>
+        <description>
+            hygge_c27_sauna desc
+        </description>
+    </product>
+    <product code="hygge_c27_saunabasin">
+        <name>
+            hygge_c27_saunabasin name
+        </name>
+        <description>
+            hygge_c27_saunabasin desc
+        </description>
+    </product>
+    <product code="hygge_c27_saunaseat2">
+        <name>
+            hygge_c27_saunaseat2 name
+        </name>
+        <description>
+            hygge_c27_saunaseat2 desc
+        </description>
+    </product>
+    <product code="hygge_c27_saunaseat">
+        <name>
+            hygge_c27_saunaseat name
+        </name>
+        <description>
+            hygge_c27_saunaseat desc
+        </description>
+    </product>
+    <product code="hygge_c27_saunastool">
+        <name>
+            hygge_c27_saunastool name
+        </name>
+        <description>
+            hygge_c27_saunastool desc
+        </description>
+    </product>
+    <product code="hygge_c27_saunastove">
+        <name>
+            hygge_c27_saunastove name
+        </name>
+        <description>
+            hygge_c27_saunastove desc
+        </description>
+    </product>
+    <product code="hygge_c27_shoppingbag">
+        <name>
+            hygge_c27_shoppingbag name
+        </name>
+        <description>
+            hygge_c27_shoppingbag desc
+        </description>
+    </product>
+    <product code="hygge_c27_sofa">
+        <name>
+            hygge_c27_sofa name
+        </name>
+        <description>
+            hygge_c27_sofa desc
+        </description>
+    </product>
+    <product code="hygge_c27_stool">
+        <name>
+            hygge_c27_stool name
+        </name>
+        <description>
+            hygge_c27_stool desc
+        </description>
+    </product>
+    <product code="hygge_c27_storagebox">
+        <name>
+            hygge_c27_storagebox name
+        </name>
+        <description>
+            hygge_c27_storagebox desc
+        </description>
+    </product>
+    <product code="hygge_c27_vase">
+        <name>
+            hygge_c27_vase name
+        </name>
+        <description>
+            hygge_c27_vase desc
+        </description>
+    </product>
+    <product code="hygge_c27_verticalshelf">
+        <name>
+            hygge_c27_verticalshelf name
+        </name>
+        <description>
+            hygge_c27_verticalshelf desc
+        </description>
+    </product>
+    <product code="hygge_c27_wall1">
+        <name>
+            hygge_c27_wall1 name
+        </name>
+        <description>
+            hygge_c27_wall1 desc
+        </description>
+    </product>
+    <product code="hygge_c27_wall2">
+        <name>
+            hygge_c27_wall2 name
+        </name>
+        <description>
+            hygge_c27_wall2 desc
+        </description>
+    </product>
+    <product code="hygge_c27_wallpaper1">
+        <name>
+            hygge_c27_wallpaper1 name
+        </name>
+        <description>
+            hygge_c27_wallpaper1 desc
+        </description>
+    </product>
+    <product code="hygge_c27_wallpaper2">
+        <name>
+            hygge_c27_wallpaper2 name
+        </name>
+        <description>
+            hygge_c27_wallpaper2 desc
+        </description>
+    </product>
+    <product code="hygge_c27_wallshelf">
+        <name>
+            hygge_c27_wallshelf name
+        </name>
+        <description>
+            hygge_c27_wallshelf desc
+        </description>
+    </product>
+    <product code="hygge_c27_window1">
+        <name>
+            hygge_c27_window1 name
+        </name>
+        <description>
+            hygge_c27_window1 desc
+        </description>
+    </product>
+    <product code="hygge_c27_window2">
+        <name>
+            hygge_c27_window2 name
+        </name>
+        <description>
+            hygge_c27_window2 desc
+        </description>
+    </product>
+    <product code="hygge_c27_woodduck">
+        <name>
+            hygge_c27_woodduck name
+        </name>
+        <description>
+            hygge_c27_woodduck desc
+        </description>
+    </product>
+    <product code="hygge_cloth_c27_boxhead">
+        <name>
+            hygge_cloth_c27_boxhead name
+        </name>
+        <description>
+            hygge_cloth_c27_boxhead desc
+        </description>
+    </product>
+    <product code="hygge_cloth_c27_boxkitty">
+        <name>
+            hygge_cloth_c27_boxkitty name
+        </name>
+        <description>
+            hygge_cloth_c27_boxkitty desc
+        </description>
+    </product>
+    <product code="hygge_cloth_c27_knitearflapcap">
+        <name>
+            hygge_cloth_c27_knitearflapcap name
+        </name>
+        <description>
+            hygge_cloth_c27_knitearflapcap desc
+        </description>
+    </product>
+    <product code="hygge_cloth_c27_knithoodie">
+        <name>
+            hygge_cloth_c27_knithoodie name
+        </name>
+        <description>
+            hygge_cloth_c27_knithoodie desc
+        </description>
+    </product>
+    <product code="hygge_cloth_c27_saunahat">
+        <name>
+            hygge_cloth_c27_saunahat name
+        </name>
+        <description>
+            hygge_cloth_c27_saunahat desc
+        </description>
+    </product>
+    <product code="hygge_cloth_c27_woodearrings">
+        <name>
+            hygge_cloth_c27_woodearrings name
+        </name>
+        <description>
+            hygge_cloth_c27_woodearrings desc
+        </description>
+    </product>
+    <product code="hygge_cloth_c27_woodnecklace">
+        <name>
+            hygge_cloth_c27_woodnecklace name
+        </name>
+        <description>
+            hygge_cloth_c27_woodnecklace desc
+        </description>
+    </product>
+    <product code="hygge_cloth_r27_designerfrock">
+        <name>
+            hygge_cloth_r27_designerfrock name
+        </name>
+        <description>
+            hygge_cloth_r27_designerfrock desc
+        </description>
+    </product>
+    <product code="hygge_cloth_r27_patternumbrella">
+        <name>
+            hygge_cloth_r27_patternumbrella name
+        </name>
+        <description>
+            hygge_cloth_r27_patternumbrella desc
+        </description>
+    </product>
     <product code="hygge_r18_fox_bd">
         <name>
             Dösender Fuchs
@@ -108633,6 +109065,22 @@ Kunstfertigkeit.
         </name>
         <description>
             hygge_r25_toastcat desc
+        </description>
+    </product>
+    <product code="hygge_r27_animalplush">
+        <name>
+            hygge_r27_animalplush name
+        </name>
+        <description>
+            hygge_r27_animalplush desc
+        </description>
+    </product>
+    <product code="hygge_r27_lapphund">
+        <name>
+            hygge_r27_lapphund name
+        </name>
+        <description>
+            hygge_r27_lapphund desc
         </description>
     </product>
     <product code="ice_block_deal1">
@@ -132885,6 +133333,78 @@ Kunstfertigkeit.
         </name>
         <description>
             nft_h26_xmastree_trippy desc
+        </description>
+    </product>
+    <product code="nft_h27_animalsculpture">
+        <name>
+            nft_h27_animalsculpture name
+        </name>
+        <description>
+            nft_h27_animalsculpture desc
+        </description>
+    </product>
+    <product code="nft_h27_designchair_bronze">
+        <name>
+            nft_h27_designchair_bronze name
+        </name>
+        <description>
+            nft_h27_designchair_bronze desc
+        </description>
+    </product>
+    <product code="nft_h27_designchair_gold">
+        <name>
+            nft_h27_designchair_gold name
+        </name>
+        <description>
+            nft_h27_designchair_gold desc
+        </description>
+    </product>
+    <product code="nft_h27_designchair_silver">
+        <name>
+            nft_h27_designchair_silver name
+        </name>
+        <description>
+            nft_h27_designchair_silver desc
+        </description>
+    </product>
+    <product code="nft_h27_designchair_trippy">
+        <name>
+            nft_h27_designchair_trippy name
+        </name>
+        <description>
+            nft_h27_designchair_trippy desc
+        </description>
+    </product>
+    <product code="nft_h27_designerducklamp">
+        <name>
+            nft_h27_designerducklamp name
+        </name>
+        <description>
+            nft_h27_designerducklamp desc
+        </description>
+    </product>
+    <product code="nft_h27_geometricstool">
+        <name>
+            nft_h27_geometricstool name
+        </name>
+        <description>
+            nft_h27_geometricstool desc
+        </description>
+    </product>
+    <product code="nft_h27_geometrictable">
+        <name>
+            nft_h27_geometrictable name
+        </name>
+        <description>
+            nft_h27_geometrictable desc
+        </description>
+    </product>
+    <product code="nft_h27_weightybeanbag">
+        <name>
+            nft_h27_weightybeanbag name
+        </name>
+        <description>
+            nft_h27_weightybeanbag desc
         </description>
     </product>
     <product code="nft_habbo15_beehive">
