@@ -1267,6 +1267,16 @@
         "description": "Musiques pour mobis"
       },
       {
+        "code": "A0 sound_set_80",
+        "name": "Video Game Sounds, Vol. 1",
+        "description": ""
+      },
+      {
+        "code": "A0 sound_set_81",
+        "name": "Video Game Sounds, Vol. 2",
+        "description": ""
+      },
+      {
         "code": "A0 sound_set_8",
         "name": "Electronica",
         "description": "Electro/Ambient"
@@ -45907,6 +45917,11 @@
         "description": "conf_area_hide desc"
       },
       {
+        "code": "conf_camera_disable",
+        "name": "conf_camera_disable name",
+        "description": "conf_camera_disable desc"
+      },
+      {
         "code": "conf_chooser_disable",
         "name": "Désactivateur de :chooser",
         "description": "conf_chooser_disable desc"
@@ -45925,6 +45940,11 @@
         "code": "conf_kickwars_enable",
         "name": "conf_kickwars_enable name",
         "description": "conf_kickwars_enable desc"
+      },
+      {
+        "code": "conf_pet_movement_disable",
+        "name": "conf_pet_movement_disable name",
+        "description": "conf_pet_movement_disable desc"
       },
       {
         "code": "conf_queue_speed",
@@ -120137,9 +120157,64 @@
         "description": "Cet effet déplace les Mobis vers l'utilisateur le plus proche de la même ligne ou colonne. Si il y a un utilisateur près de ce mobi, Déclencheur : collision peut l'activer."
       },
       {
+        "code": "wf_act_cine_camera_fx",
+        "name": "wf_act_cine_camera_fx name",
+        "description": "wf_act_cine_camera_fx desc"
+      },
+      {
+        "code": "wf_act_cine_camera_shake",
+        "name": "wf_act_cine_camera_shake name",
+        "description": "wf_act_cine_camera_shake desc"
+      },
+      {
+        "code": "wf_act_cine_close_speech",
+        "name": "wf_act_cine_close_speech name",
+        "description": "wf_act_cine_close_speech desc"
+      },
+      {
+        "code": "wf_act_cine_control_camera",
+        "name": "wf_act_cine_control_camera name",
+        "description": "wf_act_cine_control_camera desc"
+      },
+      {
+        "code": "wf_act_cine_darkness",
+        "name": "wf_act_cine_darkness name",
+        "description": "wf_act_cine_darkness desc"
+      },
+      {
+        "code": "wf_act_cine_follow_object",
+        "name": "wf_act_cine_follow_object name",
+        "description": "wf_act_cine_follow_object desc"
+      },
+      {
+        "code": "wf_act_cine_move_camera",
+        "name": "wf_act_cine_move_camera name",
+        "description": "wf_act_cine_move_camera desc"
+      },
+      {
+        "code": "wf_act_cine_speech",
+        "name": "wf_act_cine_speech name",
+        "description": "wf_act_cine_speech desc"
+      },
+      {
+        "code": "wf_act_cine_stop_camera",
+        "name": "wf_act_cine_stop_camera name",
+        "description": "wf_act_cine_stop_camera desc"
+      },
+      {
+        "code": "wf_act_cine_zoom_camera",
+        "name": "wf_act_cine_zoom_camera name",
+        "description": "wf_act_cine_zoom_camera desc"
+      },
+      {
         "code": "wf_act_click_conf",
         "name": "Effet WIRED : Définir les configurations de clic",
         "description": "wf_act_click_conf desc"
+      },
+      {
+        "code": "wf_act_close_ui",
+        "name": "wf_act_close_ui name",
+        "description": "wf_act_close_ui desc"
       },
       {
         "code": "wf_act_control_clock",
@@ -120192,6 +120267,16 @@
         "description": "Donne le score à l'équipe prédéfinie"
       },
       {
+        "code": "wf_act_give_user_effect",
+        "name": "wf_act_give_user_effect name",
+        "description": "wf_act_give_user_effect desc"
+      },
+      {
+        "code": "wf_act_give_user_effect_sandbox",
+        "name": "wf_act_give_user_effect_sandbox name",
+        "description": "wf_act_give_user_effect_sandbox desc"
+      },
+      {
         "code": "wf_act_give_var",
         "name": "Effet WIRED: Donner une variable",
         "description": "wf_act_give_var desc"
@@ -120200,6 +120285,11 @@
         "code": "wf_act_init_transaction",
         "name": "WIRED Add-on : Contrat personnalisé",
         "description": "wf_act_init_transaction desc"
+      },
+      {
+        "code": "wf_act_invite_group",
+        "name": "wf_act_invite_group name",
+        "description": "wf_act_invite_group desc"
       },
       {
         "code": "wf_act_join_team",
@@ -120237,6 +120327,11 @@
         "description": "Cet Effet déplace un mobi défini et se déclenche à proximité d'un des mobis sélectionnés."
       },
       {
+        "code": "wf_act_move_furni_towards",
+        "name": "wf_act_move_furni_towards name",
+        "description": "wf_act_move_furni_towards desc"
+      },
+      {
         "code": "wf_act_move_rotate",
         "name": "Effet WIRED: Déplace et tourne le mobi sélectionné",
         "description": "Cet effet déplace et fait tourner le mobi sélectionné"
@@ -120272,9 +120367,24 @@
         "description": "wf_act_neg_send_signal desc"
       },
       {
+        "code": "wf_act_open_ui",
+        "name": "wf_act_open_ui name",
+        "description": "wf_act_open_ui desc"
+      },
+      {
+        "code": "wf_act_pet_move",
+        "name": "wf_act_pet_move name",
+        "description": "wf_act_pet_move desc"
+      },
+      {
         "code": "wf_act_place_furni",
         "name": "Effet WIRED : Placer un Furni temporaire",
         "description": "wf_act_place_furni desc"
+      },
+      {
+        "code": "wf_act_play_trax_sound",
+        "name": "wf_act_play_trax_sound name",
+        "description": "wf_act_play_trax_sound desc"
       },
       {
         "code": "wf_act_progress_ach",
@@ -120290,6 +120400,11 @@
         "code": "wf_act_remove_furni",
         "name": "Effet WIRED : Retirer un Furni temporaire",
         "description": "wf_act_remove_furni desc"
+      },
+      {
+        "code": "wf_act_remove_group",
+        "name": "wf_act_remove_group name",
+        "description": "wf_act_remove_group desc"
       },
       {
         "code": "wf_act_remove_var",
@@ -120332,6 +120447,11 @@
         "description": "wf_act_set_highlight desc"
       },
       {
+        "code": "wf_act_set_speech_visibility",
+        "name": "wf_act_set_speech_visibility name",
+        "description": "wf_act_set_speech_visibility desc"
+      },
+      {
         "code": "wf_act_set_visibility",
         "name": "Effet WIRED : Définir la visibilité",
         "description": "wf_act_set_visibility desc"
@@ -120370,6 +120490,11 @@
         "code": "wf_act_user_to_furni",
         "name": "Effet Wired : Déplacer l'utilisateur vers le mobi",
         "description": "wf_act_user_to_furni desc"
+      },
+      {
+        "code": "wf_act_user_walk_to_furni",
+        "name": "wf_act_user_walk_to_furni name",
+        "description": "wf_act_user_walk_to_furni desc"
       },
       {
         "code": "wf_antenna1",
@@ -120487,6 +120612,16 @@
         "description": "wf_cnd_chest_has_items desc"
       },
       {
+        "code": "wf_cnd_cine_camera_controlled",
+        "name": "wf_cnd_cine_camera_controlled name",
+        "description": "wf_cnd_cine_camera_controlled desc"
+      },
+      {
+        "code": "wf_cnd_cine_no_camera_control",
+        "name": "wf_cnd_cine_no_camera_control name",
+        "description": "wf_cnd_cine_no_camera_control desc"
+      },
+      {
         "code": "wf_cnd_counter_time_matches",
         "name": "Condition WIRED : Correspondances de contre-temps",
         "description": "wf_cnd_counter_time_matches desc"
@@ -120602,6 +120737,11 @@
         "description": "Déclenchement autorisé si le nombre d'utilisateurs dans la salle n'est pas dans les limites définies"
       },
       {
+        "code": "wf_cnd_not_user_has_effect",
+        "name": "wf_cnd_not_user_has_effect name",
+        "description": "wf_cnd_not_user_has_effect desc"
+      },
+      {
         "code": "wf_cnd_not_user_performs_action",
         "name": "WIRED Condition négative : L'utilisateur n'effectue PAS d'action",
         "description": "wf_cnd_not_user_performs_action desc"
@@ -120662,6 +120802,16 @@
         "description": "wf_cnd_triggerer_match desc"
       },
       {
+        "code": "wf_cnd_ui_is_open",
+        "name": "wf_cnd_ui_is_open name",
+        "description": "wf_cnd_ui_is_open desc"
+      },
+      {
+        "code": "wf_cnd_ui_not_open",
+        "name": "wf_cnd_ui_not_open name",
+        "description": "wf_cnd_ui_not_open desc"
+      },
+      {
         "code": "wf_cnd_user_count_in",
         "name": "Condition WIRED: Nombre d'utilisateurs dans la salle",
         "description": "Se déclenche si le nombre d'utilisateurs dans la salle est dans la limite définie."
@@ -120670,6 +120820,11 @@
         "code": "wf_cnd_user_count_int",
         "name": "Condition WIRED: Nombre d'utilisateurs dans la salle",
         "description": "Se produit quand le nombre d'utilisateurs dans la salle est égal ou supérieur à la limite"
+      },
+      {
+        "code": "wf_cnd_user_has_effect",
+        "name": "wf_cnd_user_has_effect name",
+        "description": "wf_cnd_user_has_effect desc"
       },
       {
         "code": "wf_cnd_user_performs_action",
@@ -121257,6 +121412,16 @@
         "description": "Les effets se déclenchent lorsque le Bot sélectionné atteint un mobi choisi"
       },
       {
+        "code": "wf_trg_cine_skip_camera",
+        "name": "wf_trg_cine_skip_camera name",
+        "description": "wf_trg_cine_skip_camera desc"
+      },
+      {
+        "code": "wf_trg_click_context_menu",
+        "name": "wf_trg_click_context_menu name",
+        "description": "wf_trg_click_context_menu desc"
+      },
+      {
         "code": "wf_trg_click_furni",
         "name": "Déclencheur WIRED : L'utilisateur clique sur le mobi",
         "description": "wf_trg_click_furni desc"
@@ -121295,6 +121460,11 @@
         "code": "wf_trg_game_starts",
         "name": "Déclencheur WIRED: la partie commence",
         "description": "Les effets se déclenchent lorsqu'un chrono se met en route dans l'appart"
+      },
+      {
+        "code": "wf_trg_group_membership",
+        "name": "wf_trg_group_membership name",
+        "description": "wf_trg_group_membership desc"
       },
       {
         "code": "wf_trg_leave_room",
@@ -121372,6 +121542,16 @@
         "description": "wf_trg_transaction_fail desc"
       },
       {
+        "code": "wf_trg_ui_closed",
+        "name": "wf_trg_ui_closed name",
+        "description": "wf_trg_ui_closed desc"
+      },
+      {
+        "code": "wf_trg_ui_input",
+        "name": "wf_trg_ui_input name",
+        "description": "wf_trg_ui_input desc"
+      },
+      {
         "code": "wf_trg_user_performs_action",
         "name": "Déclencheur Wired : L'utilisateur effectue une action",
         "description": "wf_trg_user_performs_action desc"
@@ -121400,6 +121580,31 @@
         "code": "wf_trg_walks_on_product",
         "name": "Déclencheur WIRED: L'utilisateur marche sur un mobi",
         "description": "Les effets se déclenchent lorsqu'un utilisateur se tient ou s'assoit sur un mobi."
+      },
+      {
+        "code": "wf_ui_confirmation",
+        "name": "wf_ui_confirmation name",
+        "description": "wf_ui_confirmation desc"
+      },
+      {
+        "code": "wf_ui_cutscene_options",
+        "name": "wf_ui_cutscene_options name",
+        "description": "wf_ui_cutscene_options desc"
+      },
+      {
+        "code": "wf_ui_keyboard",
+        "name": "wf_ui_keyboard name",
+        "description": "wf_ui_keyboard desc"
+      },
+      {
+        "code": "wf_ui_notification",
+        "name": "wf_ui_notification name",
+        "description": "wf_ui_notification desc"
+      },
+      {
+        "code": "wf_ui_warning",
+        "name": "wf_ui_warning name",
+        "description": "wf_ui_warning desc"
       },
       {
         "code": "wf_upcounter1",
@@ -121495,6 +121700,11 @@
         "code": "wf_xtra_anim_time",
         "name": "Add-On WIRED : Temps d'animation",
         "description": "wf_xtra_anim_time desc"
+      },
+      {
+        "code": "wf_xtra_context_menu_item",
+        "name": "wf_xtra_context_menu_item name",
+        "description": "wf_xtra_context_menu_item desc"
       },
       {
         "code": "wf_xtra_custom_contract",

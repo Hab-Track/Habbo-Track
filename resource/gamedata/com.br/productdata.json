@@ -1292,6 +1292,16 @@
         "description": "Efeitos sonoros para Mobis"
       },
       {
+        "code": "A0 sound_set_80",
+        "name": "Video Game Sounds, Vol. 1",
+        "description": ""
+      },
+      {
+        "code": "A0 sound_set_81",
+        "name": "Video Game Sounds, Vol. 2",
+        "description": ""
+      },
+      {
         "code": "A0 sound_set_8",
         "name": "Eletrônica",
         "description": "Batidas Eletrônicas"
@@ -46622,6 +46632,11 @@
         "description": "conf_area_hide desc"
       },
       {
+        "code": "conf_camera_disable",
+        "name": "conf_camera_disable name",
+        "description": "conf_camera_disable desc"
+      },
+      {
         "code": "conf_chooser_disable",
         "name": "Desativador de :chooser",
         "description": "conf_chooser_disable desc"
@@ -46640,6 +46655,11 @@
         "code": "conf_kickwars_enable",
         "name": "conf_kickwars_enable name",
         "description": "conf_kickwars_enable desc"
+      },
+      {
+        "code": "conf_pet_movement_disable",
+        "name": "conf_pet_movement_disable name",
+        "description": "conf_pet_movement_disable desc"
       },
       {
         "code": "conf_queue_speed",
@@ -122127,9 +122147,64 @@
         "description": "Este efeito move o mobi para o usuário mais próximo dele na mesma linha ou coluna. Se tiver um usuário próximo a este mobi, o DISPARADOR WIRED: Batida irá ativar."
       },
       {
+        "code": "wf_act_cine_camera_fx",
+        "name": "wf_act_cine_camera_fx name",
+        "description": "wf_act_cine_camera_fx desc"
+      },
+      {
+        "code": "wf_act_cine_camera_shake",
+        "name": "wf_act_cine_camera_shake name",
+        "description": "wf_act_cine_camera_shake desc"
+      },
+      {
+        "code": "wf_act_cine_close_speech",
+        "name": "wf_act_cine_close_speech name",
+        "description": "wf_act_cine_close_speech desc"
+      },
+      {
+        "code": "wf_act_cine_control_camera",
+        "name": "wf_act_cine_control_camera name",
+        "description": "wf_act_cine_control_camera desc"
+      },
+      {
+        "code": "wf_act_cine_darkness",
+        "name": "wf_act_cine_darkness name",
+        "description": "wf_act_cine_darkness desc"
+      },
+      {
+        "code": "wf_act_cine_follow_object",
+        "name": "wf_act_cine_follow_object name",
+        "description": "wf_act_cine_follow_object desc"
+      },
+      {
+        "code": "wf_act_cine_move_camera",
+        "name": "wf_act_cine_move_camera name",
+        "description": "wf_act_cine_move_camera desc"
+      },
+      {
+        "code": "wf_act_cine_speech",
+        "name": "wf_act_cine_speech name",
+        "description": "wf_act_cine_speech desc"
+      },
+      {
+        "code": "wf_act_cine_stop_camera",
+        "name": "wf_act_cine_stop_camera name",
+        "description": "wf_act_cine_stop_camera desc"
+      },
+      {
+        "code": "wf_act_cine_zoom_camera",
+        "name": "wf_act_cine_zoom_camera name",
+        "description": "wf_act_cine_zoom_camera desc"
+      },
+      {
         "code": "wf_act_click_conf",
         "name": "Efeito WIRED: Definir Configurações de Clique",
         "description": "wf_act_click_conf desc"
+      },
+      {
+        "code": "wf_act_close_ui",
+        "name": "wf_act_close_ui name",
+        "description": "wf_act_close_ui desc"
       },
       {
         "code": "wf_act_control_clock",
@@ -122182,6 +122257,16 @@
         "description": "Dá pontuação para a Equipe pré-definida"
       },
       {
+        "code": "wf_act_give_user_effect",
+        "name": "wf_act_give_user_effect name",
+        "description": "wf_act_give_user_effect desc"
+      },
+      {
+        "code": "wf_act_give_user_effect_sandbox",
+        "name": "wf_act_give_user_effect_sandbox name",
+        "description": "wf_act_give_user_effect_sandbox desc"
+      },
+      {
         "code": "wf_act_give_var",
         "name": "EFEITO Wired: Dar Variável",
         "description": "wf_act_give_var desc"
@@ -122190,6 +122275,11 @@
         "code": "wf_act_init_transaction",
         "name": "Efeito WIRED: Iniciar Transação",
         "description": "wf_act_init_transaction desc"
+      },
+      {
+        "code": "wf_act_invite_group",
+        "name": "wf_act_invite_group name",
+        "description": "wf_act_invite_group desc"
       },
       {
         "code": "wf_act_join_team",
@@ -122227,6 +122317,11 @@
         "description": "This Effect moves a Furni defined by the Trigger to the vicinity of one of the selected Furnis."
       },
       {
+        "code": "wf_act_move_furni_towards",
+        "name": "wf_act_move_furni_towards name",
+        "description": "wf_act_move_furni_towards desc"
+      },
+      {
         "code": "wf_act_move_rotate",
         "name": "EFEITO WIRED: Mover e Rotacionar Mobi",
         "description": "O efeito move e rotaciona o Mobi selecionado"
@@ -122262,9 +122357,24 @@
         "description": "wf_act_neg_send_signal desc"
       },
       {
+        "code": "wf_act_open_ui",
+        "name": "wf_act_open_ui name",
+        "description": "wf_act_open_ui desc"
+      },
+      {
+        "code": "wf_act_pet_move",
+        "name": "wf_act_pet_move name",
+        "description": "wf_act_pet_move desc"
+      },
+      {
         "code": "wf_act_place_furni",
         "name": "Efeito WIRED: Colocar Móbi Temporário",
         "description": "wf_act_place_furni desc"
+      },
+      {
+        "code": "wf_act_play_trax_sound",
+        "name": "wf_act_play_trax_sound name",
+        "description": "wf_act_play_trax_sound desc"
       },
       {
         "code": "wf_act_progress_ach",
@@ -122280,6 +122390,11 @@
         "code": "wf_act_remove_furni",
         "name": "Efeito WIRED: Remover Móbi Temporário",
         "description": "wf_act_remove_furni desc"
+      },
+      {
+        "code": "wf_act_remove_group",
+        "name": "wf_act_remove_group name",
+        "description": "wf_act_remove_group desc"
       },
       {
         "code": "wf_act_remove_var",
@@ -122322,6 +122437,11 @@
         "description": "wf_act_set_highlight desc"
       },
       {
+        "code": "wf_act_set_speech_visibility",
+        "name": "wf_act_set_speech_visibility name",
+        "description": "wf_act_set_speech_visibility desc"
+      },
+      {
         "code": "wf_act_set_visibility",
         "name": "WIRED EFEITO: Definir Visibilidade",
         "description": "wf_act_set_visibility desc"
@@ -122360,6 +122480,11 @@
         "code": "wf_act_user_to_furni",
         "name": "EFEITO Wired: Move Usuário ao Mobi",
         "description": "wf_act_user_to_furni desc"
+      },
+      {
+        "code": "wf_act_user_walk_to_furni",
+        "name": "wf_act_user_walk_to_furni name",
+        "description": "wf_act_user_walk_to_furni desc"
       },
       {
         "code": "wf_antenna1",
@@ -122465,6 +122590,16 @@
         "code": "wf_cnd_chest_has_items",
         "name": "Condição WIRED: Baú Possui X Itens",
         "description": "wf_cnd_chest_has_items desc"
+      },
+      {
+        "code": "wf_cnd_cine_camera_controlled",
+        "name": "wf_cnd_cine_camera_controlled name",
+        "description": "wf_cnd_cine_camera_controlled desc"
+      },
+      {
+        "code": "wf_cnd_cine_no_camera_control",
+        "name": "wf_cnd_cine_no_camera_control name",
+        "description": "wf_cnd_cine_no_camera_control desc"
       },
       {
         "code": "wf_cnd_counter_time_matches",
@@ -122577,6 +122712,11 @@
         "description": "Ativador não é permitido se o número de usuários em um quarto NÃO equivale aos limites pré-determinados."
       },
       {
+        "code": "wf_cnd_not_user_has_effect",
+        "name": "wf_cnd_not_user_has_effect name",
+        "description": "wf_cnd_not_user_has_effect desc"
+      },
+      {
         "code": "wf_cnd_not_user_performs_action",
         "name": "WIRED Condição Negativa: Habbo não faz NENHUMA ação",
         "description": "wf_cnd_not_user_performs_action desc"
@@ -122632,6 +122772,16 @@
         "description": "wf_cnd_triggerer_match desc"
       },
       {
+        "code": "wf_cnd_ui_is_open",
+        "name": "wf_cnd_ui_is_open name",
+        "description": "wf_cnd_ui_is_open desc"
+      },
+      {
+        "code": "wf_cnd_ui_not_open",
+        "name": "wf_cnd_ui_not_open name",
+        "description": "wf_cnd_ui_not_open desc"
+      },
+      {
         "code": "wf_cnd_user_count_in",
         "name": "CONDIÇÃO WIRED: Número de usuários no quarto",
         "description": "Ativador é permitido se o número de usuários no quarto estiver dentro dos limites definidos."
@@ -122640,6 +122790,11 @@
         "code": "wf_cnd_user_count_int",
         "name": "CONDIÇÃO WIRED: Número de usuários no quarto",
         "description": "Ocorre quando o número de usuários no quarto está dentro dos limites estabelecidos."
+      },
+      {
+        "code": "wf_cnd_user_has_effect",
+        "name": "wf_cnd_user_has_effect name",
+        "description": "wf_cnd_user_has_effect desc"
       },
       {
         "code": "wf_cnd_user_performs_action",
@@ -123212,6 +123367,16 @@
         "description": "Efeito ativado quando o Bot alcança um dos Mobis selecionados"
       },
       {
+        "code": "wf_trg_cine_skip_camera",
+        "name": "wf_trg_cine_skip_camera name",
+        "description": "wf_trg_cine_skip_camera desc"
+      },
+      {
+        "code": "wf_trg_click_context_menu",
+        "name": "wf_trg_click_context_menu name",
+        "description": "wf_trg_click_context_menu desc"
+      },
+      {
         "code": "wf_trg_click_furni",
         "name": "ATIVADOR WIRED: Habbo Clica no Mobi",
         "description": "wf_trg_click_furni desc"
@@ -123250,6 +123415,11 @@
         "code": "wf_trg_game_starts",
         "name": "ATIVADOR WIRED: Começo de Jogo",
         "description": "Efeitos são ativados quando um jogo de Battle Banzai começar."
+      },
+      {
+        "code": "wf_trg_group_membership",
+        "name": "wf_trg_group_membership name",
+        "description": "wf_trg_group_membership desc"
       },
       {
         "code": "wf_trg_leave_room",
@@ -123327,6 +123497,16 @@
         "description": "wf_trg_transaction_fail desc"
       },
       {
+        "code": "wf_trg_ui_closed",
+        "name": "wf_trg_ui_closed name",
+        "description": "wf_trg_ui_closed desc"
+      },
+      {
+        "code": "wf_trg_ui_input",
+        "name": "wf_trg_ui_input name",
+        "description": "wf_trg_ui_input desc"
+      },
+      {
         "code": "wf_trg_user_performs_action",
         "name": "ATIVADOR WIRED: Habbo faz ação",
         "description": "wf_trg_user_performs_action desc"
@@ -123345,6 +123525,31 @@
         "code": "wf_trg_walks_on_furni",
         "name": "ATIVADOR WIRED: Habbo anda no Mobi",
         "description": "Efeitos são ativados quando alguém pisa ou senta no Mobi."
+      },
+      {
+        "code": "wf_ui_confirmation",
+        "name": "wf_ui_confirmation name",
+        "description": "wf_ui_confirmation desc"
+      },
+      {
+        "code": "wf_ui_cutscene_options",
+        "name": "wf_ui_cutscene_options name",
+        "description": "wf_ui_cutscene_options desc"
+      },
+      {
+        "code": "wf_ui_keyboard",
+        "name": "wf_ui_keyboard name",
+        "description": "wf_ui_keyboard desc"
+      },
+      {
+        "code": "wf_ui_notification",
+        "name": "wf_ui_notification name",
+        "description": "wf_ui_notification desc"
+      },
+      {
+        "code": "wf_ui_warning",
+        "name": "wf_ui_warning name",
+        "description": "wf_ui_warning desc"
       },
       {
         "code": "wf_upcounter1",
@@ -123440,6 +123645,11 @@
         "code": "wf_xtra_anim_time",
         "name": "WIRED EXTRA - Tempo de Animação",
         "description": "wf_xtra_anim_time desc"
+      },
+      {
+        "code": "wf_xtra_context_menu_item",
+        "name": "wf_xtra_context_menu_item name",
+        "description": "wf_xtra_context_menu_item desc"
       },
       {
         "code": "wf_xtra_custom_contract",

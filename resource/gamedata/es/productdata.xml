@@ -1558,6 +1558,18 @@
             ¡Viva los efectos especiales!
         </description>
     </product>
+    <product code="A0 sound_set_80">
+        <name>
+            Video Game Sounds, Vol. 1
+        </name>
+        <description></description>
+    </product>
+    <product code="A0 sound_set_81">
+        <name>
+            Video Game Sounds, Vol. 2
+        </name>
+        <description></description>
+    </product>
     <product code="A0 sound_set_8">
         <name>
             Ambient 2
@@ -71718,6 +71730,14 @@
             conf_area_hide desc
         </description>
     </product>
+    <product code="conf_camera_disable">
+        <name>
+            conf_camera_disable name
+        </name>
+        <description>
+            conf_camera_disable desc
+        </description>
+    </product>
     <product code="conf_chooser_disable">
         <name>
             Desactivador de :chooser
@@ -71748,6 +71768,14 @@
         </name>
         <description>
             conf_kickwars_enable desc
+        </description>
+    </product>
+    <product code="conf_pet_movement_disable">
+        <name>
+            conf_pet_movement_disable name
+        </name>
+        <description>
+            conf_pet_movement_disable desc
         </description>
     </product>
     <product code="conf_queue_speed">
@@ -188271,12 +188299,100 @@ Caja + Wired
             Este Efecto acerca los Furni seleccionados al usuario más cercano que se encuentre en la misma fila o columna. Se activará si hay un usuario junto al Furni más el 'Causante WIRED: Colisión'.
         </description>
     </product>
+    <product code="wf_act_cine_camera_fx">
+        <name>
+            wf_act_cine_camera_fx name
+        </name>
+        <description>
+            wf_act_cine_camera_fx desc
+        </description>
+    </product>
+    <product code="wf_act_cine_camera_shake">
+        <name>
+            wf_act_cine_camera_shake name
+        </name>
+        <description>
+            wf_act_cine_camera_shake desc
+        </description>
+    </product>
+    <product code="wf_act_cine_close_speech">
+        <name>
+            wf_act_cine_close_speech name
+        </name>
+        <description>
+            wf_act_cine_close_speech desc
+        </description>
+    </product>
+    <product code="wf_act_cine_control_camera">
+        <name>
+            wf_act_cine_control_camera name
+        </name>
+        <description>
+            wf_act_cine_control_camera desc
+        </description>
+    </product>
+    <product code="wf_act_cine_darkness">
+        <name>
+            wf_act_cine_darkness name
+        </name>
+        <description>
+            wf_act_cine_darkness desc
+        </description>
+    </product>
+    <product code="wf_act_cine_follow_object">
+        <name>
+            wf_act_cine_follow_object name
+        </name>
+        <description>
+            wf_act_cine_follow_object desc
+        </description>
+    </product>
+    <product code="wf_act_cine_move_camera">
+        <name>
+            wf_act_cine_move_camera name
+        </name>
+        <description>
+            wf_act_cine_move_camera desc
+        </description>
+    </product>
+    <product code="wf_act_cine_speech">
+        <name>
+            wf_act_cine_speech name
+        </name>
+        <description>
+            wf_act_cine_speech desc
+        </description>
+    </product>
+    <product code="wf_act_cine_stop_camera">
+        <name>
+            wf_act_cine_stop_camera name
+        </name>
+        <description>
+            wf_act_cine_stop_camera desc
+        </description>
+    </product>
+    <product code="wf_act_cine_zoom_camera">
+        <name>
+            wf_act_cine_zoom_camera name
+        </name>
+        <description>
+            wf_act_cine_zoom_camera desc
+        </description>
+    </product>
     <product code="wf_act_click_conf">
         <name>
             Efecto WIRED: Configurar opciones de Clic
         </name>
         <description>
             wf_act_click_conf desc
+        </description>
+    </product>
+    <product code="wf_act_close_ui">
+        <name>
+            wf_act_close_ui name
+        </name>
+        <description>
+            wf_act_close_ui desc
         </description>
     </product>
     <product code="wf_act_control_clock">
@@ -188359,6 +188475,22 @@ Caja + Wired
             Da puntos al equipo preestablecido
         </description>
     </product>
+    <product code="wf_act_give_user_effect">
+        <name>
+            wf_act_give_user_effect name
+        </name>
+        <description>
+            wf_act_give_user_effect desc
+        </description>
+    </product>
+    <product code="wf_act_give_user_effect_sandbox">
+        <name>
+            wf_act_give_user_effect_sandbox name
+        </name>
+        <description>
+            wf_act_give_user_effect_sandbox desc
+        </description>
+    </product>
     <product code="wf_act_give_var">
         <name>
             Efecto WIRED: Dar Variable
@@ -188373,6 +188505,14 @@ Caja + Wired
         </name>
         <description>
             wf_act_init_transaction desc
+        </description>
+    </product>
+    <product code="wf_act_invite_group">
+        <name>
+            wf_act_invite_group name
+        </name>
+        <description>
+            wf_act_invite_group desc
         </description>
     </product>
     <product code="wf_act_join_team">
@@ -188431,6 +188571,14 @@ Caja + Wired
             Este Efecto mueve un Furni a los alrededores de otros Furni seleccionados.
         </description>
     </product>
+    <product code="wf_act_move_furni_towards">
+        <name>
+            wf_act_move_furni_towards name
+        </name>
+        <description>
+            wf_act_move_furni_towards desc
+        </description>
+    </product>
     <product code="wf_act_move_rotate">
         <name>
             Efecto WIRED: Mover y Rotar Furni
@@ -188487,12 +188635,36 @@ Caja + Wired
             wf_act_neg_send_signal desc
         </description>
     </product>
+    <product code="wf_act_open_ui">
+        <name>
+            wf_act_open_ui name
+        </name>
+        <description>
+            wf_act_open_ui desc
+        </description>
+    </product>
+    <product code="wf_act_pet_move">
+        <name>
+            wf_act_pet_move name
+        </name>
+        <description>
+            wf_act_pet_move desc
+        </description>
+    </product>
     <product code="wf_act_place_furni">
         <name>
             Efecto WIRED: Colocar Furni Temporal
         </name>
         <description>
             wf_act_place_furni desc
+        </description>
+    </product>
+    <product code="wf_act_play_trax_sound">
+        <name>
+            wf_act_play_trax_sound name
+        </name>
+        <description>
+            wf_act_play_trax_sound desc
         </description>
     </product>
     <product code="wf_act_progress_ach">
@@ -188517,6 +188689,14 @@ Caja + Wired
         </name>
         <description>
             wf_act_remove_furni desc
+        </description>
+    </product>
+    <product code="wf_act_remove_group">
+        <name>
+            wf_act_remove_group name
+        </name>
+        <description>
+            wf_act_remove_group desc
         </description>
     </product>
     <product code="wf_act_remove_var">
@@ -188583,6 +188763,14 @@ Caja + Wired
             wf_act_set_highlight desc
         </description>
     </product>
+    <product code="wf_act_set_speech_visibility">
+        <name>
+            wf_act_set_speech_visibility name
+        </name>
+        <description>
+            wf_act_set_speech_visibility desc
+        </description>
+    </product>
     <product code="wf_act_set_visibility">
         <name>
             Efecto WIRED: Establecer Visibilidad
@@ -188645,6 +188833,14 @@ Caja + Wired
         </name>
         <description>
             wf_act_user_to_furni desc
+        </description>
+    </product>
+    <product code="wf_act_user_walk_to_furni">
+        <name>
+            wf_act_user_walk_to_furni name
+        </name>
+        <description>
+            wf_act_user_walk_to_furni desc
         </description>
     </product>
     <product code="wf_antenna1">
@@ -188813,6 +189009,22 @@ Caja + Wired
         </name>
         <description>
             wf_cnd_chest_has_items desc
+        </description>
+    </product>
+    <product code="wf_cnd_cine_camera_controlled">
+        <name>
+            wf_cnd_cine_camera_controlled name
+        </name>
+        <description>
+            wf_cnd_cine_camera_controlled desc
+        </description>
+    </product>
+    <product code="wf_cnd_cine_no_camera_control">
+        <name>
+            wf_cnd_cine_no_camera_control name
+        </name>
+        <description>
+            wf_cnd_cine_no_camera_control desc
         </description>
     </product>
     <product code="wf_cnd_counter_time_matches">
@@ -188991,6 +189203,14 @@ Caja + Wired
             La condición ocurre si el usuario en sala NO tiene los límites definidos
         </description>
     </product>
+    <product code="wf_cnd_not_user_has_effect">
+        <name>
+            wf_cnd_not_user_has_effect name
+        </name>
+        <description>
+            wf_cnd_not_user_has_effect desc
+        </description>
+    </product>
     <product code="wf_cnd_not_user_performs_action">
         <name>
             Condición Negativa WIRED: Usuario NO está Realizando Acción
@@ -189079,6 +189299,22 @@ Caja + Wired
             wf_cnd_triggerer_match desc
         </description>
     </product>
+    <product code="wf_cnd_ui_is_open">
+        <name>
+            wf_cnd_ui_is_open name
+        </name>
+        <description>
+            wf_cnd_ui_is_open desc
+        </description>
+    </product>
+    <product code="wf_cnd_ui_not_open">
+        <name>
+            wf_cnd_ui_not_open name
+        </name>
+        <description>
+            wf_cnd_ui_not_open desc
+        </description>
+    </product>
     <product code="wf_cnd_user_count_in">
         <name>
             Condición WIRED: Aforo Coincide
@@ -189093,6 +189329,14 @@ Caja + Wired
         </name>
         <description>
             Funciona cuando el total de usuarios en sala está dentro del límite estableciod
+        </description>
+    </product>
+    <product code="wf_cnd_user_has_effect">
+        <name>
+            wf_cnd_user_has_effect name
+        </name>
+        <description>
+            wf_cnd_user_has_effect desc
         </description>
     </product>
     <product code="wf_cnd_user_performs_action">
@@ -189995,6 +190239,22 @@ Caja + Wired
             Los efectos son accionados cuando el Bot seleccionado alcanza uno de los Furnis seleccionados
         </description>
     </product>
+    <product code="wf_trg_cine_skip_camera">
+        <name>
+            wf_trg_cine_skip_camera name
+        </name>
+        <description>
+            wf_trg_cine_skip_camera desc
+        </description>
+    </product>
+    <product code="wf_trg_click_context_menu">
+        <name>
+            wf_trg_click_context_menu name
+        </name>
+        <description>
+            wf_trg_click_context_menu desc
+        </description>
+    </product>
     <product code="wf_trg_click_furni">
         <name>
             Causante WIRED: Clic en Furni
@@ -190057,6 +190317,14 @@ Caja + Wired
         </name>
         <description>
             Los efectos tienen lugar cuando se inicia un juego de Battle Banzai en una Sala
+        </description>
+    </product>
+    <product code="wf_trg_group_membership">
+        <name>
+            wf_trg_group_membership name
+        </name>
+        <description>
+            wf_trg_group_membership desc
         </description>
     </product>
     <product code="wf_trg_leave_room">
@@ -190179,6 +190447,22 @@ Caja + Wired
             wf_trg_transaction_fail desc
         </description>
     </product>
+    <product code="wf_trg_ui_closed">
+        <name>
+            wf_trg_ui_closed name
+        </name>
+        <description>
+            wf_trg_ui_closed desc
+        </description>
+    </product>
+    <product code="wf_trg_ui_input">
+        <name>
+            wf_trg_ui_input name
+        </name>
+        <description>
+            wf_trg_ui_input desc
+        </description>
+    </product>
     <product code="wf_trg_user_performs_action">
         <name>
             Causante WIRED: Usuario Realiza Acción
@@ -190209,6 +190493,46 @@ Caja + Wired
         </name>
         <description>
             Los efectos tienen lugar cuando un personaje camina sobre un Furni.
+        </description>
+    </product>
+    <product code="wf_ui_confirmation">
+        <name>
+            wf_ui_confirmation name
+        </name>
+        <description>
+            wf_ui_confirmation desc
+        </description>
+    </product>
+    <product code="wf_ui_cutscene_options">
+        <name>
+            wf_ui_cutscene_options name
+        </name>
+        <description>
+            wf_ui_cutscene_options desc
+        </description>
+    </product>
+    <product code="wf_ui_keyboard">
+        <name>
+            wf_ui_keyboard name
+        </name>
+        <description>
+            wf_ui_keyboard desc
+        </description>
+    </product>
+    <product code="wf_ui_notification">
+        <name>
+            wf_ui_notification name
+        </name>
+        <description>
+            wf_ui_notification desc
+        </description>
+    </product>
+    <product code="wf_ui_warning">
+        <name>
+            wf_ui_warning name
+        </name>
+        <description>
+            wf_ui_warning desc
         </description>
     </product>
     <product code="wf_upcounter1">
@@ -190361,6 +190685,14 @@ Caja + Wired
         </name>
         <description>
             wf_xtra_anim_time desc
+        </description>
+    </product>
+    <product code="wf_xtra_context_menu_item">
+        <name>
+            wf_xtra_context_menu_item name
+        </name>
+        <description>
+            wf_xtra_context_menu_item desc
         </description>
     </product>
     <product code="wf_xtra_custom_contract">
