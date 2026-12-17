@@ -45918,7 +45918,7 @@
       },
       {
         "code": "conf_camera_disable",
-        "name": "conf_camera_disable name",
+        "name": "Désactivateur d'appareil photo",
         "description": "conf_camera_disable desc"
       },
       {
@@ -45943,7 +45943,7 @@
       },
       {
         "code": "conf_pet_movement_disable",
-        "name": "conf_pet_movement_disable name",
+        "name": "Bloqueur de déplacement des animaux",
         "description": "conf_pet_movement_disable desc"
       },
       {
@@ -120158,52 +120158,52 @@
       },
       {
         "code": "wf_act_cine_camera_fx",
-        "name": "wf_act_cine_camera_fx name",
+        "name": "Effet WIRED : Effets de caméra",
         "description": "wf_act_cine_camera_fx desc"
       },
       {
         "code": "wf_act_cine_camera_shake",
-        "name": "wf_act_cine_camera_shake name",
+        "name": "Effet WIRED : Tremblement de caméra",
         "description": "wf_act_cine_camera_shake desc"
       },
       {
         "code": "wf_act_cine_close_speech",
-        "name": "wf_act_cine_close_speech name",
+        "name": "Effet WIRED : Fermer la réplique cinématique",
         "description": "wf_act_cine_close_speech desc"
       },
       {
         "code": "wf_act_cine_control_camera",
-        "name": "wf_act_cine_control_camera name",
+        "name": "Effet WIRED : Contrôler la caméra de l'utilisateur",
         "description": "wf_act_cine_control_camera desc"
       },
       {
         "code": "wf_act_cine_darkness",
-        "name": "wf_act_cine_darkness name",
+        "name": "Effet WIRED : Obscurité et projecteur",
         "description": "wf_act_cine_darkness desc"
       },
       {
         "code": "wf_act_cine_follow_object",
-        "name": "wf_act_cine_follow_object name",
+        "name": "Effet WIRED : La caméra suit un objet",
         "description": "wf_act_cine_follow_object desc"
       },
       {
         "code": "wf_act_cine_move_camera",
-        "name": "wf_act_cine_move_camera name",
+        "name": "Effet WIRED : Déplacer la caméra vers un emplacement",
         "description": "wf_act_cine_move_camera desc"
       },
       {
         "code": "wf_act_cine_speech",
-        "name": "wf_act_cine_speech name",
+        "name": "Effet WIRED : Réplique cinématique",
         "description": "wf_act_cine_speech desc"
       },
       {
         "code": "wf_act_cine_stop_camera",
-        "name": "wf_act_cine_stop_camera name",
+        "name": "Effet WIRED : Arrêter le contrôle de la caméra",
         "description": "wf_act_cine_stop_camera desc"
       },
       {
         "code": "wf_act_cine_zoom_camera",
-        "name": "wf_act_cine_zoom_camera name",
+        "name": "Effet WIRED : Régler le zoom de la caméra",
         "description": "wf_act_cine_zoom_camera desc"
       },
       {
@@ -120213,7 +120213,7 @@
       },
       {
         "code": "wf_act_close_ui",
-        "name": "wf_act_close_ui name",
+        "name": "Effet WIRED : Fermer l'interface",
         "description": "wf_act_close_ui desc"
       },
       {
@@ -120268,12 +120268,12 @@
       },
       {
         "code": "wf_act_give_user_effect",
-        "name": "wf_act_give_user_effect name",
+        "name": "Effet WIRED : Donner un effet à l'utilisateur",
         "description": "wf_act_give_user_effect desc"
       },
       {
         "code": "wf_act_give_user_effect_sandbox",
-        "name": "wf_act_give_user_effect_sandbox name",
+        "name": "Effet WIRED : Donner un effet à l'utilisateur (bac à sable)",
         "description": "wf_act_give_user_effect_sandbox desc"
       },
       {
@@ -120288,7 +120288,7 @@
       },
       {
         "code": "wf_act_invite_group",
-        "name": "wf_act_invite_group name",
+        "name": "Effet WIRED : Inviter dans le groupe",
         "description": "wf_act_invite_group desc"
       },
       {
@@ -120328,7 +120328,7 @@
       },
       {
         "code": "wf_act_move_furni_towards",
-        "name": "wf_act_move_furni_towards name",
+        "name": "Effet WIRED : Déplacer le mobi vers une cible",
         "description": "wf_act_move_furni_towards desc"
       },
       {
@@ -120368,12 +120368,12 @@
       },
       {
         "code": "wf_act_open_ui",
-        "name": "wf_act_open_ui name",
+        "name": "Effet WIRED : Ouvrir l'interface",
         "description": "wf_act_open_ui desc"
       },
       {
         "code": "wf_act_pet_move",
-        "name": "wf_act_pet_move name",
+        "name": "Effet WIRED : L'animal marche jusqu'au mobi",
         "description": "wf_act_pet_move desc"
       },
       {
@@ -120383,7 +120383,7 @@
       },
       {
         "code": "wf_act_play_trax_sound",
-        "name": "wf_act_play_trax_sound name",
+        "name": "Effet WIRED : Jouer un son Trax",
         "description": "wf_act_play_trax_sound desc"
       },
       {
@@ -120403,7 +120403,7 @@
       },
       {
         "code": "wf_act_remove_group",
-        "name": "wf_act_remove_group name",
+        "name": "Effet WIRED : Retirer du groupe",
         "description": "wf_act_remove_group desc"
       },
       {
@@ -120448,7 +120448,7 @@
       },
       {
         "code": "wf_act_set_speech_visibility",
-        "name": "wf_act_set_speech_visibility name",
+        "name": "Effet WIRED : Définir la visibilité des paroles",
         "description": "wf_act_set_speech_visibility desc"
       },
       {
@@ -120493,7 +120493,7 @@
       },
       {
         "code": "wf_act_user_walk_to_furni",
-        "name": "wf_act_user_walk_to_furni name",
+        "name": "Effet WIRED : L'utilisateur marche jusqu'au mobi",
         "description": "wf_act_user_walk_to_furni desc"
       },
       {
@@ -120613,12 +120613,12 @@
       },
       {
         "code": "wf_cnd_cine_camera_controlled",
-        "name": "wf_cnd_cine_camera_controlled name",
+        "name": "Condition WIRED : La caméra est contrôlée",
         "description": "wf_cnd_cine_camera_controlled desc"
       },
       {
         "code": "wf_cnd_cine_no_camera_control",
-        "name": "wf_cnd_cine_no_camera_control name",
+        "name": "Condition négative WIRED : La caméra n'est pas contrôlée",
         "description": "wf_cnd_cine_no_camera_control desc"
       },
       {
@@ -120738,7 +120738,7 @@
       },
       {
         "code": "wf_cnd_not_user_has_effect",
-        "name": "wf_cnd_not_user_has_effect name",
+        "name": "Condition négative WIRED : L'utilisateur n'a pas l'effet",
         "description": "wf_cnd_not_user_has_effect desc"
       },
       {
@@ -120803,12 +120803,12 @@
       },
       {
         "code": "wf_cnd_ui_is_open",
-        "name": "wf_cnd_ui_is_open name",
+        "name": "Condition WIRED : L'interface est ouverte",
         "description": "wf_cnd_ui_is_open desc"
       },
       {
         "code": "wf_cnd_ui_not_open",
-        "name": "wf_cnd_ui_not_open name",
+        "name": "Condition négative WIRED : L'interface n'est pas ouverte",
         "description": "wf_cnd_ui_not_open desc"
       },
       {
@@ -120823,7 +120823,7 @@
       },
       {
         "code": "wf_cnd_user_has_effect",
-        "name": "wf_cnd_user_has_effect name",
+        "name": "Condition WIRED : L'utilisateur a l'effet",
         "description": "wf_cnd_user_has_effect desc"
       },
       {
@@ -121413,12 +121413,12 @@
       },
       {
         "code": "wf_trg_cine_skip_camera",
-        "name": "wf_trg_cine_skip_camera name",
+        "name": "Déclencheur WIRED : L'utilisateur passe le contrôle de la caméra",
         "description": "wf_trg_cine_skip_camera desc"
       },
       {
         "code": "wf_trg_click_context_menu",
-        "name": "wf_trg_click_context_menu name",
+        "name": "Déclencheur WIRED : L'utilisateur clique dans le menu contextuel",
         "description": "wf_trg_click_context_menu desc"
       },
       {
@@ -121463,7 +121463,7 @@
       },
       {
         "code": "wf_trg_group_membership",
-        "name": "wf_trg_group_membership name",
+        "name": "Déclencheur WIRED : L'adhésion au groupe change",
         "description": "wf_trg_group_membership desc"
       },
       {
@@ -121543,12 +121543,12 @@
       },
       {
         "code": "wf_trg_ui_closed",
-        "name": "wf_trg_ui_closed name",
+        "name": "Déclencheur WIRED : Interface fermée",
         "description": "wf_trg_ui_closed desc"
       },
       {
         "code": "wf_trg_ui_input",
-        "name": "wf_trg_ui_input name",
+        "name": "Déclencheur WIRED : Entrée d'interface reçue",
         "description": "wf_trg_ui_input desc"
       },
       {
@@ -121583,27 +121583,27 @@
       },
       {
         "code": "wf_ui_confirmation",
-        "name": "wf_ui_confirmation name",
+        "name": "Interface WIRED : Confirmation",
         "description": "wf_ui_confirmation desc"
       },
       {
         "code": "wf_ui_cutscene_options",
-        "name": "wf_ui_cutscene_options name",
+        "name": "Interface WIRED : Options de cinématique",
         "description": "wf_ui_cutscene_options desc"
       },
       {
         "code": "wf_ui_keyboard",
-        "name": "wf_ui_keyboard name",
+        "name": "Interface WIRED : Clavier",
         "description": "wf_ui_keyboard desc"
       },
       {
         "code": "wf_ui_notification",
-        "name": "wf_ui_notification name",
+        "name": "Interface WIRED : Notification",
         "description": "wf_ui_notification desc"
       },
       {
         "code": "wf_ui_warning",
-        "name": "wf_ui_warning name",
+        "name": "Interface WIRED : Avertissement",
         "description": "wf_ui_warning desc"
       },
       {
@@ -121703,7 +121703,7 @@
       },
       {
         "code": "wf_xtra_context_menu_item",
-        "name": "wf_xtra_context_menu_item name",
+        "name": "Add-on global WIRED : Élément du menu contextuel",
         "description": "wf_xtra_context_menu_item desc"
       },
       {

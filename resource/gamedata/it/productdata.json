@@ -46543,7 +46543,7 @@
       },
       {
         "code": "conf_camera_disable",
-        "name": "conf_camera_disable name",
+        "name": "Disabilitatore della fotocamera",
         "description": "conf_camera_disable desc"
       },
       {
@@ -46568,7 +46568,7 @@
       },
       {
         "code": "conf_pet_movement_disable",
-        "name": "conf_pet_movement_disable name",
+        "name": "Disabilitatore del movimento dei cuccioli",
         "description": "conf_pet_movement_disable desc"
       },
       {
@@ -122283,52 +122283,52 @@
       },
       {
         "code": "wf_act_cine_camera_fx",
-        "name": "wf_act_cine_camera_fx name",
+        "name": "EFFETTO: Effetti della telecamera",
         "description": "wf_act_cine_camera_fx desc"
       },
       {
         "code": "wf_act_cine_camera_shake",
-        "name": "wf_act_cine_camera_shake name",
+        "name": "EFFETTO: Scossa della telecamera",
         "description": "wf_act_cine_camera_shake desc"
       },
       {
         "code": "wf_act_cine_close_speech",
-        "name": "wf_act_cine_close_speech name",
+        "name": "EFFETTO: Chiudi battuta cinematografica",
         "description": "wf_act_cine_close_speech desc"
       },
       {
         "code": "wf_act_cine_control_camera",
-        "name": "wf_act_cine_control_camera name",
+        "name": "EFFETTO: Controlla la telecamera dell'utente",
         "description": "wf_act_cine_control_camera desc"
       },
       {
         "code": "wf_act_cine_darkness",
-        "name": "wf_act_cine_darkness name",
+        "name": "EFFETTO: Oscurità e riflettore",
         "description": "wf_act_cine_darkness desc"
       },
       {
         "code": "wf_act_cine_follow_object",
-        "name": "wf_act_cine_follow_object name",
+        "name": "EFFETTO: La telecamera segue un oggetto",
         "description": "wf_act_cine_follow_object desc"
       },
       {
         "code": "wf_act_cine_move_camera",
-        "name": "wf_act_cine_move_camera name",
+        "name": "EFFETTO: Sposta la telecamera in una posizione",
         "description": "wf_act_cine_move_camera desc"
       },
       {
         "code": "wf_act_cine_speech",
-        "name": "wf_act_cine_speech name",
+        "name": "EFFETTO: Battuta cinematografica",
         "description": "wf_act_cine_speech desc"
       },
       {
         "code": "wf_act_cine_stop_camera",
-        "name": "wf_act_cine_stop_camera name",
+        "name": "EFFETTO: Interrompi il controllo della telecamera",
         "description": "wf_act_cine_stop_camera desc"
       },
       {
         "code": "wf_act_cine_zoom_camera",
-        "name": "wf_act_cine_zoom_camera name",
+        "name": "EFFETTO: Regola lo zoom della telecamera",
         "description": "wf_act_cine_zoom_camera desc"
       },
       {
@@ -122338,7 +122338,7 @@
       },
       {
         "code": "wf_act_close_ui",
-        "name": "wf_act_close_ui name",
+        "name": "EFFETTO: Chiudi interfaccia",
         "description": "wf_act_close_ui desc"
       },
       {
@@ -122393,12 +122393,12 @@
       },
       {
         "code": "wf_act_give_user_effect",
-        "name": "wf_act_give_user_effect name",
+        "name": "EFFETTO: Assegna un effetto all'utente",
         "description": "wf_act_give_user_effect desc"
       },
       {
         "code": "wf_act_give_user_effect_sandbox",
-        "name": "wf_act_give_user_effect_sandbox name",
+        "name": "EFFETTO: Assegna un effetto all'utente (sandbox)",
         "description": "wf_act_give_user_effect_sandbox desc"
       },
       {
@@ -122413,7 +122413,7 @@
       },
       {
         "code": "wf_act_invite_group",
-        "name": "wf_act_invite_group name",
+        "name": "EFFETTO: Invita al gruppo",
         "description": "wf_act_invite_group desc"
       },
       {
@@ -122453,7 +122453,7 @@
       },
       {
         "code": "wf_act_move_furni_towards",
-        "name": "wf_act_move_furni_towards name",
+        "name": "EFFETTO: Muovi il furni verso una destinazione",
         "description": "wf_act_move_furni_towards desc"
       },
       {
@@ -122493,12 +122493,12 @@
       },
       {
         "code": "wf_act_open_ui",
-        "name": "wf_act_open_ui name",
+        "name": "EFFETTO: Apri interfaccia",
         "description": "wf_act_open_ui desc"
       },
       {
         "code": "wf_act_pet_move",
-        "name": "wf_act_pet_move name",
+        "name": "EFFETTO: Il cucciolo raggiunge il furni a piedi",
         "description": "wf_act_pet_move desc"
       },
       {
@@ -122508,7 +122508,7 @@
       },
       {
         "code": "wf_act_play_trax_sound",
-        "name": "wf_act_play_trax_sound name",
+        "name": "EFFETTO: Riproduci un suono Trax",
         "description": "wf_act_play_trax_sound desc"
       },
       {
@@ -122528,7 +122528,7 @@
       },
       {
         "code": "wf_act_remove_group",
-        "name": "wf_act_remove_group name",
+        "name": "EFFETTO: Rimuovi dal gruppo",
         "description": "wf_act_remove_group desc"
       },
       {
@@ -122573,7 +122573,7 @@
       },
       {
         "code": "wf_act_set_speech_visibility",
-        "name": "wf_act_set_speech_visibility name",
+        "name": "EFFETTO: Imposta la visibilità del parlato",
         "description": "wf_act_set_speech_visibility desc"
       },
       {
@@ -122618,7 +122618,7 @@
       },
       {
         "code": "wf_act_user_walk_to_furni",
-        "name": "wf_act_user_walk_to_furni name",
+        "name": "EFFETTO: L'utente raggiunge il furni a piedi",
         "description": "wf_act_user_walk_to_furni desc"
       },
       {
@@ -122728,12 +122728,12 @@
       },
       {
         "code": "wf_cnd_cine_camera_controlled",
-        "name": "wf_cnd_cine_camera_controlled name",
+        "name": "CONDIZIONE: La telecamera è controllata",
         "description": "wf_cnd_cine_camera_controlled desc"
       },
       {
         "code": "wf_cnd_cine_no_camera_control",
-        "name": "wf_cnd_cine_no_camera_control name",
+        "name": "CONDIZIONE NEGATIVA: La telecamera non è controllata",
         "description": "wf_cnd_cine_no_camera_control desc"
       },
       {
@@ -122853,7 +122853,7 @@
       },
       {
         "code": "wf_cnd_not_user_has_effect",
-        "name": "wf_cnd_not_user_has_effect name",
+        "name": "CONDIZIONE NEGATIVA: L'utente non ha l'effetto",
         "description": "wf_cnd_not_user_has_effect desc"
       },
       {
@@ -122913,12 +122913,12 @@
       },
       {
         "code": "wf_cnd_ui_is_open",
-        "name": "wf_cnd_ui_is_open name",
+        "name": "CONDIZIONE: L'interfaccia è aperta",
         "description": "wf_cnd_ui_is_open desc"
       },
       {
         "code": "wf_cnd_ui_not_open",
-        "name": "wf_cnd_ui_not_open name",
+        "name": "CONDIZIONE NEGATIVA: L'interfaccia non è aperta",
         "description": "wf_cnd_ui_not_open desc"
       },
       {
@@ -122933,7 +122933,7 @@
       },
       {
         "code": "wf_cnd_user_has_effect",
-        "name": "wf_cnd_user_has_effect name",
+        "name": "CONDIZIONE: L'utente ha l'effetto",
         "description": "wf_cnd_user_has_effect desc"
       },
       {
@@ -123508,12 +123508,12 @@
       },
       {
         "code": "wf_trg_cine_skip_camera",
-        "name": "wf_trg_cine_skip_camera name",
+        "name": "INNESCO: L'utente salta il controllo della telecamera",
         "description": "wf_trg_cine_skip_camera desc"
       },
       {
         "code": "wf_trg_click_context_menu",
-        "name": "wf_trg_click_context_menu name",
+        "name": "INNESCO: L'utente fa clic sul menu contestuale",
         "description": "wf_trg_click_context_menu desc"
       },
       {
@@ -123558,7 +123558,7 @@
       },
       {
         "code": "wf_trg_group_membership",
-        "name": "wf_trg_group_membership name",
+        "name": "INNESCO: L'appartenenza al gruppo è cambiata",
         "description": "wf_trg_group_membership desc"
       },
       {
@@ -123638,12 +123638,12 @@
       },
       {
         "code": "wf_trg_ui_closed",
-        "name": "wf_trg_ui_closed name",
+        "name": "INNESCO: Interfaccia chiusa",
         "description": "wf_trg_ui_closed desc"
       },
       {
         "code": "wf_trg_ui_input",
-        "name": "wf_trg_ui_input name",
+        "name": "INNESCO: Input dell'interfaccia ricevuto",
         "description": "wf_trg_ui_input desc"
       },
       {
@@ -123678,27 +123678,27 @@
       },
       {
         "code": "wf_ui_confirmation",
-        "name": "wf_ui_confirmation name",
+        "name": "Interfaccia WIRED: Conferma",
         "description": "wf_ui_confirmation desc"
       },
       {
         "code": "wf_ui_cutscene_options",
-        "name": "wf_ui_cutscene_options name",
+        "name": "Interfaccia WIRED: Opzioni della scena",
         "description": "wf_ui_cutscene_options desc"
       },
       {
         "code": "wf_ui_keyboard",
-        "name": "wf_ui_keyboard name",
+        "name": "Interfaccia WIRED: Tastiera",
         "description": "wf_ui_keyboard desc"
       },
       {
         "code": "wf_ui_notification",
-        "name": "wf_ui_notification name",
+        "name": "Interfaccia WIRED: Notifica",
         "description": "wf_ui_notification desc"
       },
       {
         "code": "wf_ui_warning",
-        "name": "wf_ui_warning name",
+        "name": "Interfaccia WIRED: Avviso",
         "description": "wf_ui_warning desc"
       },
       {
@@ -123798,7 +123798,7 @@
       },
       {
         "code": "wf_xtra_context_menu_item",
-        "name": "wf_xtra_context_menu_item name",
+        "name": "Accessorio globale WIRED: Voce del menu contestuale",
         "description": "wf_xtra_context_menu_item desc"
       },
       {

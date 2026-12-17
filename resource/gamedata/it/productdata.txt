@@ -71750,7 +71750,7 @@
     </product>
     <product code="conf_camera_disable">
         <name>
-            conf_camera_disable name
+            Disabilitatore della fotocamera
         </name>
         <description>
             conf_camera_disable desc
@@ -71790,7 +71790,7 @@
     </product>
     <product code="conf_pet_movement_disable">
         <name>
-            conf_pet_movement_disable name
+            Disabilitatore del movimento dei cuccioli
         </name>
         <description>
             conf_pet_movement_disable desc
@@ -188271,7 +188271,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_camera_fx">
         <name>
-            wf_act_cine_camera_fx name
+            EFFETTO: Effetti della telecamera
         </name>
         <description>
             wf_act_cine_camera_fx desc
@@ -188279,7 +188279,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_camera_shake">
         <name>
-            wf_act_cine_camera_shake name
+            EFFETTO: Scossa della telecamera
         </name>
         <description>
             wf_act_cine_camera_shake desc
@@ -188287,7 +188287,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_close_speech">
         <name>
-            wf_act_cine_close_speech name
+            EFFETTO: Chiudi battuta cinematografica
         </name>
         <description>
             wf_act_cine_close_speech desc
@@ -188295,7 +188295,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_control_camera">
         <name>
-            wf_act_cine_control_camera name
+            EFFETTO: Controlla la telecamera dell'utente
         </name>
         <description>
             wf_act_cine_control_camera desc
@@ -188303,7 +188303,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_darkness">
         <name>
-            wf_act_cine_darkness name
+            EFFETTO: Oscurità e riflettore
         </name>
         <description>
             wf_act_cine_darkness desc
@@ -188311,7 +188311,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_follow_object">
         <name>
-            wf_act_cine_follow_object name
+            EFFETTO: La telecamera segue un oggetto
         </name>
         <description>
             wf_act_cine_follow_object desc
@@ -188319,7 +188319,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_move_camera">
         <name>
-            wf_act_cine_move_camera name
+            EFFETTO: Sposta la telecamera in una posizione
         </name>
         <description>
             wf_act_cine_move_camera desc
@@ -188327,7 +188327,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_speech">
         <name>
-            wf_act_cine_speech name
+            EFFETTO: Battuta cinematografica
         </name>
         <description>
             wf_act_cine_speech desc
@@ -188335,7 +188335,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_stop_camera">
         <name>
-            wf_act_cine_stop_camera name
+            EFFETTO: Interrompi il controllo della telecamera
         </name>
         <description>
             wf_act_cine_stop_camera desc
@@ -188343,7 +188343,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_cine_zoom_camera">
         <name>
-            wf_act_cine_zoom_camera name
+            EFFETTO: Regola lo zoom della telecamera
         </name>
         <description>
             wf_act_cine_zoom_camera desc
@@ -188359,7 +188359,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_close_ui">
         <name>
-            wf_act_close_ui name
+            EFFETTO: Chiudi interfaccia
         </name>
         <description>
             wf_act_close_ui desc
@@ -188447,7 +188447,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_give_user_effect">
         <name>
-            wf_act_give_user_effect name
+            EFFETTO: Assegna un effetto all'utente
         </name>
         <description>
             wf_act_give_user_effect desc
@@ -188455,7 +188455,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_give_user_effect_sandbox">
         <name>
-            wf_act_give_user_effect_sandbox name
+            EFFETTO: Assegna un effetto all'utente (sandbox)
         </name>
         <description>
             wf_act_give_user_effect_sandbox desc
@@ -188479,7 +188479,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_invite_group">
         <name>
-            wf_act_invite_group name
+            EFFETTO: Invita al gruppo
         </name>
         <description>
             wf_act_invite_group desc
@@ -188543,7 +188543,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_move_furni_towards">
         <name>
-            wf_act_move_furni_towards name
+            EFFETTO: Muovi il furni verso una destinazione
         </name>
         <description>
             wf_act_move_furni_towards desc
@@ -188607,7 +188607,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_open_ui">
         <name>
-            wf_act_open_ui name
+            EFFETTO: Apri interfaccia
         </name>
         <description>
             wf_act_open_ui desc
@@ -188615,7 +188615,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_pet_move">
         <name>
-            wf_act_pet_move name
+            EFFETTO: Il cucciolo raggiunge il furni a piedi
         </name>
         <description>
             wf_act_pet_move desc
@@ -188631,7 +188631,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_play_trax_sound">
         <name>
-            wf_act_play_trax_sound name
+            EFFETTO: Riproduci un suono Trax
         </name>
         <description>
             wf_act_play_trax_sound desc
@@ -188663,7 +188663,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_remove_group">
         <name>
-            wf_act_remove_group name
+            EFFETTO: Rimuovi dal gruppo
         </name>
         <description>
             wf_act_remove_group desc
@@ -188735,7 +188735,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_set_speech_visibility">
         <name>
-            wf_act_set_speech_visibility name
+            EFFETTO: Imposta la visibilità del parlato
         </name>
         <description>
             wf_act_set_speech_visibility desc
@@ -188807,7 +188807,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_act_user_walk_to_furni">
         <name>
-            wf_act_user_walk_to_furni name
+            EFFETTO: L'utente raggiunge il furni a piedi
         </name>
         <description>
             wf_act_user_walk_to_furni desc
@@ -188983,7 +188983,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_cnd_cine_camera_controlled">
         <name>
-            wf_cnd_cine_camera_controlled name
+            CONDIZIONE: La telecamera è controllata
         </name>
         <description>
             wf_cnd_cine_camera_controlled desc
@@ -188991,7 +188991,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_cnd_cine_no_camera_control">
         <name>
-            wf_cnd_cine_no_camera_control name
+            CONDIZIONE NEGATIVA: La telecamera non è controllata
         </name>
         <description>
             wf_cnd_cine_no_camera_control desc
@@ -189183,7 +189183,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_cnd_not_user_has_effect">
         <name>
-            wf_cnd_not_user_has_effect name
+            CONDIZIONE NEGATIVA: L'utente non ha l'effetto
         </name>
         <description>
             wf_cnd_not_user_has_effect desc
@@ -189279,7 +189279,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_cnd_ui_is_open">
         <name>
-            wf_cnd_ui_is_open name
+            CONDIZIONE: L'interfaccia è aperta
         </name>
         <description>
             wf_cnd_ui_is_open desc
@@ -189287,7 +189287,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_cnd_ui_not_open">
         <name>
-            wf_cnd_ui_not_open name
+            CONDIZIONE NEGATIVA: L'interfaccia non è aperta
         </name>
         <description>
             wf_cnd_ui_not_open desc
@@ -189311,7 +189311,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_cnd_user_has_effect">
         <name>
-            wf_cnd_user_has_effect name
+            CONDIZIONE: L'utente ha l'effetto
         </name>
         <description>
             wf_cnd_user_has_effect desc
@@ -190219,7 +190219,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_trg_cine_skip_camera">
         <name>
-            wf_trg_cine_skip_camera name
+            INNESCO: L'utente salta il controllo della telecamera
         </name>
         <description>
             wf_trg_cine_skip_camera desc
@@ -190227,7 +190227,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_trg_click_context_menu">
         <name>
-            wf_trg_click_context_menu name
+            INNESCO: L'utente fa clic sul menu contestuale
         </name>
         <description>
             wf_trg_click_context_menu desc
@@ -190299,7 +190299,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_trg_group_membership">
         <name>
-            wf_trg_group_membership name
+            INNESCO: L'appartenenza al gruppo è cambiata
         </name>
         <description>
             wf_trg_group_membership desc
@@ -190427,7 +190427,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_trg_ui_closed">
         <name>
-            wf_trg_ui_closed name
+            INNESCO: Interfaccia chiusa
         </name>
         <description>
             wf_trg_ui_closed desc
@@ -190435,7 +190435,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_trg_ui_input">
         <name>
-            wf_trg_ui_input name
+            INNESCO: Input dell'interfaccia ricevuto
         </name>
         <description>
             wf_trg_ui_input desc
@@ -190491,7 +190491,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_ui_confirmation">
         <name>
-            wf_ui_confirmation name
+            Interfaccia WIRED: Conferma
         </name>
         <description>
             wf_ui_confirmation desc
@@ -190499,7 +190499,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_ui_cutscene_options">
         <name>
-            wf_ui_cutscene_options name
+            Interfaccia WIRED: Opzioni della scena
         </name>
         <description>
             wf_ui_cutscene_options desc
@@ -190507,7 +190507,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_ui_keyboard">
         <name>
-            wf_ui_keyboard name
+            Interfaccia WIRED: Tastiera
         </name>
         <description>
             wf_ui_keyboard desc
@@ -190515,7 +190515,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_ui_notification">
         <name>
-            wf_ui_notification name
+            Interfaccia WIRED: Notifica
         </name>
         <description>
             wf_ui_notification desc
@@ -190523,7 +190523,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_ui_warning">
         <name>
-            wf_ui_warning name
+            Interfaccia WIRED: Avviso
         </name>
         <description>
             wf_ui_warning desc
@@ -190683,7 +190683,7 @@ Include un ESCLUSIVO Distintivo.
     </product>
     <product code="wf_xtra_context_menu_item">
         <name>
-            wf_xtra_context_menu_item name
+            Accessorio globale WIRED: Voce del menu contestuale
         </name>
         <description>
             wf_xtra_context_menu_item desc

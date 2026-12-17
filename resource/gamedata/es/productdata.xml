@@ -71732,7 +71732,7 @@
     </product>
     <product code="conf_camera_disable">
         <name>
-            conf_camera_disable name
+            Anulador de cámara
         </name>
         <description>
             conf_camera_disable desc
@@ -71772,7 +71772,7 @@
     </product>
     <product code="conf_pet_movement_disable">
         <name>
-            conf_pet_movement_disable name
+            Anulador de movimiento de mascotas
         </name>
         <description>
             conf_pet_movement_disable desc
@@ -188301,7 +188301,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_camera_fx">
         <name>
-            wf_act_cine_camera_fx name
+            Efecto WIRED: Efectos de Cámara
         </name>
         <description>
             wf_act_cine_camera_fx desc
@@ -188309,7 +188309,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_camera_shake">
         <name>
-            wf_act_cine_camera_shake name
+            Efecto WIRED: Sacudida de Cámara
         </name>
         <description>
             wf_act_cine_camera_shake desc
@@ -188317,7 +188317,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_close_speech">
         <name>
-            wf_act_cine_close_speech name
+            Efecto WIRED: Cerrar Diálogo Cinematográfico
         </name>
         <description>
             wf_act_cine_close_speech desc
@@ -188325,7 +188325,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_control_camera">
         <name>
-            wf_act_cine_control_camera name
+            Efecto WIRED: Controlar Cámara de Usuario
         </name>
         <description>
             wf_act_cine_control_camera desc
@@ -188333,7 +188333,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_darkness">
         <name>
-            wf_act_cine_darkness name
+            Efecto WIRED: Oscuridad y Foco
         </name>
         <description>
             wf_act_cine_darkness desc
@@ -188341,7 +188341,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_follow_object">
         <name>
-            wf_act_cine_follow_object name
+            Efecto WIRED: Cámara Sigue a Objeto
         </name>
         <description>
             wf_act_cine_follow_object desc
@@ -188349,7 +188349,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_move_camera">
         <name>
-            wf_act_cine_move_camera name
+            Efecto WIRED: Mover Cámara a Ubicación
         </name>
         <description>
             wf_act_cine_move_camera desc
@@ -188357,7 +188357,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_speech">
         <name>
-            wf_act_cine_speech name
+            Efecto WIRED: Diálogo Cinematográfico
         </name>
         <description>
             wf_act_cine_speech desc
@@ -188365,7 +188365,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_stop_camera">
         <name>
-            wf_act_cine_stop_camera name
+            Efecto WIRED: Detener Control de Cámara
         </name>
         <description>
             wf_act_cine_stop_camera desc
@@ -188373,7 +188373,7 @@ Caja + Wired
     </product>
     <product code="wf_act_cine_zoom_camera">
         <name>
-            wf_act_cine_zoom_camera name
+            Efecto WIRED: Zoom de Cámara
         </name>
         <description>
             wf_act_cine_zoom_camera desc
@@ -188389,7 +188389,7 @@ Caja + Wired
     </product>
     <product code="wf_act_close_ui">
         <name>
-            wf_act_close_ui name
+            Efecto WIRED: Cerrar Interfaz
         </name>
         <description>
             wf_act_close_ui desc
@@ -188477,7 +188477,7 @@ Caja + Wired
     </product>
     <product code="wf_act_give_user_effect">
         <name>
-            wf_act_give_user_effect name
+            Efecto WIRED: Dar Efecto a Usuario
         </name>
         <description>
             wf_act_give_user_effect desc
@@ -188485,7 +188485,7 @@ Caja + Wired
     </product>
     <product code="wf_act_give_user_effect_sandbox">
         <name>
-            wf_act_give_user_effect_sandbox name
+            Efecto WIRED: Dar Efecto a Usuario (sandbox)
         </name>
         <description>
             wf_act_give_user_effect_sandbox desc
@@ -188509,7 +188509,7 @@ Caja + Wired
     </product>
     <product code="wf_act_invite_group">
         <name>
-            wf_act_invite_group name
+            Efecto WIRED: Invitar a Grupo
         </name>
         <description>
             wf_act_invite_group desc
@@ -188573,7 +188573,7 @@ Caja + Wired
     </product>
     <product code="wf_act_move_furni_towards">
         <name>
-            wf_act_move_furni_towards name
+            Efecto WIRED: Mover Furni hacia Destino
         </name>
         <description>
             wf_act_move_furni_towards desc
@@ -188637,7 +188637,7 @@ Caja + Wired
     </product>
     <product code="wf_act_open_ui">
         <name>
-            wf_act_open_ui name
+            Efecto WIRED: Abrir Interfaz
         </name>
         <description>
             wf_act_open_ui desc
@@ -188645,7 +188645,7 @@ Caja + Wired
     </product>
     <product code="wf_act_pet_move">
         <name>
-            wf_act_pet_move name
+            Efecto WIRED: Mascota Camina a Furni
         </name>
         <description>
             wf_act_pet_move desc
@@ -188661,7 +188661,7 @@ Caja + Wired
     </product>
     <product code="wf_act_play_trax_sound">
         <name>
-            wf_act_play_trax_sound name
+            Efecto WIRED: Reproducir Sonido de Trax
         </name>
         <description>
             wf_act_play_trax_sound desc
@@ -188693,7 +188693,7 @@ Caja + Wired
     </product>
     <product code="wf_act_remove_group">
         <name>
-            wf_act_remove_group name
+            Efecto WIRED: Expulsar de Grupo
         </name>
         <description>
             wf_act_remove_group desc
@@ -188765,7 +188765,7 @@ Caja + Wired
     </product>
     <product code="wf_act_set_speech_visibility">
         <name>
-            wf_act_set_speech_visibility name
+            Efecto WIRED: Configurar Visibilidad del Diálogo
         </name>
         <description>
             wf_act_set_speech_visibility desc
@@ -188837,7 +188837,7 @@ Caja + Wired
     </product>
     <product code="wf_act_user_walk_to_furni">
         <name>
-            wf_act_user_walk_to_furni name
+            Efecto WIRED: Usuario Camina a Furni
         </name>
         <description>
             wf_act_user_walk_to_furni desc
@@ -189013,7 +189013,7 @@ Caja + Wired
     </product>
     <product code="wf_cnd_cine_camera_controlled">
         <name>
-            wf_cnd_cine_camera_controlled name
+            Condición WIRED: La Cámara está Controlada
         </name>
         <description>
             wf_cnd_cine_camera_controlled desc
@@ -189021,7 +189021,7 @@ Caja + Wired
     </product>
     <product code="wf_cnd_cine_no_camera_control">
         <name>
-            wf_cnd_cine_no_camera_control name
+            Condición Negativa WIRED: La Cámara NO está Controlada
         </name>
         <description>
             wf_cnd_cine_no_camera_control desc
@@ -189205,7 +189205,7 @@ Caja + Wired
     </product>
     <product code="wf_cnd_not_user_has_effect">
         <name>
-            wf_cnd_not_user_has_effect name
+            Condición Negativa WIRED: Usuario NO Tiene Efecto
         </name>
         <description>
             wf_cnd_not_user_has_effect desc
@@ -189301,7 +189301,7 @@ Caja + Wired
     </product>
     <product code="wf_cnd_ui_is_open">
         <name>
-            wf_cnd_ui_is_open name
+            Condición WIRED: La Interfaz está Abierta
         </name>
         <description>
             wf_cnd_ui_is_open desc
@@ -189309,7 +189309,7 @@ Caja + Wired
     </product>
     <product code="wf_cnd_ui_not_open">
         <name>
-            wf_cnd_ui_not_open name
+            Condición Negativa WIRED: La Interfaz NO está Abierta
         </name>
         <description>
             wf_cnd_ui_not_open desc
@@ -189333,7 +189333,7 @@ Caja + Wired
     </product>
     <product code="wf_cnd_user_has_effect">
         <name>
-            wf_cnd_user_has_effect name
+            Condición WIRED: Usuario Tiene Efecto
         </name>
         <description>
             wf_cnd_user_has_effect desc
@@ -189525,7 +189525,7 @@ Caja + Wired
     </product>
     <product code="wf_fx_firegate">
         <name>
-            Fire Gate
+            Muro de Llamas
         </name>
         <description>
             wf_fx_firegate desc
@@ -190241,7 +190241,7 @@ Caja + Wired
     </product>
     <product code="wf_trg_cine_skip_camera">
         <name>
-            wf_trg_cine_skip_camera name
+            Causante WIRED: Usuario Salta el Control de Cámara
         </name>
         <description>
             wf_trg_cine_skip_camera desc
@@ -190249,7 +190249,7 @@ Caja + Wired
     </product>
     <product code="wf_trg_click_context_menu">
         <name>
-            wf_trg_click_context_menu name
+            Causante WIRED: Usuario hace Clic en Menú Contextual
         </name>
         <description>
             wf_trg_click_context_menu desc
@@ -190321,7 +190321,7 @@ Caja + Wired
     </product>
     <product code="wf_trg_group_membership">
         <name>
-            wf_trg_group_membership name
+            Causante WIRED: Cambios de Pertenencia al Grupo
         </name>
         <description>
             wf_trg_group_membership desc
@@ -190449,7 +190449,7 @@ Caja + Wired
     </product>
     <product code="wf_trg_ui_closed">
         <name>
-            wf_trg_ui_closed name
+            Causante WIRED: Interfaz Cerrada
         </name>
         <description>
             wf_trg_ui_closed desc
@@ -190457,7 +190457,7 @@ Caja + Wired
     </product>
     <product code="wf_trg_ui_input">
         <name>
-            wf_trg_ui_input name
+            Causante WIRED: Entrada de Interfaz Recibida
         </name>
         <description>
             wf_trg_ui_input desc
@@ -190497,7 +190497,7 @@ Caja + Wired
     </product>
     <product code="wf_ui_confirmation">
         <name>
-            wf_ui_confirmation name
+            Interfaz WIRED: Confirmación
         </name>
         <description>
             wf_ui_confirmation desc
@@ -190505,7 +190505,7 @@ Caja + Wired
     </product>
     <product code="wf_ui_cutscene_options">
         <name>
-            wf_ui_cutscene_options name
+            Interfaz WIRED: Opciones de Escena
         </name>
         <description>
             wf_ui_cutscene_options desc
@@ -190513,7 +190513,7 @@ Caja + Wired
     </product>
     <product code="wf_ui_keyboard">
         <name>
-            wf_ui_keyboard name
+            Interfaz WIRED: Teclado
         </name>
         <description>
             wf_ui_keyboard desc
@@ -190521,7 +190521,7 @@ Caja + Wired
     </product>
     <product code="wf_ui_notification">
         <name>
-            wf_ui_notification name
+            Interfaz WIRED: Notificación
         </name>
         <description>
             wf_ui_notification desc
@@ -190529,7 +190529,7 @@ Caja + Wired
     </product>
     <product code="wf_ui_warning">
         <name>
-            wf_ui_warning name
+            Interfaz WIRED: Advertencia
         </name>
         <description>
             wf_ui_warning desc
@@ -190689,7 +190689,7 @@ Caja + Wired
     </product>
     <product code="wf_xtra_context_menu_item">
         <name>
-            wf_xtra_context_menu_item name
+            Complemento Global WIRED: Elemento del Menú Contextual
         </name>
         <description>
             wf_xtra_context_menu_item desc
@@ -190919,7 +190919,7 @@ Caja + Wired
     </product>
     <product code="wf_xtra_var_web_api">
         <name>
-            Complemento de Variable Global: Web API
+            Complemento de Variable Global WIRED: Web API
         </name>
         <description>
             wf_xtra_var_web_api desc
@@ -190927,7 +190927,7 @@ Caja + Wired
     </product>
     <product code="wf_xtra_varfx_boss">
         <name>
-            Variable FX: Barra de Vida Superior
+            Variable FX WIRED: Barra de Vida de Jefe
         </name>
         <description>
             wf_xtra_varfx_boss desc
@@ -190935,7 +190935,7 @@ Caja + Wired
     </product>
     <product code="wf_xtra_varfx_hp">
         <name>
-            Variable FX: Puntos de Vida
+            Variable FX WIRED: Puntos de Vida
         </name>
         <description>
             wf_xtra_varfx_hp desc
@@ -190943,7 +190943,7 @@ Caja + Wired
     </product>
     <product code="wf_xtra_varfx_levelling">
         <name>
-            Variable FX: Progreso de Nivel
+            Variable FX WIRED: Progreso de Nivel
         </name>
         <description>
             wf_xtra_varfx_levelling desc
@@ -190951,7 +190951,7 @@ Caja + Wired
     </product>
     <product code="wf_xtra_varfx_number">
         <name>
-            Variable FX: Visualizador Numérico
+            Variable FX WIRED: Visualizador Numérico
         </name>
         <description>
             wf_xtra_varfx_number desc
@@ -190959,7 +190959,7 @@ Caja + Wired
     </product>
     <product code="wf_xtra_varfx_prog">
         <name>
-            Variable FX: Barra de Progreso
+            Variable FX WIRED: Barra de Progreso
         </name>
         <description>
             wf_xtra_varfx_prog desc
@@ -190967,7 +190967,7 @@ Caja + Wired
     </product>
     <product code="wf_xtra_varfx_status">
         <name>
-            Variable FX: Barra de Estado
+            Variable FX WIRED: Barra de Estado
         </name>
         <description>
             wf_xtra_varfx_status desc
@@ -195513,7 +195513,7 @@ Caja + Wired
     </product>
     <product code="xmas_c16_woodfloor">
         <name>
-            Piso de madera pulida.
+            Suelo de Madera Pulida
         </name>
         <description>
             Hecho por elfos
@@ -195925,7 +195925,7 @@ Caja + Wired
     </product>
     <product code="xmas_c17_smallpavement">
         <name>
-            Bloques victorianos versátiles
+            Bloque Victorianos Versátil
         </name>
         <description>
             xmas_c17_smallpavement desc

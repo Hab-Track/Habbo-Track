@@ -70600,7 +70600,7 @@
     </product>
     <product code="conf_camera_disable">
         <name>
-            conf_camera_disable name
+            Camera-uitschakelaar
         </name>
         <description>
             conf_camera_disable desc
@@ -70640,7 +70640,7 @@
     </product>
     <product code="conf_pet_movement_disable">
         <name>
-            conf_pet_movement_disable name
+            Huisdierbeweging-uitschakelaar
         </name>
         <description>
             conf_pet_movement_disable desc
@@ -188436,7 +188436,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_camera_fx">
         <name>
-            wf_act_cine_camera_fx name
+            WIRED Reactie: Camera-effecten
         </name>
         <description>
             wf_act_cine_camera_fx desc
@@ -188444,7 +188444,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_camera_shake">
         <name>
-            wf_act_cine_camera_shake name
+            WIRED Reactie: Cameratrilling
         </name>
         <description>
             wf_act_cine_camera_shake desc
@@ -188452,7 +188452,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_close_speech">
         <name>
-            wf_act_cine_close_speech name
+            WIRED Reactie: Cinematische tekstballon sluiten
         </name>
         <description>
             wf_act_cine_close_speech desc
@@ -188460,7 +188460,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_control_camera">
         <name>
-            wf_act_cine_control_camera name
+            WIRED Reactie: Camera van gebruiker besturen
         </name>
         <description>
             wf_act_cine_control_camera desc
@@ -188468,7 +188468,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_darkness">
         <name>
-            wf_act_cine_darkness name
+            WIRED Reactie: Duisternis en spotlicht
         </name>
         <description>
             wf_act_cine_darkness desc
@@ -188476,7 +188476,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_follow_object">
         <name>
-            wf_act_cine_follow_object name
+            WIRED Reactie: Camera volgt object
         </name>
         <description>
             wf_act_cine_follow_object desc
@@ -188484,7 +188484,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_move_camera">
         <name>
-            wf_act_cine_move_camera name
+            WIRED Reactie: Camera naar locatie verplaatsen
         </name>
         <description>
             wf_act_cine_move_camera desc
@@ -188492,7 +188492,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_speech">
         <name>
-            wf_act_cine_speech name
+            WIRED Reactie: Cinematische tekstballon
         </name>
         <description>
             wf_act_cine_speech desc
@@ -188500,7 +188500,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_stop_camera">
         <name>
-            wf_act_cine_stop_camera name
+            WIRED Reactie: Camerabesturing stoppen
         </name>
         <description>
             wf_act_cine_stop_camera desc
@@ -188508,7 +188508,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_cine_zoom_camera">
         <name>
-            wf_act_cine_zoom_camera name
+            WIRED Reactie: Camera zoomen
         </name>
         <description>
             wf_act_cine_zoom_camera desc
@@ -188524,7 +188524,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_close_ui">
         <name>
-            wf_act_close_ui name
+            WIRED Reactie: Venster sluiten
         </name>
         <description>
             wf_act_close_ui desc
@@ -188612,7 +188612,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_give_user_effect">
         <name>
-            wf_act_give_user_effect name
+            WIRED Reactie: Gebruiker een effect geven
         </name>
         <description>
             wf_act_give_user_effect desc
@@ -188620,7 +188620,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_give_user_effect_sandbox">
         <name>
-            wf_act_give_user_effect_sandbox name
+            WIRED Reactie: Gebruiker een effect geven (sandbox)
         </name>
         <description>
             wf_act_give_user_effect_sandbox desc
@@ -188644,7 +188644,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_invite_group">
         <name>
-            wf_act_invite_group name
+            WIRED Reactie: Uitnodigen voor groep
         </name>
         <description>
             wf_act_invite_group desc
@@ -188708,7 +188708,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_move_furni_towards">
         <name>
-            wf_act_move_furni_towards name
+            WIRED Reactie: Meubi richting een doel verplaatsen
         </name>
         <description>
             wf_act_move_furni_towards desc
@@ -188772,7 +188772,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_open_ui">
         <name>
-            wf_act_open_ui name
+            WIRED Reactie: Venster openen
         </name>
         <description>
             wf_act_open_ui desc
@@ -188780,7 +188780,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_pet_move">
         <name>
-            wf_act_pet_move name
+            WIRED Reactie: Huisdier loopt naar meubi
         </name>
         <description>
             wf_act_pet_move desc
@@ -188796,7 +188796,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_play_trax_sound">
         <name>
-            wf_act_play_trax_sound name
+            WIRED Reactie: Trax-geluid afspelen
         </name>
         <description>
             wf_act_play_trax_sound desc
@@ -188828,7 +188828,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_remove_group">
         <name>
-            wf_act_remove_group name
+            WIRED Reactie: Uit groep verwijderen
         </name>
         <description>
             wf_act_remove_group desc
@@ -188900,7 +188900,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_set_speech_visibility">
         <name>
-            wf_act_set_speech_visibility name
+            WIRED Reactie: Zichtbaarheid van spraak instellen
         </name>
         <description>
             wf_act_set_speech_visibility desc
@@ -188972,7 +188972,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_act_user_walk_to_furni">
         <name>
-            wf_act_user_walk_to_furni name
+            WIRED Reactie: Gebruiker loopt naar meubi
         </name>
         <description>
             wf_act_user_walk_to_furni desc
@@ -189148,7 +189148,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_cnd_cine_camera_controlled">
         <name>
-            wf_cnd_cine_camera_controlled name
+            WIRED Voorwaarde: Camera wordt bestuurd
         </name>
         <description>
             wf_cnd_cine_camera_controlled desc
@@ -189156,7 +189156,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_cnd_cine_no_camera_control">
         <name>
-            wf_cnd_cine_no_camera_control name
+            WIRED Negatieve Voorwaarde: Camera wordt niet bestuurd
         </name>
         <description>
             wf_cnd_cine_no_camera_control desc
@@ -189340,7 +189340,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_cnd_not_user_has_effect">
         <name>
-            wf_cnd_not_user_has_effect name
+            WIRED Negatieve Voorwaarde: Gebruiker heeft het effect niet
         </name>
         <description>
             wf_cnd_not_user_has_effect desc
@@ -189436,7 +189436,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_cnd_ui_is_open">
         <name>
-            wf_cnd_ui_is_open name
+            WIRED Voorwaarde: Venster is open
         </name>
         <description>
             wf_cnd_ui_is_open desc
@@ -189444,7 +189444,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_cnd_ui_not_open">
         <name>
-            wf_cnd_ui_not_open name
+            WIRED Negatieve Voorwaarde: Venster is niet open
         </name>
         <description>
             wf_cnd_ui_not_open desc
@@ -189468,7 +189468,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_cnd_user_has_effect">
         <name>
-            wf_cnd_user_has_effect name
+            WIRED Voorwaarde: Gebruiker heeft het effect
         </name>
         <description>
             wf_cnd_user_has_effect desc
@@ -190376,7 +190376,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_trg_cine_skip_camera">
         <name>
-            wf_trg_cine_skip_camera name
+            WIRED Actie: Gebruiker slaat camerabesturing over
         </name>
         <description>
             wf_trg_cine_skip_camera desc
@@ -190384,7 +190384,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_trg_click_context_menu">
         <name>
-            wf_trg_click_context_menu name
+            WIRED Actie: Gebruiker klikt in het contextmenu
         </name>
         <description>
             wf_trg_click_context_menu desc
@@ -190456,7 +190456,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_trg_group_membership">
         <name>
-            wf_trg_group_membership name
+            WIRED Actie: Groepslidmaatschap gewijzigd
         </name>
         <description>
             wf_trg_group_membership desc
@@ -190584,7 +190584,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_trg_ui_closed">
         <name>
-            wf_trg_ui_closed name
+            WIRED Actie: Venster gesloten
         </name>
         <description>
             wf_trg_ui_closed desc
@@ -190592,7 +190592,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_trg_ui_input">
         <name>
-            wf_trg_ui_input name
+            WIRED Actie: Invoer via venster ontvangen
         </name>
         <description>
             wf_trg_ui_input desc
@@ -190648,7 +190648,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_ui_confirmation">
         <name>
-            wf_ui_confirmation name
+            WIRED-Venster: Bevestiging
         </name>
         <description>
             wf_ui_confirmation desc
@@ -190656,7 +190656,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_ui_cutscene_options">
         <name>
-            wf_ui_cutscene_options name
+            WIRED-Venster: Opties voor cutscenes
         </name>
         <description>
             wf_ui_cutscene_options desc
@@ -190664,7 +190664,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_ui_keyboard">
         <name>
-            wf_ui_keyboard name
+            WIRED-Venster: Toetsenbord
         </name>
         <description>
             wf_ui_keyboard desc
@@ -190672,7 +190672,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_ui_notification">
         <name>
-            wf_ui_notification name
+            WIRED-Venster: Melding
         </name>
         <description>
             wf_ui_notification desc
@@ -190680,7 +190680,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_ui_warning">
         <name>
-            wf_ui_warning name
+            WIRED-Venster: Waarschuwing
         </name>
         <description>
             wf_ui_warning desc
@@ -190840,7 +190840,7 @@ Enkel tijdelijk beschikbaar via een directe aankoop.
     </product>
     <product code="wf_xtra_context_menu_item">
         <name>
-            wf_xtra_context_menu_item name
+            Globale WIRED-add-on: Contextmenu-item
         </name>
         <description>
             wf_xtra_context_menu_item desc

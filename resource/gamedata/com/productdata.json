@@ -47023,7 +47023,7 @@
       },
       {
         "code": "conf_camera_disable",
-        "name": "conf_camera_disable name",
+        "name": "Camera Disabler",
         "description": "conf_camera_disable desc"
       },
       {
@@ -47048,7 +47048,7 @@
       },
       {
         "code": "conf_pet_movement_disable",
-        "name": "conf_pet_movement_disable name",
+        "name": "Pet Movement Disabler",
         "description": "conf_pet_movement_disable desc"
       },
       {
@@ -47973,13 +47973,13 @@
       },
       {
         "code": "crystal_r26_icecream_bd",
-        "name": "crystal_r26_icecreammaker name",
+        "name": "Crystal Clear Ice Cream Maker",
         "description": ""
       },
       {
         "code": "crystal_r26_icecreammaker",
-        "name": "crystal_r26_icecreammaker name",
-        "description": "crystal_r26_icecreammaker desc"
+        "name": "Crystal Clear Ice Cream Maker",
+        "description": "Crystal Clear Ice Cream Maker"
       },
       {
         "code": "crystal_r26_vase",
@@ -129288,52 +129288,52 @@
       },
       {
         "code": "wf_act_cine_camera_fx",
-        "name": "wf_act_cine_camera_fx name",
+        "name": "WIRED Effect: Camera FX",
         "description": "wf_act_cine_camera_fx desc"
       },
       {
         "code": "wf_act_cine_camera_shake",
-        "name": "wf_act_cine_camera_shake name",
+        "name": "WIRED Effect: Camera Shake",
         "description": "wf_act_cine_camera_shake desc"
       },
       {
         "code": "wf_act_cine_close_speech",
-        "name": "wf_act_cine_close_speech name",
+        "name": "WIRED Effect: Close Cinematic Speech",
         "description": "wf_act_cine_close_speech desc"
       },
       {
         "code": "wf_act_cine_control_camera",
-        "name": "wf_act_cine_control_camera name",
+        "name": "WIRED Effect: Control User Camera",
         "description": "wf_act_cine_control_camera desc"
       },
       {
         "code": "wf_act_cine_darkness",
-        "name": "wf_act_cine_darkness name",
+        "name": "WIRED Effect: Darkness & Spotlight",
         "description": "wf_act_cine_darkness desc"
       },
       {
         "code": "wf_act_cine_follow_object",
-        "name": "wf_act_cine_follow_object name",
+        "name": "WIRED Effect: Camera Follows Object",
         "description": "wf_act_cine_follow_object desc"
       },
       {
         "code": "wf_act_cine_move_camera",
-        "name": "wf_act_cine_move_camera name",
+        "name": "WIRED Effect: Move Camera to Location",
         "description": "wf_act_cine_move_camera desc"
       },
       {
         "code": "wf_act_cine_speech",
-        "name": "wf_act_cine_speech name",
+        "name": "WIRED Effect: Cinematic Speech",
         "description": "wf_act_cine_speech desc"
       },
       {
         "code": "wf_act_cine_stop_camera",
-        "name": "wf_act_cine_stop_camera name",
+        "name": "WIRED Effect: Stop Camera Control",
         "description": "wf_act_cine_stop_camera desc"
       },
       {
         "code": "wf_act_cine_zoom_camera",
-        "name": "wf_act_cine_zoom_camera name",
+        "name": "WIRED Effect: Zoom Camera",
         "description": "wf_act_cine_zoom_camera desc"
       },
       {
@@ -129343,7 +129343,7 @@
       },
       {
         "code": "wf_act_close_ui",
-        "name": "wf_act_close_ui name",
+        "name": "WIRED Effect: Close UI",
         "description": "wf_act_close_ui desc"
       },
       {
@@ -129398,12 +129398,12 @@
       },
       {
         "code": "wf_act_give_user_effect",
-        "name": "wf_act_give_user_effect name",
+        "name": "WIRED Effect: Give User Effect",
         "description": "wf_act_give_user_effect desc"
       },
       {
         "code": "wf_act_give_user_effect_sandbox",
-        "name": "wf_act_give_user_effect_sandbox name",
+        "name": "WIRED Effect: Give User Effect (sandbox)",
         "description": "wf_act_give_user_effect_sandbox desc"
       },
       {
@@ -129418,7 +129418,7 @@
       },
       {
         "code": "wf_act_invite_group",
-        "name": "wf_act_invite_group name",
+        "name": "WIRED Effect: Invite to group",
         "description": "wf_act_invite_group desc"
       },
       {
@@ -129458,7 +129458,7 @@
       },
       {
         "code": "wf_act_move_furni_towards",
-        "name": "wf_act_move_furni_towards name",
+        "name": "WIRED Effect: Move Furni Towards",
         "description": "wf_act_move_furni_towards desc"
       },
       {
@@ -129498,12 +129498,12 @@
       },
       {
         "code": "wf_act_open_ui",
-        "name": "wf_act_open_ui name",
+        "name": "WIRED Effect: Open UI",
         "description": "wf_act_open_ui desc"
       },
       {
         "code": "wf_act_pet_move",
-        "name": "wf_act_pet_move name",
+        "name": "WIRED Effect: Pet walks to Furni",
         "description": "wf_act_pet_move desc"
       },
       {
@@ -129513,7 +129513,7 @@
       },
       {
         "code": "wf_act_play_trax_sound",
-        "name": "wf_act_play_trax_sound name",
+        "name": "WIRED Effect: Play Trax Sound",
         "description": "wf_act_play_trax_sound desc"
       },
       {
@@ -129533,7 +129533,7 @@
       },
       {
         "code": "wf_act_remove_group",
-        "name": "wf_act_remove_group name",
+        "name": "WIRED Effect: Remove from group",
         "description": "wf_act_remove_group desc"
       },
       {
@@ -129578,7 +129578,7 @@
       },
       {
         "code": "wf_act_set_speech_visibility",
-        "name": "wf_act_set_speech_visibility name",
+        "name": "WIRED Effect: Set Speech Visibility",
         "description": "wf_act_set_speech_visibility desc"
       },
       {
@@ -129623,7 +129623,7 @@
       },
       {
         "code": "wf_act_user_walk_to_furni",
-        "name": "wf_act_user_walk_to_furni name",
+        "name": "WIRED Effect: User walks to Furni",
         "description": "wf_act_user_walk_to_furni desc"
       },
       {
@@ -129733,12 +129733,12 @@
       },
       {
         "code": "wf_cnd_cine_camera_controlled",
-        "name": "wf_cnd_cine_camera_controlled name",
+        "name": "WIRED Condition: Camera is Controlled",
         "description": "wf_cnd_cine_camera_controlled desc"
       },
       {
         "code": "wf_cnd_cine_no_camera_control",
-        "name": "wf_cnd_cine_no_camera_control name",
+        "name": "WIRED Negative Condition: Camera Is Not Controlled",
         "description": "wf_cnd_cine_no_camera_control desc"
       },
       {
@@ -129853,7 +129853,7 @@
       },
       {
         "code": "wf_cnd_not_user_has_effect",
-        "name": "wf_cnd_not_user_has_effect name",
+        "name": "WIRED Negative Condition: User Does Not Have Effect",
         "description": "wf_cnd_not_user_has_effect desc"
       },
       {
@@ -129913,12 +129913,12 @@
       },
       {
         "code": "wf_cnd_ui_is_open",
-        "name": "wf_cnd_ui_is_open name",
+        "name": "WIRED Condition: UI is open",
         "description": "wf_cnd_ui_is_open desc"
       },
       {
         "code": "wf_cnd_ui_not_open",
-        "name": "wf_cnd_ui_not_open name",
+        "name": "WIRED Negative Condition: UI Is Not Open",
         "description": "wf_cnd_ui_not_open desc"
       },
       {
@@ -129933,7 +129933,7 @@
       },
       {
         "code": "wf_cnd_user_has_effect",
-        "name": "wf_cnd_user_has_effect name",
+        "name": "WIRED Condition: User Has Effect",
         "description": "wf_cnd_user_has_effect desc"
       },
       {
@@ -130508,12 +130508,12 @@
       },
       {
         "code": "wf_trg_cine_skip_camera",
-        "name": "wf_trg_cine_skip_camera name",
+        "name": "WIRED Trigger: User Skips Camera Control",
         "description": "wf_trg_cine_skip_camera desc"
       },
       {
         "code": "wf_trg_click_context_menu",
-        "name": "wf_trg_click_context_menu name",
+        "name": "WIRED Trigger: User clicks context menu",
         "description": "wf_trg_click_context_menu desc"
       },
       {
@@ -130558,7 +130558,7 @@
       },
       {
         "code": "wf_trg_group_membership",
-        "name": "wf_trg_group_membership name",
+        "name": "WIRED Trigger: Group membership changed",
         "description": "wf_trg_group_membership desc"
       },
       {
@@ -130638,12 +130638,12 @@
       },
       {
         "code": "wf_trg_ui_closed",
-        "name": "wf_trg_ui_closed name",
+        "name": "WIRED Trigger: UI Closed",
         "description": "wf_trg_ui_closed desc"
       },
       {
         "code": "wf_trg_ui_input",
-        "name": "wf_trg_ui_input name",
+        "name": "WIRED Trigger: UI Input received",
         "description": "wf_trg_ui_input desc"
       },
       {
@@ -130678,27 +130678,27 @@
       },
       {
         "code": "wf_ui_confirmation",
-        "name": "wf_ui_confirmation name",
+        "name": "WIRED UI: Confirmation",
         "description": "wf_ui_confirmation desc"
       },
       {
         "code": "wf_ui_cutscene_options",
-        "name": "wf_ui_cutscene_options name",
+        "name": "WIRED UI: Cutscene Options",
         "description": "wf_ui_cutscene_options desc"
       },
       {
         "code": "wf_ui_keyboard",
-        "name": "wf_ui_keyboard name",
+        "name": "WIRED UI: Keyboard",
         "description": "wf_ui_keyboard desc"
       },
       {
         "code": "wf_ui_notification",
-        "name": "wf_ui_notification name",
+        "name": "WIRED UI: Notification",
         "description": "wf_ui_notification desc"
       },
       {
         "code": "wf_ui_warning",
-        "name": "wf_ui_warning name",
+        "name": "WIRED UI: Warning",
         "description": "wf_ui_warning desc"
       },
       {
@@ -130798,7 +130798,7 @@
       },
       {
         "code": "wf_xtra_context_menu_item",
-        "name": "wf_xtra_context_menu_item name",
+        "name": "WIRED Global Add-on: Context Menu Item",
         "description": "wf_xtra_context_menu_item desc"
       },
       {

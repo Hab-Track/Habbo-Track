@@ -47638,7 +47638,7 @@
       },
       {
         "code": "conf_camera_disable",
-        "name": "conf_camera_disable name",
+        "name": "Kamera engelleyici",
         "description": "conf_camera_disable desc"
       },
       {
@@ -47663,7 +47663,7 @@
       },
       {
         "code": "conf_pet_movement_disable",
-        "name": "conf_pet_movement_disable name",
+        "name": "Evcil hayvan hareket engelleyicisi",
         "description": "conf_pet_movement_disable desc"
       },
       {
@@ -132313,52 +132313,52 @@
       },
       {
         "code": "wf_act_cine_camera_fx",
-        "name": "wf_act_cine_camera_fx name",
+        "name": "DÜZENEKLİ Efekt: Kamera efektleri",
         "description": "wf_act_cine_camera_fx desc"
       },
       {
         "code": "wf_act_cine_camera_shake",
-        "name": "wf_act_cine_camera_shake name",
+        "name": "DÜZENEKLİ Efekt: Kamera sarsıntısı",
         "description": "wf_act_cine_camera_shake desc"
       },
       {
         "code": "wf_act_cine_close_speech",
-        "name": "wf_act_cine_close_speech name",
+        "name": "DÜZENEKLİ Efekt: Sinematik konuşmayı kapat",
         "description": "wf_act_cine_close_speech desc"
       },
       {
         "code": "wf_act_cine_control_camera",
-        "name": "wf_act_cine_control_camera name",
+        "name": "DÜZENEKLİ Efekt: Kullanıcının kamerasını kontrol et",
         "description": "wf_act_cine_control_camera desc"
       },
       {
         "code": "wf_act_cine_darkness",
-        "name": "wf_act_cine_darkness name",
+        "name": "DÜZENEKLİ Efekt: Karanlık ve spot ışığı",
         "description": "wf_act_cine_darkness desc"
       },
       {
         "code": "wf_act_cine_follow_object",
-        "name": "wf_act_cine_follow_object name",
+        "name": "DÜZENEKLİ Efekt: Kamera nesneyi takip eder",
         "description": "wf_act_cine_follow_object desc"
       },
       {
         "code": "wf_act_cine_move_camera",
-        "name": "wf_act_cine_move_camera name",
+        "name": "DÜZENEKLİ Efekt: Kamerayı bir konuma taşı",
         "description": "wf_act_cine_move_camera desc"
       },
       {
         "code": "wf_act_cine_speech",
-        "name": "wf_act_cine_speech name",
+        "name": "DÜZENEKLİ Efekt: Sinematik konuşma",
         "description": "wf_act_cine_speech desc"
       },
       {
         "code": "wf_act_cine_stop_camera",
-        "name": "wf_act_cine_stop_camera name",
+        "name": "DÜZENEKLİ Efekt: Kamera kontrolünü durdur",
         "description": "wf_act_cine_stop_camera desc"
       },
       {
         "code": "wf_act_cine_zoom_camera",
-        "name": "wf_act_cine_zoom_camera name",
+        "name": "DÜZENEKLİ Efekt: Kameranın yakınlaştırmasını ayarla",
         "description": "wf_act_cine_zoom_camera desc"
       },
       {
@@ -132368,7 +132368,7 @@
       },
       {
         "code": "wf_act_close_ui",
-        "name": "wf_act_close_ui name",
+        "name": "DÜZENEKLİ Efekt: Arayüzü kapat",
         "description": "wf_act_close_ui desc"
       },
       {
@@ -132423,12 +132423,12 @@
       },
       {
         "code": "wf_act_give_user_effect",
-        "name": "wf_act_give_user_effect name",
+        "name": "DÜZENEKLİ Efekt: Kullanıcıya efekt ver",
         "description": "wf_act_give_user_effect desc"
       },
       {
         "code": "wf_act_give_user_effect_sandbox",
-        "name": "wf_act_give_user_effect_sandbox name",
+        "name": "DÜZENEKLİ Efekt: Kullanıcıya efekt ver (sanal alan)",
         "description": "wf_act_give_user_effect_sandbox desc"
       },
       {
@@ -132443,7 +132443,7 @@
       },
       {
         "code": "wf_act_invite_group",
-        "name": "wf_act_invite_group name",
+        "name": "DÜZENEKLİ Efekt: Gruba davet et",
         "description": "wf_act_invite_group desc"
       },
       {
@@ -132483,7 +132483,7 @@
       },
       {
         "code": "wf_act_move_furni_towards",
-        "name": "wf_act_move_furni_towards name",
+        "name": "DÜZENEKLİ Efekt: Mobiyi hedefe doğru taşı",
         "description": "wf_act_move_furni_towards desc"
       },
       {
@@ -132523,12 +132523,12 @@
       },
       {
         "code": "wf_act_open_ui",
-        "name": "wf_act_open_ui name",
+        "name": "DÜZENEKLİ Efekt: Arayüzü aç",
         "description": "wf_act_open_ui desc"
       },
       {
         "code": "wf_act_pet_move",
-        "name": "wf_act_pet_move name",
+        "name": "DÜZENEKLİ Efekt: Evcil hayvan mobiye yürür",
         "description": "wf_act_pet_move desc"
       },
       {
@@ -132538,7 +132538,7 @@
       },
       {
         "code": "wf_act_play_trax_sound",
-        "name": "wf_act_play_trax_sound name",
+        "name": "DÜZENEKLİ Efekt: Trax sesi çal",
         "description": "wf_act_play_trax_sound desc"
       },
       {
@@ -132558,7 +132558,7 @@
       },
       {
         "code": "wf_act_remove_group",
-        "name": "wf_act_remove_group name",
+        "name": "DÜZENEKLİ Efekt: Gruptan çıkar",
         "description": "wf_act_remove_group desc"
       },
       {
@@ -132603,7 +132603,7 @@
       },
       {
         "code": "wf_act_set_speech_visibility",
-        "name": "wf_act_set_speech_visibility name",
+        "name": "DÜZENEKLİ Efekt: Konuşmanın görünürlüğünü ayarla",
         "description": "wf_act_set_speech_visibility desc"
       },
       {
@@ -132648,7 +132648,7 @@
       },
       {
         "code": "wf_act_user_walk_to_furni",
-        "name": "wf_act_user_walk_to_furni name",
+        "name": "DÜZENEKLİ Efekt: Kullanıcı mobiye yürür",
         "description": "wf_act_user_walk_to_furni desc"
       },
       {
@@ -132758,12 +132758,12 @@
       },
       {
         "code": "wf_cnd_cine_camera_controlled",
-        "name": "wf_cnd_cine_camera_controlled name",
+        "name": "DÜZENEKLİ Koşul: Kamera kontrol ediliyor",
         "description": "wf_cnd_cine_camera_controlled desc"
       },
       {
         "code": "wf_cnd_cine_no_camera_control",
-        "name": "wf_cnd_cine_no_camera_control name",
+        "name": "Düzenekli Negatif Koşul: Kamera kontrol edilmiyor",
         "description": "wf_cnd_cine_no_camera_control desc"
       },
       {
@@ -132878,7 +132878,7 @@
       },
       {
         "code": "wf_cnd_not_user_has_effect",
-        "name": "wf_cnd_not_user_has_effect name",
+        "name": "Düzenekli Negatif Koşul: Kullanıcıda efekt yok",
         "description": "wf_cnd_not_user_has_effect desc"
       },
       {
@@ -132938,12 +132938,12 @@
       },
       {
         "code": "wf_cnd_ui_is_open",
-        "name": "wf_cnd_ui_is_open name",
+        "name": "DÜZENEKLİ Koşul: Arayüz açık",
         "description": "wf_cnd_ui_is_open desc"
       },
       {
         "code": "wf_cnd_ui_not_open",
-        "name": "wf_cnd_ui_not_open name",
+        "name": "Düzenekli Negatif Koşul: Arayüz açık değil",
         "description": "wf_cnd_ui_not_open desc"
       },
       {
@@ -132958,7 +132958,7 @@
       },
       {
         "code": "wf_cnd_user_has_effect",
-        "name": "wf_cnd_user_has_effect name",
+        "name": "DÜZENEKLİ Koşul: Kullanıcıda efekt var",
         "description": "wf_cnd_user_has_effect desc"
       },
       {
@@ -133533,12 +133533,12 @@
       },
       {
         "code": "wf_trg_cine_skip_camera",
-        "name": "wf_trg_cine_skip_camera name",
+        "name": "DÜZENEKLİ Tetikleyici: Kullanıcı kamera kontrolünü atlar",
         "description": "wf_trg_cine_skip_camera desc"
       },
       {
         "code": "wf_trg_click_context_menu",
-        "name": "wf_trg_click_context_menu name",
+        "name": "DÜZENEKLİ Tetikleyici: Kullanıcı bağlam menüsüne tıklar",
         "description": "wf_trg_click_context_menu desc"
       },
       {
@@ -133583,7 +133583,7 @@
       },
       {
         "code": "wf_trg_group_membership",
-        "name": "wf_trg_group_membership name",
+        "name": "DÜZENEKLİ Tetikleyici: Grup üyeliği değişti",
         "description": "wf_trg_group_membership desc"
       },
       {
@@ -133663,12 +133663,12 @@
       },
       {
         "code": "wf_trg_ui_closed",
-        "name": "wf_trg_ui_closed name",
+        "name": "DÜZENEKLİ Tetikleyici: Arayüz kapatıldı",
         "description": "wf_trg_ui_closed desc"
       },
       {
         "code": "wf_trg_ui_input",
-        "name": "wf_trg_ui_input name",
+        "name": "DÜZENEKLİ Tetikleyici: Arayüz girdisi alındı",
         "description": "wf_trg_ui_input desc"
       },
       {
@@ -133703,27 +133703,27 @@
       },
       {
         "code": "wf_ui_confirmation",
-        "name": "wf_ui_confirmation name",
+        "name": "Düzenek arayüzü: Onay",
         "description": "wf_ui_confirmation desc"
       },
       {
         "code": "wf_ui_cutscene_options",
-        "name": "wf_ui_cutscene_options name",
+        "name": "Düzenek arayüzü: Ara sahne seçenekleri",
         "description": "wf_ui_cutscene_options desc"
       },
       {
         "code": "wf_ui_keyboard",
-        "name": "wf_ui_keyboard name",
+        "name": "Düzenek arayüzü: Klavye",
         "description": "wf_ui_keyboard desc"
       },
       {
         "code": "wf_ui_notification",
-        "name": "wf_ui_notification name",
+        "name": "Düzenek arayüzü: Bildirim",
         "description": "wf_ui_notification desc"
       },
       {
         "code": "wf_ui_warning",
-        "name": "wf_ui_warning name",
+        "name": "Düzenek arayüzü: Uyarı",
         "description": "wf_ui_warning desc"
       },
       {
@@ -133823,7 +133823,7 @@
       },
       {
         "code": "wf_xtra_context_menu_item",
-        "name": "wf_xtra_context_menu_item name",
+        "name": "DÜZENEKLİ Global Eklenti: Bağlam menüsü öğesi",
         "description": "wf_xtra_context_menu_item desc"
       },
       {

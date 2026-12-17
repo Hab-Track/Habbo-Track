@@ -72937,7 +72937,7 @@
     </product>
     <product code="conf_camera_disable">
         <name>
-            conf_camera_disable name
+            Habbo-kameran käytön estäjä
         </name>
         <description>
             conf_camera_disable desc
@@ -72973,7 +72973,7 @@
     </product>
     <product code="conf_pet_movement_disable">
         <name>
-            conf_pet_movement_disable name
+            Lemmikkien liikkumisen estäjä
         </name>
         <description>
             conf_pet_movement_disable desc
@@ -188757,7 +188757,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_camera_fx">
         <name>
-            wf_act_cine_camera_fx name
+            Wired-toiminto: Wired-kameran tehosteet
         </name>
         <description>
             wf_act_cine_camera_fx desc
@@ -188765,7 +188765,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_camera_shake">
         <name>
-            wf_act_cine_camera_shake name
+            Wired-toiminto: Wired-kameran tärinä
         </name>
         <description>
             wf_act_cine_camera_shake desc
@@ -188773,7 +188773,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_close_speech">
         <name>
-            wf_act_cine_close_speech name
+            Wired-toiminto: Sulje välikohtauksen puhekortti
         </name>
         <description>
             wf_act_cine_close_speech desc
@@ -188781,7 +188781,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_control_camera">
         <name>
-            wf_act_cine_control_camera name
+            Wired-toiminto: Hallitse käyttäjän kameraa
         </name>
         <description>
             wf_act_cine_control_camera desc
@@ -188789,7 +188789,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_darkness">
         <name>
-            wf_act_cine_darkness name
+            Wired-toiminto: Pimeys ja kohdevalo
         </name>
         <description>
             wf_act_cine_darkness desc
@@ -188797,7 +188797,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_follow_object">
         <name>
-            wf_act_cine_follow_object name
+            Wired-toiminto: Seuraa kohdetta Wired-kameralla
         </name>
         <description>
             wf_act_cine_follow_object desc
@@ -188805,7 +188805,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_move_camera">
         <name>
-            wf_act_cine_move_camera name
+            Wired-toiminto: Siirrä Wired-kamera sijaintiin
         </name>
         <description>
             wf_act_cine_move_camera desc
@@ -188813,7 +188813,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_speech">
         <name>
-            wf_act_cine_speech name
+            Wired-toiminto: Välikohtauksen puhekortti
         </name>
         <description>
             wf_act_cine_speech desc
@@ -188821,7 +188821,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_stop_camera">
         <name>
-            wf_act_cine_stop_camera name
+            Wired-toiminto: Lopeta Wired-kameran hallinta
         </name>
         <description>
             wf_act_cine_stop_camera desc
@@ -188829,7 +188829,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_cine_zoom_camera">
         <name>
-            wf_act_cine_zoom_camera name
+            Wired-toiminto: Zoomaa Wired-kameraa
         </name>
         <description>
             wf_act_cine_zoom_camera desc
@@ -188845,7 +188845,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_close_ui">
         <name>
-            wf_act_close_ui name
+            Wired-toiminto: Sulje Wired-käyttöliittymä
         </name>
         <description>
             wf_act_close_ui desc
@@ -188933,7 +188933,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_give_user_effect">
         <name>
-            wf_act_give_user_effect name
+            Wired-toiminto: Anna hahmolle efekti
         </name>
         <description>
             wf_act_give_user_effect desc
@@ -188941,7 +188941,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_give_user_effect_sandbox">
         <name>
-            wf_act_give_user_effect_sandbox name
+            Wired-toiminto: Anna hahmolle efekti (Sandbox)
         </name>
         <description>
             wf_act_give_user_effect_sandbox desc
@@ -188965,7 +188965,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_invite_group">
         <name>
-            wf_act_invite_group name
+            Wired-toiminto: Kutsu ryhmään
         </name>
         <description>
             wf_act_invite_group desc
@@ -189029,7 +189029,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_move_furni_towards">
         <name>
-            wf_act_move_furni_towards name
+            Wired-toiminto: Siirrä tavaroita kohti kohdetta
         </name>
         <description>
             wf_act_move_furni_towards desc
@@ -189093,7 +189093,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_open_ui">
         <name>
-            wf_act_open_ui name
+            Wired-toiminto: Avaa Wired-käyttöliittymä
         </name>
         <description>
             wf_act_open_ui desc
@@ -189101,7 +189101,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_pet_move">
         <name>
-            wf_act_pet_move name
+            Wired-toiminto: Liikuta lemmikki tavaran luo
         </name>
         <description>
             wf_act_pet_move desc
@@ -189117,7 +189117,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_play_trax_sound">
         <name>
-            wf_act_play_trax_sound name
+            Wired-toiminto: Toista Trax-ääni
         </name>
         <description>
             wf_act_play_trax_sound desc
@@ -189149,7 +189149,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_remove_group">
         <name>
-            wf_act_remove_group name
+            Wired-toiminto: Poista ryhmästä
         </name>
         <description>
             wf_act_remove_group desc
@@ -189221,7 +189221,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_set_speech_visibility">
         <name>
-            wf_act_set_speech_visibility name
+            Wired-toiminto: Aseta puhekuplan näkyvyys
         </name>
         <description>
             wf_act_set_speech_visibility desc
@@ -189293,7 +189293,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_act_user_walk_to_furni">
         <name>
-            wf_act_user_walk_to_furni name
+            Wired-toiminto: Liikuta hahmo tavaran luo
         </name>
         <description>
             wf_act_user_walk_to_furni desc
@@ -189469,7 +189469,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_cnd_cine_camera_controlled">
         <name>
-            wf_cnd_cine_camera_controlled name
+            Wired-ehto: Wired-kamera on hallinnassa
         </name>
         <description>
             wf_cnd_cine_camera_controlled desc
@@ -189477,7 +189477,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_cnd_cine_no_camera_control">
         <name>
-            wf_cnd_cine_no_camera_control name
+            Negatiivinen Wired-ehto: Wired-kamera EI ole hallinnassa
         </name>
         <description>
             wf_cnd_cine_no_camera_control desc
@@ -189661,7 +189661,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_cnd_not_user_has_effect">
         <name>
-            wf_cnd_not_user_has_effect name
+            Negatiivinen Wired-ehto: Hahmolla EI ole efektiä
         </name>
         <description>
             wf_cnd_not_user_has_effect desc
@@ -189757,7 +189757,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_cnd_ui_is_open">
         <name>
-            wf_cnd_ui_is_open name
+            Wired-ehto: Wired-käyttöliittymä on auki
         </name>
         <description>
             wf_cnd_ui_is_open desc
@@ -189765,7 +189765,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_cnd_ui_not_open">
         <name>
-            wf_cnd_ui_not_open name
+            Negatiivinen Wired-ehto: Wired-käyttöliittymä EI ole auki
         </name>
         <description>
             wf_cnd_ui_not_open desc
@@ -189789,7 +189789,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_cnd_user_has_effect">
         <name>
-            wf_cnd_user_has_effect name
+            Wired-ehto: Hahmolla on efekti
         </name>
         <description>
             wf_cnd_user_has_effect desc
@@ -190697,7 +190697,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_trg_cine_skip_camera">
         <name>
-            wf_trg_cine_skip_camera name
+            Wired-laukaisin: Käyttäjä ohittaa Wired-kameran hallinnan
         </name>
         <description>
             wf_trg_cine_skip_camera desc
@@ -190705,7 +190705,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_trg_click_context_menu">
         <name>
-            wf_trg_click_context_menu name
+            Wired-laukaisin: Käyttäjä klikkaa kontekstimenua
         </name>
         <description>
             wf_trg_click_context_menu desc
@@ -190777,7 +190777,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_trg_group_membership">
         <name>
-            wf_trg_group_membership name
+            Wired-laukaisin: Ryhmäjäsenyys muuttui
         </name>
         <description>
             wf_trg_group_membership desc
@@ -190905,7 +190905,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_trg_ui_closed">
         <name>
-            wf_trg_ui_closed name
+            Wired-laukaisin: Wired-käyttöliittymä suljettu
         </name>
         <description>
             wf_trg_ui_closed desc
@@ -190913,7 +190913,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_trg_ui_input">
         <name>
-            wf_trg_ui_input name
+            Wired-laukaisin: Wired-käyttöliittymän syöte vastaanotettu
         </name>
         <description>
             wf_trg_ui_input desc
@@ -190953,7 +190953,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_ui_confirmation">
         <name>
-            wf_ui_confirmation name
+            Wired-käyttöliittymä: Vahvistus
         </name>
         <description>
             wf_ui_confirmation desc
@@ -190961,7 +190961,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_ui_cutscene_options">
         <name>
-            wf_ui_cutscene_options name
+            Wired-käyttöliittymä: Välikohtauksen vaihtoehdot
         </name>
         <description>
             wf_ui_cutscene_options desc
@@ -190969,7 +190969,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_ui_keyboard">
         <name>
-            wf_ui_keyboard name
+            Wired-käyttöliittymä: Näppäimistö
         </name>
         <description>
             wf_ui_keyboard desc
@@ -190977,7 +190977,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_ui_notification">
         <name>
-            wf_ui_notification name
+            Wired-käyttöliittymä: Ilmoitus
         </name>
         <description>
             wf_ui_notification desc
@@ -190985,7 +190985,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_ui_warning">
         <name>
-            wf_ui_warning name
+            Wired-käyttöliittymä: Varoitus
         </name>
         <description>
             wf_ui_warning desc
@@ -191145,7 +191145,7 @@ Vain sinä muutamat onnekkaat habbot pääsevät sisään huippuluokan turvatoim
     </product>
     <product code="wf_xtra_context_menu_item">
         <name>
-            wf_xtra_context_menu_item name
+            Yleinen Wired-lisä: Kontekstivalikon kohta
         </name>
         <description>
             wf_xtra_context_menu_item desc

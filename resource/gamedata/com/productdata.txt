@@ -72262,7 +72262,7 @@
     </product>
     <product code="conf_camera_disable">
         <name>
-            conf_camera_disable name
+            Camera Disabler
         </name>
         <description>
             conf_camera_disable desc
@@ -72302,7 +72302,7 @@
     </product>
     <product code="conf_pet_movement_disable">
         <name>
-            conf_pet_movement_disable name
+            Pet Movement Disabler
         </name>
         <description>
             conf_pet_movement_disable desc
@@ -73738,16 +73738,16 @@
     </product>
     <product code="crystal_r26_icecream_bd">
         <name>
-            crystal_r26_icecreammaker name
+            Crystal Clear Ice Cream Maker
         </name>
         <description></description>
     </product>
     <product code="crystal_r26_icecreammaker">
         <name>
-            crystal_r26_icecreammaker name
+            Crystal Clear Ice Cream Maker
         </name>
         <description>
-            crystal_r26_icecreammaker desc
+            Crystal Clear Ice Cream Maker
         </description>
     </product>
     <product code="crystal_r26_vase">
@@ -199024,7 +199024,7 @@
     </product>
     <product code="wf_act_cine_camera_fx">
         <name>
-            wf_act_cine_camera_fx name
+            WIRED Effect: Camera FX
         </name>
         <description>
             wf_act_cine_camera_fx desc
@@ -199032,7 +199032,7 @@
     </product>
     <product code="wf_act_cine_camera_shake">
         <name>
-            wf_act_cine_camera_shake name
+            WIRED Effect: Camera Shake
         </name>
         <description>
             wf_act_cine_camera_shake desc
@@ -199040,7 +199040,7 @@
     </product>
     <product code="wf_act_cine_close_speech">
         <name>
-            wf_act_cine_close_speech name
+            WIRED Effect: Close Cinematic Speech
         </name>
         <description>
             wf_act_cine_close_speech desc
@@ -199048,7 +199048,7 @@
     </product>
     <product code="wf_act_cine_control_camera">
         <name>
-            wf_act_cine_control_camera name
+            WIRED Effect: Control User Camera
         </name>
         <description>
             wf_act_cine_control_camera desc
@@ -199056,7 +199056,7 @@
     </product>
     <product code="wf_act_cine_darkness">
         <name>
-            wf_act_cine_darkness name
+            WIRED Effect: Darkness &amp; Spotlight
         </name>
         <description>
             wf_act_cine_darkness desc
@@ -199064,7 +199064,7 @@
     </product>
     <product code="wf_act_cine_follow_object">
         <name>
-            wf_act_cine_follow_object name
+            WIRED Effect: Camera Follows Object
         </name>
         <description>
             wf_act_cine_follow_object desc
@@ -199072,7 +199072,7 @@
     </product>
     <product code="wf_act_cine_move_camera">
         <name>
-            wf_act_cine_move_camera name
+            WIRED Effect: Move Camera to Location
         </name>
         <description>
             wf_act_cine_move_camera desc
@@ -199080,7 +199080,7 @@
     </product>
     <product code="wf_act_cine_speech">
         <name>
-            wf_act_cine_speech name
+            WIRED Effect: Cinematic Speech
         </name>
         <description>
             wf_act_cine_speech desc
@@ -199088,7 +199088,7 @@
     </product>
     <product code="wf_act_cine_stop_camera">
         <name>
-            wf_act_cine_stop_camera name
+            WIRED Effect: Stop Camera Control
         </name>
         <description>
             wf_act_cine_stop_camera desc
@@ -199096,7 +199096,7 @@
     </product>
     <product code="wf_act_cine_zoom_camera">
         <name>
-            wf_act_cine_zoom_camera name
+            WIRED Effect: Zoom Camera
         </name>
         <description>
             wf_act_cine_zoom_camera desc
@@ -199112,7 +199112,7 @@
     </product>
     <product code="wf_act_close_ui">
         <name>
-            wf_act_close_ui name
+            WIRED Effect: Close UI
         </name>
         <description>
             wf_act_close_ui desc
@@ -199200,7 +199200,7 @@
     </product>
     <product code="wf_act_give_user_effect">
         <name>
-            wf_act_give_user_effect name
+            WIRED Effect: Give User Effect
         </name>
         <description>
             wf_act_give_user_effect desc
@@ -199208,7 +199208,7 @@
     </product>
     <product code="wf_act_give_user_effect_sandbox">
         <name>
-            wf_act_give_user_effect_sandbox name
+            WIRED Effect: Give User Effect (sandbox)
         </name>
         <description>
             wf_act_give_user_effect_sandbox desc
@@ -199232,7 +199232,7 @@
     </product>
     <product code="wf_act_invite_group">
         <name>
-            wf_act_invite_group name
+            WIRED Effect: Invite to group
         </name>
         <description>
             wf_act_invite_group desc
@@ -199296,7 +199296,7 @@
     </product>
     <product code="wf_act_move_furni_towards">
         <name>
-            wf_act_move_furni_towards name
+            WIRED Effect: Move Furni Towards
         </name>
         <description>
             wf_act_move_furni_towards desc
@@ -199360,7 +199360,7 @@
     </product>
     <product code="wf_act_open_ui">
         <name>
-            wf_act_open_ui name
+            WIRED Effect: Open UI
         </name>
         <description>
             wf_act_open_ui desc
@@ -199368,7 +199368,7 @@
     </product>
     <product code="wf_act_pet_move">
         <name>
-            wf_act_pet_move name
+            WIRED Effect: Pet walks to Furni
         </name>
         <description>
             wf_act_pet_move desc
@@ -199384,7 +199384,7 @@
     </product>
     <product code="wf_act_play_trax_sound">
         <name>
-            wf_act_play_trax_sound name
+            WIRED Effect: Play Trax Sound
         </name>
         <description>
             wf_act_play_trax_sound desc
@@ -199416,7 +199416,7 @@
     </product>
     <product code="wf_act_remove_group">
         <name>
-            wf_act_remove_group name
+            WIRED Effect: Remove from group
         </name>
         <description>
             wf_act_remove_group desc
@@ -199488,7 +199488,7 @@
     </product>
     <product code="wf_act_set_speech_visibility">
         <name>
-            wf_act_set_speech_visibility name
+            WIRED Effect: Set Speech Visibility
         </name>
         <description>
             wf_act_set_speech_visibility desc
@@ -199560,7 +199560,7 @@
     </product>
     <product code="wf_act_user_walk_to_furni">
         <name>
-            wf_act_user_walk_to_furni name
+            WIRED Effect: User walks to Furni
         </name>
         <description>
             wf_act_user_walk_to_furni desc
@@ -199736,7 +199736,7 @@
     </product>
     <product code="wf_cnd_cine_camera_controlled">
         <name>
-            wf_cnd_cine_camera_controlled name
+            WIRED Condition: Camera is Controlled
         </name>
         <description>
             wf_cnd_cine_camera_controlled desc
@@ -199744,7 +199744,7 @@
     </product>
     <product code="wf_cnd_cine_no_camera_control">
         <name>
-            wf_cnd_cine_no_camera_control name
+            WIRED Negative Condition: Camera Is Not Controlled
         </name>
         <description>
             wf_cnd_cine_no_camera_control desc
@@ -199928,7 +199928,7 @@
     </product>
     <product code="wf_cnd_not_user_has_effect">
         <name>
-            wf_cnd_not_user_has_effect name
+            WIRED Negative Condition: User Does Not Have Effect
         </name>
         <description>
             wf_cnd_not_user_has_effect desc
@@ -200024,7 +200024,7 @@
     </product>
     <product code="wf_cnd_ui_is_open">
         <name>
-            wf_cnd_ui_is_open name
+            WIRED Condition: UI is open
         </name>
         <description>
             wf_cnd_ui_is_open desc
@@ -200032,7 +200032,7 @@
     </product>
     <product code="wf_cnd_ui_not_open">
         <name>
-            wf_cnd_ui_not_open name
+            WIRED Negative Condition: UI Is Not Open
         </name>
         <description>
             wf_cnd_ui_not_open desc
@@ -200056,7 +200056,7 @@
     </product>
     <product code="wf_cnd_user_has_effect">
         <name>
-            wf_cnd_user_has_effect name
+            WIRED Condition: User Has Effect
         </name>
         <description>
             wf_cnd_user_has_effect desc
@@ -200964,7 +200964,7 @@
     </product>
     <product code="wf_trg_cine_skip_camera">
         <name>
-            wf_trg_cine_skip_camera name
+            WIRED Trigger: User Skips Camera Control
         </name>
         <description>
             wf_trg_cine_skip_camera desc
@@ -200972,7 +200972,7 @@
     </product>
     <product code="wf_trg_click_context_menu">
         <name>
-            wf_trg_click_context_menu name
+            WIRED Trigger: User clicks context menu
         </name>
         <description>
             wf_trg_click_context_menu desc
@@ -201044,7 +201044,7 @@
     </product>
     <product code="wf_trg_group_membership">
         <name>
-            wf_trg_group_membership name
+            WIRED Trigger: Group membership changed
         </name>
         <description>
             wf_trg_group_membership desc
@@ -201172,7 +201172,7 @@
     </product>
     <product code="wf_trg_ui_closed">
         <name>
-            wf_trg_ui_closed name
+            WIRED Trigger: UI Closed
         </name>
         <description>
             wf_trg_ui_closed desc
@@ -201180,7 +201180,7 @@
     </product>
     <product code="wf_trg_ui_input">
         <name>
-            wf_trg_ui_input name
+            WIRED Trigger: UI Input received
         </name>
         <description>
             wf_trg_ui_input desc
@@ -201236,7 +201236,7 @@
     </product>
     <product code="wf_ui_confirmation">
         <name>
-            wf_ui_confirmation name
+            WIRED UI: Confirmation
         </name>
         <description>
             wf_ui_confirmation desc
@@ -201244,7 +201244,7 @@
     </product>
     <product code="wf_ui_cutscene_options">
         <name>
-            wf_ui_cutscene_options name
+            WIRED UI: Cutscene Options
         </name>
         <description>
             wf_ui_cutscene_options desc
@@ -201252,7 +201252,7 @@
     </product>
     <product code="wf_ui_keyboard">
         <name>
-            wf_ui_keyboard name
+            WIRED UI: Keyboard
         </name>
         <description>
             wf_ui_keyboard desc
@@ -201260,7 +201260,7 @@
     </product>
     <product code="wf_ui_notification">
         <name>
-            wf_ui_notification name
+            WIRED UI: Notification
         </name>
         <description>
             wf_ui_notification desc
@@ -201268,7 +201268,7 @@
     </product>
     <product code="wf_ui_warning">
         <name>
-            wf_ui_warning name
+            WIRED UI: Warning
         </name>
         <description>
             wf_ui_warning desc
@@ -201428,7 +201428,7 @@
     </product>
     <product code="wf_xtra_context_menu_item">
         <name>
-            wf_xtra_context_menu_item name
+            WIRED Global Add-on: Context Menu Item
         </name>
         <description>
             wf_xtra_context_menu_item desc

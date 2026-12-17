@@ -71516,7 +71516,7 @@
     </product>
     <product code="conf_camera_disable">
         <name>
-            conf_camera_disable name
+            Kamera engelleyici
         </name>
         <description>
             conf_camera_disable desc
@@ -71556,7 +71556,7 @@
     </product>
     <product code="conf_pet_movement_disable">
         <name>
-            conf_pet_movement_disable name
+            Evcil hayvan hareket engelleyicisi
         </name>
         <description>
             conf_pet_movement_disable desc
@@ -194423,7 +194423,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_camera_fx">
         <name>
-            wf_act_cine_camera_fx name
+            DÜZENEKLİ Efekt: Kamera efektleri
         </name>
         <description>
             wf_act_cine_camera_fx desc
@@ -194431,7 +194431,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_camera_shake">
         <name>
-            wf_act_cine_camera_shake name
+            DÜZENEKLİ Efekt: Kamera sarsıntısı
         </name>
         <description>
             wf_act_cine_camera_shake desc
@@ -194439,7 +194439,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_close_speech">
         <name>
-            wf_act_cine_close_speech name
+            DÜZENEKLİ Efekt: Sinematik konuşmayı kapat
         </name>
         <description>
             wf_act_cine_close_speech desc
@@ -194447,7 +194447,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_control_camera">
         <name>
-            wf_act_cine_control_camera name
+            DÜZENEKLİ Efekt: Kullanıcının kamerasını kontrol et
         </name>
         <description>
             wf_act_cine_control_camera desc
@@ -194455,7 +194455,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_darkness">
         <name>
-            wf_act_cine_darkness name
+            DÜZENEKLİ Efekt: Karanlık ve spot ışığı
         </name>
         <description>
             wf_act_cine_darkness desc
@@ -194463,7 +194463,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_follow_object">
         <name>
-            wf_act_cine_follow_object name
+            DÜZENEKLİ Efekt: Kamera nesneyi takip eder
         </name>
         <description>
             wf_act_cine_follow_object desc
@@ -194471,7 +194471,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_move_camera">
         <name>
-            wf_act_cine_move_camera name
+            DÜZENEKLİ Efekt: Kamerayı bir konuma taşı
         </name>
         <description>
             wf_act_cine_move_camera desc
@@ -194479,7 +194479,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_speech">
         <name>
-            wf_act_cine_speech name
+            DÜZENEKLİ Efekt: Sinematik konuşma
         </name>
         <description>
             wf_act_cine_speech desc
@@ -194487,7 +194487,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_stop_camera">
         <name>
-            wf_act_cine_stop_camera name
+            DÜZENEKLİ Efekt: Kamera kontrolünü durdur
         </name>
         <description>
             wf_act_cine_stop_camera desc
@@ -194495,7 +194495,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_cine_zoom_camera">
         <name>
-            wf_act_cine_zoom_camera name
+            DÜZENEKLİ Efekt: Kameranın yakınlaştırmasını ayarla
         </name>
         <description>
             wf_act_cine_zoom_camera desc
@@ -194511,7 +194511,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_close_ui">
         <name>
-            wf_act_close_ui name
+            DÜZENEKLİ Efekt: Arayüzü kapat
         </name>
         <description>
             wf_act_close_ui desc
@@ -194595,7 +194595,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_give_user_effect">
         <name>
-            wf_act_give_user_effect name
+            DÜZENEKLİ Efekt: Kullanıcıya efekt ver
         </name>
         <description>
             wf_act_give_user_effect desc
@@ -194603,7 +194603,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_give_user_effect_sandbox">
         <name>
-            wf_act_give_user_effect_sandbox name
+            DÜZENEKLİ Efekt: Kullanıcıya efekt ver (sanal alan)
         </name>
         <description>
             wf_act_give_user_effect_sandbox desc
@@ -194627,7 +194627,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_invite_group">
         <name>
-            wf_act_invite_group name
+            DÜZENEKLİ Efekt: Gruba davet et
         </name>
         <description>
             wf_act_invite_group desc
@@ -194691,7 +194691,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_move_furni_towards">
         <name>
-            wf_act_move_furni_towards name
+            DÜZENEKLİ Efekt: Mobiyi hedefe doğru taşı
         </name>
         <description>
             wf_act_move_furni_towards desc
@@ -194755,7 +194755,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_open_ui">
         <name>
-            wf_act_open_ui name
+            DÜZENEKLİ Efekt: Arayüzü aç
         </name>
         <description>
             wf_act_open_ui desc
@@ -194763,7 +194763,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_pet_move">
         <name>
-            wf_act_pet_move name
+            DÜZENEKLİ Efekt: Evcil hayvan mobiye yürür
         </name>
         <description>
             wf_act_pet_move desc
@@ -194779,7 +194779,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_play_trax_sound">
         <name>
-            wf_act_play_trax_sound name
+            DÜZENEKLİ Efekt: Trax sesi çal
         </name>
         <description>
             wf_act_play_trax_sound desc
@@ -194811,7 +194811,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_remove_group">
         <name>
-            wf_act_remove_group name
+            DÜZENEKLİ Efekt: Gruptan çıkar
         </name>
         <description>
             wf_act_remove_group desc
@@ -194883,7 +194883,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_set_speech_visibility">
         <name>
-            wf_act_set_speech_visibility name
+            DÜZENEKLİ Efekt: Konuşmanın görünürlüğünü ayarla
         </name>
         <description>
             wf_act_set_speech_visibility desc
@@ -194955,7 +194955,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_act_user_walk_to_furni">
         <name>
-            wf_act_user_walk_to_furni name
+            DÜZENEKLİ Efekt: Kullanıcı mobiye yürür
         </name>
         <description>
             wf_act_user_walk_to_furni desc
@@ -195131,7 +195131,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_cnd_cine_camera_controlled">
         <name>
-            wf_cnd_cine_camera_controlled name
+            DÜZENEKLİ Koşul: Kamera kontrol ediliyor
         </name>
         <description>
             wf_cnd_cine_camera_controlled desc
@@ -195139,7 +195139,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_cnd_cine_no_camera_control">
         <name>
-            wf_cnd_cine_no_camera_control name
+            Düzenekli Negatif Koşul: Kamera kontrol edilmiyor
         </name>
         <description>
             wf_cnd_cine_no_camera_control desc
@@ -195323,7 +195323,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_cnd_not_user_has_effect">
         <name>
-            wf_cnd_not_user_has_effect name
+            Düzenekli Negatif Koşul: Kullanıcıda efekt yok
         </name>
         <description>
             wf_cnd_not_user_has_effect desc
@@ -195419,7 +195419,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_cnd_ui_is_open">
         <name>
-            wf_cnd_ui_is_open name
+            DÜZENEKLİ Koşul: Arayüz açık
         </name>
         <description>
             wf_cnd_ui_is_open desc
@@ -195427,7 +195427,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_cnd_ui_not_open">
         <name>
-            wf_cnd_ui_not_open name
+            Düzenekli Negatif Koşul: Arayüz açık değil
         </name>
         <description>
             wf_cnd_ui_not_open desc
@@ -195451,7 +195451,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_cnd_user_has_effect">
         <name>
-            wf_cnd_user_has_effect name
+            DÜZENEKLİ Koşul: Kullanıcıda efekt var
         </name>
         <description>
             wf_cnd_user_has_effect desc
@@ -196359,7 +196359,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_trg_cine_skip_camera">
         <name>
-            wf_trg_cine_skip_camera name
+            DÜZENEKLİ Tetikleyici: Kullanıcı kamera kontrolünü atlar
         </name>
         <description>
             wf_trg_cine_skip_camera desc
@@ -196367,7 +196367,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_trg_click_context_menu">
         <name>
-            wf_trg_click_context_menu name
+            DÜZENEKLİ Tetikleyici: Kullanıcı bağlam menüsüne tıklar
         </name>
         <description>
             wf_trg_click_context_menu desc
@@ -196439,7 +196439,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_trg_group_membership">
         <name>
-            wf_trg_group_membership name
+            DÜZENEKLİ Tetikleyici: Grup üyeliği değişti
         </name>
         <description>
             wf_trg_group_membership desc
@@ -196567,7 +196567,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_trg_ui_closed">
         <name>
-            wf_trg_ui_closed name
+            DÜZENEKLİ Tetikleyici: Arayüz kapatıldı
         </name>
         <description>
             wf_trg_ui_closed desc
@@ -196575,7 +196575,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_trg_ui_input">
         <name>
-            wf_trg_ui_input name
+            DÜZENEKLİ Tetikleyici: Arayüz girdisi alındı
         </name>
         <description>
             wf_trg_ui_input desc
@@ -196631,7 +196631,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_ui_confirmation">
         <name>
-            wf_ui_confirmation name
+            Düzenek arayüzü: Onay
         </name>
         <description>
             wf_ui_confirmation desc
@@ -196639,7 +196639,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_ui_cutscene_options">
         <name>
-            wf_ui_cutscene_options name
+            Düzenek arayüzü: Ara sahne seçenekleri
         </name>
         <description>
             wf_ui_cutscene_options desc
@@ -196647,7 +196647,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_ui_keyboard">
         <name>
-            wf_ui_keyboard name
+            Düzenek arayüzü: Klavye
         </name>
         <description>
             wf_ui_keyboard desc
@@ -196655,7 +196655,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_ui_notification">
         <name>
-            wf_ui_notification name
+            Düzenek arayüzü: Bildirim
         </name>
         <description>
             wf_ui_notification desc
@@ -196663,7 +196663,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_ui_warning">
         <name>
-            wf_ui_warning name
+            Düzenek arayüzü: Uyarı
         </name>
         <description>
             wf_ui_warning desc
@@ -196823,7 +196823,7 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     </product>
     <product code="wf_xtra_context_menu_item">
         <name>
-            wf_xtra_context_menu_item name
+            DÜZENEKLİ Global Eklenti: Bağlam menüsü öğesi
         </name>
         <description>
             wf_xtra_context_menu_item desc
