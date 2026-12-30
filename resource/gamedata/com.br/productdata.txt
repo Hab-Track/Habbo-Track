@@ -68856,55 +68856,55 @@
     </product>
     <product code="clothing_r26_popbottle1">
         <name>
-            Garrafa Estourando Rosa
+            Garrafa Espumante Rosa
         </name>
         <description></description>
     </product>
     <product code="clothing_r26_popbottle2">
         <name>
-            Garrafa Estourando Vermelha
+            Garrafa Espumante Vermelha
         </name>
         <description></description>
     </product>
     <product code="clothing_r26_popbottle3">
         <name>
-            Garrafa Estourando Ouro
+            Garrafa Espumante Ouro
         </name>
         <description></description>
     </product>
     <product code="clothing_r26_popbottle4">
         <name>
-            Garrafa Estourando Azul Escura
+            Garrafa Espumante Azul Escura
         </name>
         <description></description>
     </product>
     <product code="clothing_r26_popbottle5">
         <name>
-            Garrafa Estourando Laranja
+            Garrafa Espumante Laranja
         </name>
         <description></description>
     </product>
     <product code="clothing_r26_popbottle6">
         <name>
-            Garrafa Estourando Azul Céu
+            Garrafa Espumante Azul Céu
         </name>
         <description></description>
     </product>
     <product code="clothing_r26_popbottle7">
         <name>
-            Garrafa Estourando Água-Marinha
+            Garrafa Espumante Água-Marinha
         </name>
         <description></description>
     </product>
     <product code="clothing_r26_popbottle8">
         <name>
-            Garrafa Estourando Roxa
+            Garrafa Espumante Roxa
         </name>
         <description></description>
     </product>
     <product code="clothing_r26_popbottle">
         <name>
-            New Year's Popping Bottle
+            Espumante de Ano Novo
         </name>
         <description>
             clothing_r26_popbottle desc
@@ -68912,7 +68912,7 @@
     </product>
     <product code="clothing_r26_popbottlegold">
         <name>
-            Garrafa Estourando Ouro
+            Garrafa Espumante Ouro
         </name>
         <description>
             clothing_r26_popbottlegold desc
@@ -80216,6 +80216,24 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c27_gardenstake">
+        <name>
+            Estaca de Jardim
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_glasssucculent">
+        <name>
+            Suculenta de Vitral
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_snowgreenhouse">
+        <name>
+            Camisa Listrada em Camadas
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c27_tinygreenhouse">
         <name>
             Pequena Estufa de Inverno
@@ -83914,7 +83932,7 @@
     </product>
     <product code="ducket_c27_gardenstake">
         <name>
-            ducket_c27_gardenstake name
+            Estaca de Jardim
         </name>
         <description>
             ducket_c27_gardenstake desc
@@ -83930,7 +83948,7 @@
     </product>
     <product code="ducket_c27_glasssucculent">
         <name>
-            ducket_c27_glasssucculent name
+            Suculenta de Vitral
         </name>
         <description>
             ducket_c27_glasssucculent desc
@@ -83946,7 +83964,7 @@
     </product>
     <product code="ducket_c27_snowgreenhouse">
         <name>
-            ducket_c27_snowgreenhouse name
+            Estufa Nevada
         </name>
         <description>
             ducket_c27_snowgreenhouse desc
@@ -83986,7 +84004,7 @@
     </product>
     <product code="ducket_cloth_d27_stripeshirt">
         <name>
-            ducket_cloth_d27_stripeshirt name
+            Camisa Listrada em Camadas
         </name>
         <description>
             ducket_cloth_d27_stripeshirt desc
@@ -99354,7 +99372,7 @@
     </product>
     <product code="hc27_10">
         <name>
-            hc27_10 name
+            HC Stack of Old Magazines
         </name>
         <description>
             hc27_10 desc
@@ -99362,7 +99380,7 @@
     </product>
     <product code="hc27_11">
         <name>
-            hc27_11 name
+            HC Old Brick Wall
         </name>
         <description>
             hc27_11 desc
@@ -99370,7 +99388,7 @@
     </product>
     <product code="hc27_12">
         <name>
-            hc27_12 name
+            HC Old Concrete Floor
         </name>
         <description>
             hc27_12 desc
@@ -99378,7 +99396,7 @@
     </product>
     <product code="hc27_1">
         <name>
-            hc27_1 name
+            HC Refurbished Double Bed
         </name>
         <description>
             hc27_1 desc
@@ -99386,7 +99404,7 @@
     </product>
     <product code="hc27_2">
         <name>
-            hc27_2 name
+            HC Refurbished Couch
         </name>
         <description>
             hc27_2 desc
@@ -99394,7 +99412,7 @@
     </product>
     <product code="hc27_3">
         <name>
-            hc27_3 name
+            HC Refurbished Motorbike
         </name>
         <description>
             hc27_3 desc
@@ -99402,7 +99420,7 @@
     </product>
     <product code="hc27_4">
         <name>
-            hc27_4 name
+            HC Refurbished Shelf
         </name>
         <description>
             hc27_4 desc
@@ -99410,7 +99428,7 @@
     </product>
     <product code="hc27_5">
         <name>
-            hc27_5 name
+            HC Refurbished Wall Shelf
         </name>
         <description>
             hc27_5 desc
@@ -99418,7 +99436,7 @@
     </product>
     <product code="hc27_6">
         <name>
-            hc27_6 name
+            HC Refurbished Tire Seat
         </name>
         <description>
             hc27_6 desc
@@ -99426,7 +99444,7 @@
     </product>
     <product code="hc27_7">
         <name>
-            hc27_7 name
+            HC Refurbished Guitar
         </name>
         <description>
             hc27_7 desc
@@ -99434,7 +99452,7 @@
     </product>
     <product code="hc27_8">
         <name>
-            hc27_8 name
+            HC Refurbished Ceiling Lamp
         </name>
         <description>
             hc27_8 desc
@@ -99442,7 +99460,7 @@
     </product>
     <product code="hc27_9">
         <name>
-            hc27_9 name
+            HC Refurbished Wall Art
         </name>
         <description>
             hc27_9 desc
@@ -109714,7 +109732,7 @@
     </product>
     <product code="hygge_c27_branchdecor">
         <name>
-            hygge_c27_branchdecor name
+            Decoração de Galho com Frutinhas
         </name>
         <description>
             hygge_c27_branchdecor desc
@@ -109730,7 +109748,7 @@
     </product>
     <product code="hygge_c27_coatrack">
         <name>
-            hygge_c27_coatrack name
+            Pendura-blusas de Parede
         </name>
         <description>
             hygge_c27_coatrack desc
@@ -109754,7 +109772,7 @@
     </product>
     <product code="hygge_c27_divider">
         <name>
-            hygge_c27_divider name
+            Cerca de Madeira Horizontal
         </name>
         <description>
             hygge_c27_divider desc
@@ -109770,7 +109788,7 @@
     </product>
     <product code="hygge_c27_floor1">
         <name>
-            hygge_c27_floor1 name
+            Chão Pedras Naturais Frias
         </name>
         <description>
             hygge_c27_floor1 desc
@@ -109802,7 +109820,7 @@
     </product>
     <product code="hygge_c27_lamp">
         <name>
-            hygge_c27_lamp name
+            Luminária de Grife Descolada
         </name>
         <description>
             hygge_c27_lamp desc
@@ -109834,7 +109852,7 @@
     </product>
     <product code="hygge_c27_sauna">
         <name>
-            hygge_c27_sauna name
+            Sauna Interna
         </name>
         <description>
             hygge_c27_sauna desc
@@ -109842,7 +109860,7 @@
     </product>
     <product code="hygge_c27_saunabasin">
         <name>
-            hygge_c27_saunabasin name
+            Bacia de Sauna
         </name>
         <description>
             hygge_c27_saunabasin desc
@@ -109850,7 +109868,7 @@
     </product>
     <product code="hygge_c27_saunaseat2">
         <name>
-            hygge_c27_saunaseat2 name
+            Banco Alto de Sauna
         </name>
         <description>
             hygge_c27_saunaseat2 desc
@@ -109858,7 +109876,7 @@
     </product>
     <product code="hygge_c27_saunaseat">
         <name>
-            hygge_c27_saunaseat name
+            Banco de Sauna
         </name>
         <description>
             hygge_c27_saunaseat desc
@@ -109866,7 +109884,7 @@
     </product>
     <product code="hygge_c27_saunastool">
         <name>
-            hygge_c27_saunastool name
+            Banqueta de Sauna
         </name>
         <description>
             hygge_c27_saunastool desc
@@ -109874,7 +109892,7 @@
     </product>
     <product code="hygge_c27_saunastove">
         <name>
-            hygge_c27_saunastove name
+            Aquecedor de Sauna
         </name>
         <description>
             hygge_c27_saunastove desc
@@ -109906,7 +109924,7 @@
     </product>
     <product code="hygge_c27_storagebox">
         <name>
-            hygge_c27_storagebox name
+            Caixa Organizadora Prática
         </name>
         <description>
             hygge_c27_storagebox desc
@@ -109914,7 +109932,7 @@
     </product>
     <product code="hygge_c27_vase">
         <name>
-            hygge_c27_vase name
+            Vaso de Vidro de Grife
         </name>
         <description>
             hygge_c27_vase desc
@@ -109930,7 +109948,7 @@
     </product>
     <product code="hygge_c27_wall1">
         <name>
-            hygge_c27_wall1 name
+            Parede Painel de Madeira Descolada
         </name>
         <description>
             hygge_c27_wall1 desc
@@ -109938,7 +109956,7 @@
     </product>
     <product code="hygge_c27_wall2">
         <name>
-            hygge_c27_wall2 name
+            Parede Azulejos Descolada
         </name>
         <description>
             hygge_c27_wall2 desc
@@ -109946,7 +109964,7 @@
     </product>
     <product code="hygge_c27_wallpaper1">
         <name>
-            hygge_c27_wallpaper1 name
+            Revestimento Painel de Madeira Descolado
         </name>
         <description>
             hygge_c27_wallpaper1 desc
@@ -109954,7 +109972,7 @@
     </product>
     <product code="hygge_c27_wallpaper2">
         <name>
-            hygge_c27_wallpaper2 name
+            Revestimento Azulejos Descolado
         </name>
         <description>
             hygge_c27_wallpaper2 desc
@@ -109970,7 +109988,7 @@
     </product>
     <product code="hygge_c27_window1">
         <name>
-            hygge_c27_window1 name
+            Janela Vista de Inverno
         </name>
         <description>
             hygge_c27_window1 desc
@@ -109978,7 +109996,7 @@
     </product>
     <product code="hygge_c27_window2">
         <name>
-            hygge_c27_window2 name
+            Janela Longa Vista de Inverno
         </name>
         <description>
             hygge_c27_window2 desc
@@ -109986,7 +110004,7 @@
     </product>
     <product code="hygge_c27_woodduck">
         <name>
-            hygge_c27_woodduck name
+            Pato de Madeira Decorativo
         </name>
         <description>
             hygge_c27_woodduck desc
@@ -110010,7 +110028,7 @@
     </product>
     <product code="hygge_cloth_c27_knitearflapcap">
         <name>
-            hygge_cloth_c27_knitearflapcap name
+            Gorro de Tricô com Protetor de Orelha
         </name>
         <description>
             hygge_cloth_c27_knitearflapcap desc
@@ -110018,7 +110036,7 @@
     </product>
     <product code="hygge_cloth_c27_knithoodie">
         <name>
-            hygge_cloth_c27_knithoodie name
+            Moletom de Tricô Nórdico
         </name>
         <description>
             hygge_cloth_c27_knithoodie desc
@@ -110026,7 +110044,7 @@
     </product>
     <product code="hygge_cloth_c27_saunahat">
         <name>
-            hygge_cloth_c27_saunahat name
+            Chapéu de Sauna
         </name>
         <description>
             hygge_cloth_c27_saunahat desc
@@ -110034,7 +110052,7 @@
     </product>
     <product code="hygge_cloth_c27_woodearrings">
         <name>
-            hygge_cloth_c27_woodearrings name
+            Brincos de Madeira de Grife
         </name>
         <description>
             hygge_cloth_c27_woodearrings desc
@@ -110042,7 +110060,7 @@
     </product>
     <product code="hygge_cloth_c27_woodnecklace">
         <name>
-            hygge_cloth_c27_woodnecklace name
+            Colar de Madeira de Grife
         </name>
         <description>
             hygge_cloth_c27_woodnecklace desc
@@ -169665,6 +169683,18 @@ por 20 créditos e diamantes!
     <product code="rotating_roomdeal464">
         <name>
             A Feira de Natal
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal465_d">
+        <name>
+            NOVO: Pack Sauna
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal465">
+        <name>
+            NOVO: Pack Sauna
         </name>
         <description></description>
     </product>

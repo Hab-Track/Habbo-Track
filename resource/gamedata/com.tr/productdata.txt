@@ -85244,6 +85244,24 @@
         </name>
         <description></description>
     </product>
+    <product code="dia_c27_gardenstake">
+        <name>
+            Bahçe Kazığı
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_glasssucculent">
+        <name>
+            Vitray Sukulent
+        </name>
+        <description></description>
+    </product>
+    <product code="dia_c27_snowgreenhouse">
+        <name>
+            Katlı Çizgili Üst
+        </name>
+        <description></description>
+    </product>
     <product code="dia_c27_tinygreenhouse">
         <name>
             Küçük Kış Serası
@@ -88966,7 +88984,7 @@
     </product>
     <product code="ducket_c27_gardenstake">
         <name>
-            ducket_c27_gardenstake name
+            Bahçe Kazığı
         </name>
         <description>
             ducket_c27_gardenstake desc
@@ -88982,7 +89000,7 @@
     </product>
     <product code="ducket_c27_glasssucculent">
         <name>
-            ducket_c27_glasssucculent name
+            Vitray Sukulent
         </name>
         <description>
             ducket_c27_glasssucculent desc
@@ -88998,7 +89016,7 @@
     </product>
     <product code="ducket_c27_snowgreenhouse">
         <name>
-            ducket_c27_snowgreenhouse name
+            Karlı Sera
         </name>
         <description>
             ducket_c27_snowgreenhouse desc
@@ -89038,7 +89056,7 @@
     </product>
     <product code="ducket_cloth_d27_stripeshirt">
         <name>
-            ducket_cloth_d27_stripeshirt name
+            Katlı Çizgili Üst
         </name>
         <description>
             ducket_cloth_d27_stripeshirt desc
@@ -104822,7 +104840,7 @@
     </product>
     <product code="hc27_10">
         <name>
-            hc27_10 name
+            HC Stack of Old Magazines
         </name>
         <description>
             hc27_10 desc
@@ -104830,7 +104848,7 @@
     </product>
     <product code="hc27_11">
         <name>
-            hc27_11 name
+            HC Old Brick Wall
         </name>
         <description>
             hc27_11 desc
@@ -104838,7 +104856,7 @@
     </product>
     <product code="hc27_12">
         <name>
-            hc27_12 name
+            HC Old Concrete Floor
         </name>
         <description>
             hc27_12 desc
@@ -104846,7 +104864,7 @@
     </product>
     <product code="hc27_1">
         <name>
-            hc27_1 name
+            HC Refurbished Double Bed
         </name>
         <description>
             hc27_1 desc
@@ -104854,7 +104872,7 @@
     </product>
     <product code="hc27_2">
         <name>
-            hc27_2 name
+            HC Refurbished Couch
         </name>
         <description>
             hc27_2 desc
@@ -104862,7 +104880,7 @@
     </product>
     <product code="hc27_3">
         <name>
-            hc27_3 name
+            HC Refurbished Motorbike
         </name>
         <description>
             hc27_3 desc
@@ -104870,7 +104888,7 @@
     </product>
     <product code="hc27_4">
         <name>
-            hc27_4 name
+            HC Refurbished Shelf
         </name>
         <description>
             hc27_4 desc
@@ -104878,7 +104896,7 @@
     </product>
     <product code="hc27_5">
         <name>
-            hc27_5 name
+            HC Refurbished Wall Shelf
         </name>
         <description>
             hc27_5 desc
@@ -104886,7 +104904,7 @@
     </product>
     <product code="hc27_6">
         <name>
-            hc27_6 name
+            HC Refurbished Tire Seat
         </name>
         <description>
             hc27_6 desc
@@ -104894,7 +104912,7 @@
     </product>
     <product code="hc27_7">
         <name>
-            hc27_7 name
+            HC Refurbished Guitar
         </name>
         <description>
             hc27_7 desc
@@ -104902,7 +104920,7 @@
     </product>
     <product code="hc27_8">
         <name>
-            hc27_8 name
+            HC Refurbished Ceiling Lamp
         </name>
         <description>
             hc27_8 desc
@@ -104910,7 +104928,7 @@
     </product>
     <product code="hc27_9">
         <name>
-            hc27_9 name
+            HC Refurbished Wall Art
         </name>
         <description>
             hc27_9 desc
@@ -115260,7 +115278,7 @@
     </product>
     <product code="hygge_c27_branchdecor">
         <name>
-            hygge_c27_branchdecor name
+            Meyveli Dal Dekorasyonu
         </name>
         <description>
             hygge_c27_branchdecor desc
@@ -115276,7 +115294,7 @@
     </product>
     <product code="hygge_c27_coatrack">
         <name>
-            hygge_c27_coatrack name
+            Duvara Monte Askılık
         </name>
         <description>
             hygge_c27_coatrack desc
@@ -115300,7 +115318,7 @@
     </product>
     <product code="hygge_c27_divider">
         <name>
-            hygge_c27_divider name
+            Yatay Ahşap Bölücü
         </name>
         <description>
             hygge_c27_divider desc
@@ -115316,7 +115334,7 @@
     </product>
     <product code="hygge_c27_floor1">
         <name>
-            hygge_c27_floor1 name
+            Soğuk Taş Zemin
         </name>
         <description>
             hygge_c27_floor1 desc
@@ -115348,7 +115366,7 @@
     </product>
     <product code="hygge_c27_lamp">
         <name>
-            hygge_c27_lamp name
+            Sıra Dışı Tasarım Lamba
         </name>
         <description>
             hygge_c27_lamp desc
@@ -115380,7 +115398,7 @@
     </product>
     <product code="hygge_c27_sauna">
         <name>
-            hygge_c27_sauna name
+            İç Mekan Saunası
         </name>
         <description>
             hygge_c27_sauna desc
@@ -115388,7 +115406,7 @@
     </product>
     <product code="hygge_c27_saunabasin">
         <name>
-            hygge_c27_saunabasin name
+            Sauna Lavabosu
         </name>
         <description>
             hygge_c27_saunabasin desc
@@ -115396,7 +115414,7 @@
     </product>
     <product code="hygge_c27_saunaseat2">
         <name>
-            hygge_c27_saunaseat2 name
+            Yüksek Sauna Oturağı
         </name>
         <description>
             hygge_c27_saunaseat2 desc
@@ -115404,7 +115422,7 @@
     </product>
     <product code="hygge_c27_saunaseat">
         <name>
-            hygge_c27_saunaseat name
+            Sauna Oturma Bankı
         </name>
         <description>
             hygge_c27_saunaseat desc
@@ -115412,7 +115430,7 @@
     </product>
     <product code="hygge_c27_saunastool">
         <name>
-            hygge_c27_saunastool name
+            Sauna Oturağı
         </name>
         <description>
             hygge_c27_saunastool desc
@@ -115420,7 +115438,7 @@
     </product>
     <product code="hygge_c27_saunastove">
         <name>
-            hygge_c27_saunastove name
+            Sauna Sobası
         </name>
         <description>
             hygge_c27_saunastove desc
@@ -115452,7 +115470,7 @@
     </product>
     <product code="hygge_c27_storagebox">
         <name>
-            hygge_c27_storagebox name
+            Pratik Saklama Kutusu
         </name>
         <description>
             hygge_c27_storagebox desc
@@ -115460,7 +115478,7 @@
     </product>
     <product code="hygge_c27_vase">
         <name>
-            hygge_c27_vase name
+            Tasarım Cam Vazo
         </name>
         <description>
             hygge_c27_vase desc
@@ -115476,7 +115494,7 @@
     </product>
     <product code="hygge_c27_wall1">
         <name>
-            hygge_c27_wall1 name
+            Havalı Ahşap Panelli Duvar
         </name>
         <description>
             hygge_c27_wall1 desc
@@ -115484,7 +115502,7 @@
     </product>
     <product code="hygge_c27_wall2">
         <name>
-            hygge_c27_wall2 name
+            Havalı Metro Fayansı Duvar
         </name>
         <description>
             hygge_c27_wall2 desc
@@ -115492,7 +115510,7 @@
     </product>
     <product code="hygge_c27_wallpaper1">
         <name>
-            hygge_c27_wallpaper1 name
+            Havalı Ahşap Panelli Duvar Kağıdı
         </name>
         <description>
             hygge_c27_wallpaper1 desc
@@ -115500,7 +115518,7 @@
     </product>
     <product code="hygge_c27_wallpaper2">
         <name>
-            hygge_c27_wallpaper2 name
+            Havalı Metro Fayans Duvar Kağıdı
         </name>
         <description>
             hygge_c27_wallpaper2 desc
@@ -115516,7 +115534,7 @@
     </product>
     <product code="hygge_c27_window1">
         <name>
-            hygge_c27_window1 name
+            Kış Manzaralı Pencere
         </name>
         <description>
             hygge_c27_window1 desc
@@ -115524,7 +115542,7 @@
     </product>
     <product code="hygge_c27_window2">
         <name>
-            hygge_c27_window2 name
+            Uzun Kış Manzaralı Pencere
         </name>
         <description>
             hygge_c27_window2 desc
@@ -115532,7 +115550,7 @@
     </product>
     <product code="hygge_c27_woodduck">
         <name>
-            hygge_c27_woodduck name
+            Dekoratif Ahşap Ördek
         </name>
         <description>
             hygge_c27_woodduck desc
@@ -115556,7 +115574,7 @@
     </product>
     <product code="hygge_cloth_c27_knitearflapcap">
         <name>
-            hygge_cloth_c27_knitearflapcap name
+            Örgü Kulaklıklı Saç Bandı Şapka
         </name>
         <description>
             hygge_cloth_c27_knitearflapcap desc
@@ -115564,7 +115582,7 @@
     </product>
     <product code="hygge_cloth_c27_knithoodie">
         <name>
-            hygge_cloth_c27_knithoodie name
+            İskandinav Örgü Kapüşonlu
         </name>
         <description>
             hygge_cloth_c27_knithoodie desc
@@ -115572,7 +115590,7 @@
     </product>
     <product code="hygge_cloth_c27_saunahat">
         <name>
-            hygge_cloth_c27_saunahat name
+            Sauna Şapkası
         </name>
         <description>
             hygge_cloth_c27_saunahat desc
@@ -115580,7 +115598,7 @@
     </product>
     <product code="hygge_cloth_c27_woodearrings">
         <name>
-            hygge_cloth_c27_woodearrings name
+            Ahşap Tasarım Küpe
         </name>
         <description>
             hygge_cloth_c27_woodearrings desc
@@ -115588,7 +115606,7 @@
     </product>
     <product code="hygge_cloth_c27_woodnecklace">
         <name>
-            hygge_cloth_c27_woodnecklace name
+            Ahşap Tasarım Kolye
         </name>
         <description>
             hygge_cloth_c27_woodnecklace desc
@@ -175304,6 +175322,18 @@ En güzel kısmı: Seni bekleyen bir çift topuklu çizme var!
     <product code="rotating_roomdeal464">
         <name>
             Tatil Panayırı
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal465_d">
+        <name>
+            YENİ: Sauna Oda Paketi
+        </name>
+        <description></description>
+    </product>
+    <product code="rotating_roomdeal465">
+        <name>
+            YENİ: Sauna Oda Paketi
         </name>
         <description></description>
     </product>
