@@ -46433,12 +46433,12 @@
       },
       {
         "code": "conf_camera_disable",
-        "name": "Anulador de cámara",
+        "name": "Anulador de Cámara",
         "description": "conf_camera_disable desc"
       },
       {
         "code": "conf_chooser_disable",
-        "name": "Desactivador de :chooser",
+        "name": "Controlador: :chooser",
         "description": "conf_chooser_disable desc"
       },
       {
@@ -46458,7 +46458,7 @@
       },
       {
         "code": "conf_pet_movement_disable",
-        "name": "Anulador de movimiento de mascotas",
+        "name": "Controlador: Movimiento de Mascotas",
         "description": "conf_pet_movement_disable desc"
       },
       {
@@ -126633,7 +126633,7 @@
       },
       {
         "code": "xmas_c17_smallpavement",
-        "name": "Bloque Victorianos Versátil",
+        "name": "Bloque Victoriano Versátil",
         "description": "xmas_c17_smallpavement desc"
       },
       {

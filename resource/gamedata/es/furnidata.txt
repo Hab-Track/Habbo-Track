@@ -670359,7 +670359,7 @@
                 1
             </ydim>
             <name>
-                Bloque Victorianos Versátil
+                Bloque Victoriano Versátil
             </name>
             <description>
                 xmas_c17_smallpavement desc
@@ -1411721,7 +1411721,7 @@
                 1
             </ydim>
             <name>
-                Desactivador de :chooser
+                Controlador: :chooser
             </name>
             <description>
                 conf_chooser_disable desc
@@ -1417788,10 +1417788,10 @@
             </description>
             <adurl></adurl>
             <offerid>
-                30318
+                -1
             </offerid>
             <buyout>
-                1
+                0
             </buyout>
             <rentofferid>
                 -1
@@ -1417946,10 +1417946,10 @@
             </description>
             <adurl></adurl>
             <offerid>
-                -1
+                30320
             </offerid>
             <buyout>
-                0
+                1
             </buyout>
             <rentofferid>
                 -1
@@ -1419899,7 +1419899,7 @@
             </description>
             <adurl></adurl>
             <offerid>
-                30492
+                -1
             </offerid>
             <buyout>
                 0
@@ -1432141,7 +1432141,7 @@
                 1
             </ydim>
             <name>
-                Anulador de cámara
+                Anulador de Cámara
             </name>
             <description>
                 conf_camera_disable desc
@@ -1432218,7 +1432218,7 @@
                 1
             </ydim>
             <name>
-                Anulador de movimiento de mascotas
+                Controlador: Movimiento de Mascotas
             </name>
             <description>
                 conf_pet_movement_disable desc
